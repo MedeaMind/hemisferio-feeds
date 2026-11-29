@@ -1,5 +1,43 @@
 [
  {
+  "id": "eb3b710a5a43",
+  "fecha": "2026-11-29",
+  "carpeta": "02 LATAM",
+  "feed": "Saludiario",
+  "medio": "Saludiario",
+  "titulo": "CagriSema logra pérdida de peso de 25% en pacientes que respondieron temprano al tratamiento",
+  "resumen": "la investigacion sobre medicamentos contra la obesidad continua avanzando con nuevas combinaciones terapeuticas que buscan mejorar la perdida de peso y la calidad de vida de los pacientes. novo nordisk presento nuevos resultados de cagrisema, un farmaco experimental que combina cagrilintida y semaglutida, durante obesityweek 2026. los analisis del ensayo clinico redefine 1 identificaron diferencia",
+  "url": "https://www.saludiario.com/cagrisema-logra-perdida-de-peso-de-25-en-pacientes-que-respondieron-temprano-al-tratamiento/",
+  "clave": "cagrisema logra pacientes perdida peso respondieron temprano tratamiento",
+  "capturado": "2026-11-29",
+  "puntos": 8,
+  "prioridad": "A",
+  "categoria_auto": "research",
+  "topic": [
+   "terapeut"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "7e561cf5465c",
+  "fecha": "2026-11-29",
+  "carpeta": "03 BRASIL",
+  "feed": "Brazil Journal - Latest news",
+  "medio": "Brazil Journal - Latest news",
+  "titulo": "A “greve das cores” que causou uma virada estética",
+  "resumen": "o brasil ja viveu todo tipo de planos e medidas economicas – mas raramente uma delas atingiu a producao artistica tao direta e profundamente quanto o que aconteceu entre 1953/54. naquela epoca – um periodo traumatico para o pais que culminaria com o suicidio de getulio vargas em agosto de 1954 – o brasil vivia uma crise cambial e, para administrar a escassez de dolares, vargas aumentou as aliquota",
+  "url": "https://braziljournal.com/a-greve-das-cores-que-causou-uma-virada-estetica",
+  "clave": "causou cores estetica greve virada",
+  "capturado": "2026-11-29",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "suicid"
+  ],
+  "ruido": []
+ },
+ {
   "id": "0e48e473e9a2",
   "fecha": "2026-11-28",
   "carpeta": "01 ESPAÑA",
@@ -475,6 +513,25 @@
   "categoria_auto": "otro",
   "topic": [
    "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "cd5cd6298840",
+  "fecha": "2026-11-26",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "galdaraldia.es",
+  "titulo": "Sanidad formaliza la concesión del local para la nueva Unidad de Salud Mental Comunitaria de Gáldar",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTmhIekVQTUJBRjl6Z3c5M3RhTGNKYlNCM0psZVFVRXRlNU5YY2k4M0VEckNYNDRScWx2SWFzUUVIU3pxSWowbDM4ZW1udEtGT1lPb0RsRmlxdVA2ZzJGdDBmNHl2aVcwOUtxNTBWMWFNWlFQTkZuaTZoYVp5akJFbEk2Q1ROaDctSVlLVWhhZEltOC1LUGpRdE5vcVl6MlRFWmFGMGU4QzhPRFdfMk03VXVNSE5PMHB0emo5VDBkUXVRSWhKZTNFRUlBRQ?oc=5",
+  "clave": "comunitaria concesion formaliza galdar local nueva sanidad unidad",
+  "capturado": "2026-11-29",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
   ],
   "ruido": []
  },
@@ -4688,6 +4745,25 @@
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5b2pRUFN3RGIxTDNwWTcwNi1wQ0pJWUFRb3QyUm9LQklZd1VJbXAwd3BCSVhSS3oyTjFKTmk2ZjZmX1lQT3l6X3pZUWE5QUdNVE80bXk2bm9xdUg4SGhIM2R4YUNBRW5CMWc?oc=5",
   "clave": "cambio climatico emergencias espanol europeo incluye informe modelo",
   "capturado": "2026-11-16",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "research",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "3de8c2199eee",
+  "fecha": "2026-11-12",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Ministerio de Sanidad",
+  "titulo": "La OMS incluye el modelo español de Unidades de Salud Mental en Emergencias en su informe europeo sobre cambio climático",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fb0JVTnpZX2k2Mi1tM3ZYV0FEV0dUZTRxUFVudXNQN1ZqYjZfUDVQLWhZTDR5bHcwa0lsTVp0WDBkSGhDWWtMSXJIcWoxWjdlaWlzZEptWDF0R0ItajNhN080dlFuZFdRa0FUbWRB?oc=5",
+  "clave": "cambio climatico emergencias espanol europeo incluye informe modelo",
+  "capturado": "2026-11-29",
   "puntos": 3,
   "prioridad": "B",
   "categoria_auto": "research",
@@ -39351,84 +39427,6 @@
   "ruido": [
    "inscricoes",
    "mostra"
-  ]
- },
- {
-  "id": "bd940f067825",
-  "fecha": "2026-08-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "MDZ Online",
-  "titulo": "Reforma de la Ley de Salud Mental: cuándo el cuidado puede convertirse en control",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS1k5LTN6UUxKOXJNdkl1ZTZLdzJyRDhUTUNUcDZ5SHpleDJqUkNUWnF2cXJyNXhTcW5PMWUzUHBFcGhDajNtb2k4cGJ5eE95eXNqbjV3eVZuOWJhU1g3ODlSUHVTUy05MDV0eTdxNG4za2xzOGR0cUVwZGp0ZzVsaXNUWk9lTEVjSWxqWFV1WER1U0JzcWxJRFo4VmZKRkV4UUtDVTYyYWFRTmdxc1hKcdIBtgFBVV95cUxOODAzU3BKUU9SbTlJN2ZSRm8xRTB0blhVZUU4bXlmbWxaWVFQaXV1Y24xX19EdlJlS1RxengwVi14RDlTVkYycGE1V3BuOUNLVk9fdUNMZUdBTXROajZMV1VNYXJ3bFZCYWJHMzdqakgya0Q1dUE1bWtub2U5d3RraTdra3pWZUY0TUtGUGJwbWNPQkRiMk9QekRvQWR1RUc4LWJoaHl2anFEZGdVX0tBOWpWWnJfQQ?oc=5",
-  "clave": "control convertirse cuando cuidado puede reforma",
-  "capturado": "2026-09-04",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "f2762253cdf5",
-  "fecha": "2026-08-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "REALPOLITIK",
-  "titulo": "Reforma de la ley de Salud Mental: “Es un retroceso en el acceso a la atención\"",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdUpxTzVMTU9XNzN6eEk3a01BSWJsZGREeHBXOFlyNnZmNTZNQzJMOXJ5NmdRSWlXU0JGU2VWQmJDSzBEX3hqQ2dtVXVZbkxWUGt1QXc0TTdFbG85VnBpSml2WGUyd2pUZkIxOWx6WU9HaUptRHp1QWdCWEF2VXh4TjNOQUkwTGZZRlFfSXN5WGtlTV95TDZ3SzVaN3gwdzZtSEk5NzFrWGJoVFd2TXNRMzJ5QlVOUQ?oc=5",
-  "clave": "acceso atencion reforma retroceso",
-  "capturado": "2026-09-04",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "72ccbec1e6ed",
-  "fecha": "2026-08-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "CNN Brasil",
-  "titulo": "Norte e Nordeste sofrem mais com a falta de psicólogos no SUS",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNVJGVkoyalU5OW5zRmFOaTExdVhCUnVNaWlvN3dTLXEwMUw3dm5lSVFKRnJEQmtGMFBobzg4X0t2YnE2LXdYZXdyd3d3V2xPSFRYUmRiUVo1OER4NkV6UFU2YzljN3d3d1hocE9mWWM0TVUyR1BVaHh5ZnBLOURtTmpDSEVGdURCTl9JNmQ0dkUyWTJPaE1qT3RwUjFFZw?oc=5",
-  "clave": "falta mais nordeste norte psicologos sofrem",
-  "capturado": "2026-09-11",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "f6b03b26b044",
-  "fecha": "2026-08-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR ANVISA (sustituye al feed de gov.br, que rechaza conexiones)",
-  "medio": "Prefeitura de Blumenau",
-  "titulo": "ESF Thamara Katryne Rodrigues promove roda de conversa voltada à saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91SF9hSldEcDllYkx3d1pGem45QXEtWVVwTXEzWEZyYjJNVVhkcEVVeE1WM0tURjJZajc3aW9LRGlPLVU5aU55UnpqXzlydUVwQlZWdEl0dHpUMGJ5dFV3TmhR?oc=5",
-  "clave": "conversa katryne promove roda rodrigues thamara voltada",
-  "capturado": "2026-10-16",
-  "puntos": -3,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": [
-   "roda de conversa"
   ]
  }
 ]

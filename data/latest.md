@@ -1,5 +1,5 @@
-# Hemisferio — señales 2026-11-20 → 2026-11-28
-110 ítems con tema salud mental de 906 leídos · 105 historias únicas · A=9 B=34 C=62
+# Hemisferio — señales 2026-11-21 → 2026-11-29
+93 ítems con tema salud mental de 954 leídos · 88 historias únicas · A=10 B=31 C=47
 
 ## PRIORIDAD A — hechos con datos (leer artículo completo)
 - [2026-11-27] [01] **La AEMPS publica el Informe Anual del CODI-VET sobre Vacíos Terapéuticos** — Agencia Española de Medicamentos y Productos Sanitarios · cat≈research · 9 pts
@@ -8,6 +8,9 @@
 - [2026-11-25] [03] **Brasil avança na busca por uma vacina terapêutica contra o câncer** — Medicina S/A · cat≈sistema_publico · 8 pts
   o ministerio da saude e a universidade de oxford avancam em uma parceria para o desenvolvimento de uma vacina terapeutica contra o cancer, com participacao da fundacao oswaldo cruz (fiocruz) e de outras instituicoes bras
   https://medicinasa.com.br/vacina-terapeutica-cancer/
+- [2026-11-29] [02] **CagriSema logra pérdida de peso de 25% en pacientes que respondieron temprano al tratamiento** — Saludiario · cat≈research · 8 pts
+  la investigacion sobre medicamentos contra la obesidad continua avanzando con nuevas combinaciones terapeuticas que buscan mejorar la perdida de peso y la calidad de vida de los pacientes. novo nordisk presento nuevos re
+  https://www.saludiario.com/cagrisema-logra-perdida-de-peso-de-25-en-pacientes-que-respondieron-temprano-al-tratamiento/
 - [2026-11-25] [01] **Ocho de cada diez españoles ocultan cómo se sienten realmente a sus familiares y amigos en algunas ocasiones** — infosalus.com · cat≈research · 7 pts
   el 80,3 por ciento de los espanoles reconoce que oculta como se siente realmente a sus familiares y amigos al menos en determinadas ocasiones, segun se desprende de un estudio sobre salud mental realizado por bupa, matri
   https://www.infosalus.com/salud-investigacion/noticia-ocho-cada-diez-espanoles-ocultan-sienten-realmente-familiares-amigos-algunas-ocasiones-20261125170550.html
@@ -34,8 +37,6 @@
 - [2026-11-28] [01] **¿Qué relación tiene la comida basura con la salud mental y el rendimiento escolar de los niños? Alertan de sus efectos** — infosalus.com · cat≈research · 5 pts
   un nuevo estudio dirigido por la universidad de flinders (australia) ha revelado como las malas elecciones alimentarias durante la infancia y la adolescencia pueden contribuir a problemas de salud mental y cognitivos, y 
   https://www.infosalus.com/nutricion/noticia-relacion-tiene-comida-basura-salud-mental-rendimiento-escolar-ninos-alertan-efectos-20261128082950.html
-- [2026-11-20] [05] **Qué cambios proponen para la histórica Ley de Salud Mental de Río Negro** — https://literal.ar/ · cat≈regulacion · 4 pts
-  https://news.google.com/rss/articles/CBMilgFBVV95cUxOcDdSR2N1Vm43UnV1T1ZEYnNLdDFNeTQ4dFdiLW1QcnhQQ2JnQ0pmSFRxdHphak1GZklqdXF4MnI5N2V6WXlMVUV4TU9Jb2dIY2VSX2NvQUViS3JReFIyc1VLd3lubGR5QVlYMWdWbXNPMGFnWk0wUnc4NW1FOHc2OEFBUnd0VUVrWDVyZXZQVHRSQ1l5THc?oc=5
 - [2026-11-21] [05] **Sobre el intento de modificar la Ley de Salud Mental** — Perfil · cat≈regulacion · 4 pts
   https://news.google.com/rss/articles/CBMinAFBVV95cUxPVm5xN2pjZy1CdHZGcTVxam9ZQkhFUkFmV09wSXM2LXRTUmtkNG1qdGZuTmhMTF85R1BTbmpxalNDTEtmZ3FQN0tTZnZVbTJBdHN3Q20xTENPUWZ6WkVFbVF4NDQwMnp5NkxoM0dMVExWUVhtN0lxTkFFYXE3TFVxWVphMUhaRXl2STZLZVBxSXRBaFE1WFpHQzlFR2Q?oc=5
 - [2026-11-22] [05] **Proponen expedir ley de educación socioemocional y promoción de la salud mental** — Hoja de Ruta Digital · cat≈regulacion · 4 pts
@@ -88,12 +89,6 @@
   https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcW1DS1l4djV0Y0xfTl9qYWtBa3JHbUxfT3BaUXlLaDBnUU90ZDVKbWt5NUFNT2M0MTlqaWFIQ3RWWUdPdHVkc05xbHBGNXhqOFRGcmk0ZFJQTXpVNWstNjRWSF9BMWEyRWxjdUJlRVhNa0l6MDczNlU4SXg5UTl5cGp2TUEwMlFtVWphWFdpZGZmd0llQ19ta0djQ2l2dTdRNm5XQ3hJYnAxM1pFTjhpR0ZvUkZYUlItVlpycF9KLWs?oc=5
 - [2026-11-27] [05] **Miguel Besso sobre la ley de Prevención de la ludopatía: La reglamentación debe respetar el espíritu de la ley** — LV16.com.ar · cat≈regulacion · 4 pts
   https://news.google.com/rss/articles/CBMi4wFBVV95cUxNakthOHB5WDdzVkczd1BxRmx5bG1EYVg5RWVDeDRWeVpkZXRDUGI3ZVdRdjVGb0I4ODU5VWJaaWhOblFBSEMwUUFxcUt3NjU1R1F6V3huT3dXUXphVG15UkF0by1WUXlBNjBTX1pNQVJQNzQyOGlCeG5uR0ZjSXdKamZnc21fai14SHlZTmlaTjNRbEZqQVdEakVLcU0wWmpmX0NVMlRpRGwyWFBEX2pNaThaOEtYY2J3clU5OUhfUE1yUEMtcXpBNWQtdzdXUm5OcVJaRWNNcEotNUFab1YwcTI2RQ?oc=5
-- [2026-11-20] [01] **Marta Marcé, experta en menopausia: "La melatonina no suele funcionar frente al insomnio en esta etapa de la vida"** — infosalus.com · cat≈empleador_aseguradora · 3 pts
-  la perimenopausia y la menopausia en la mujer representan una etapa en la que se produce una autentica revolucion hormonal que puede trastocar y mucho varias esferas de la vida de la mujer y mermar su calidad de vida. el
-  https://www.infosalus.com/salud-investigacion/noticia-marta-marce-experta-menopausia-melatonina-no-suele-funcionar-frente-insomnio-etapa-vida-20261120083549.html
-- [2026-11-20] [01] **El estrés en la infancia puede aumentar el riesgo de dolor crónico y ansiedad en la edad adulta** — infosalus.com · cat≈research · 3 pts
-  el dolor cronico suele ir acompanado de ansiedad, lo que puede dificultar el tratamiento al reforzar el miedo al dolor y las conductas de evitacion. el estres en la infancia temprana, incluyendo el abuso y la negligencia
-  https://www.infosalus.com/salud-investigacion/noticia-estres-infancia-puede-aumentar-riesgo-dolor-cronico-ansiedad-edad-adulta-20261120074247.html
 - [2026-11-23] [05] **How Mexico's Insurers Cover Mental Health, and at What Cost** — Mexico Business News · cat≈empleador_aseguradora · 3 pts
   https://news.google.com/rss/articles/CBMimgFBVV95cUxPOHphdFBvUFBSc3AwbXhibUlLYnJYV0l1SXUxUTV4cDlKdTZ0V1g0bC0xTlBaemdlMW1nOWxiMDRldkNRcy1mbWFMRTlyM2FqeTRyVUVWcC1SbnQ0bEpDeTB6R2JsZUM2cEw4eVk5ZDJVTmgySVJLYmN0ZnJBVkNROGxqZmVhckdmU1pvbWJUX2RISWVwVnJCVmR3?oc=5
 - [2026-11-25] [01] **Salud Mental España recuerda que las mujeres con problemas de salud mental son más vulnerables a la violencia machista** — infosalus.com · cat≈producto · 3 pts
@@ -108,29 +103,16 @@
   https://www.infosalus.com/salud-investigacion/noticia-solo-mania-morderse-arrancarse-pelo-causa-senal-malestar-pasa-desapercibido-20261128081456.html
 
 ## PRIORIDAD C — probable ruido (solo títulos)
-- [2026-11-20] 20 de Novembro: Psicologia reafirma compromisso com o enfrentamento ao racismo — Conselho Federal de Psicologia
-- [2026-11-20] Mijas lleva a una convención nacional su programa de salud mental coordinado entre policía, colegios y sanidad — La Noción
-- [2026-11-20] Científicos crean peine eléctrico que recupera 97.85% del cabello — Saludiario
-- [2026-11-20] APROSS incorpora a equipos del Ministerio Público Fiscal a su programa de atención en salud mental — Prensa Cba
 - [2026-11-21] Feijóo llama al voto de los sanitarios: "Necesitamos una sanidad pública con más médicos" — Redacción Médica - Home
 - [2026-11-22] De cobrar 1.400 euros como enfermera en Barcelona a ahorrar 2.000 al mes: "Ahora siento que tengo muchísimo prestigio social" — Redacción Médica - Home
 - [2026-11-23] Emre Mor, tercer fichaje más caro del Celta, se retira por "problemas de salud mental" con 29 años — MARCA
 - [2026-11-24] La Psicología toma el mando de las candidaturas sanitarias de Podemos al 29N — Redacción Médica - Home
 - [2026-11-25] navarra | Envejecimiento, cronicidad y salud mental marcan la hoja de ruta sanitaria de Navarra hasta 2030 — https://www.consalud.es/rss
 - [2026-11-25] Robótica e saúde mental são temas do Futuro em Construção — Ministério da Educação — www.gov.br
-- [2026-11-26] Sanidad formaliza la concesión del local para la nueva Unidad de Salud Mental Comunitaria de Gáldar — Radio Faro del Noroeste
+- [2026-11-26] Sanidad formaliza la concesión del local para la nueva Unidad de Salud Mental Comunitaria de Gáldar — Radio Faro del Noroeste (+1 medios más)
 - [2026-11-26] Sanidad concede el local para la nueva Unidad de Salud Mental Comunitaria de Gáldar — Canarias7
 - [2026-11-26] Saúde Indígena: Governo Federal atualiza política nacional após 24 anos e cria ação inédita para saúde mental nos territórios — Governo Federal
-- [2026-11-20] "La Psiquiatría española debe revisar con urgencia la resistencia de los tratamientos" — Redacción Médica - Home
-- [2026-11-20] política | El PP propone un Plan Nacional de Refuerzo de Profesionales para hacer la salud mental una política de Estado — https://www.consalud.es/rss
-- [2026-11-20] pacientes | Psicólogos reclaman reforzar el apoyo al duelo: "Ninguna persona debería afrontar una pérdida por suicidio en soledad" — https://www.consalud.es/rss
-- [2026-11-20] El PP promete un plan de refuerzo para convertir la salud mental en política de Estado — La Rioja
-- [2026-11-20] ¡Universitarios de Delicias crean Mindy! Una app que busca ayudar a prevenir el suicidio y cuidar la salud mental — El Sol de México
-- [2026-11-20] APROSS amplía la atención de salud mental por telemedicina a equipos del MPF — Reporte Regional
-- [2026-11-20] Salud mental en emergencia: contra la contrarreforma manicomial de Milei. ¿Qué perspectivas para la salud mental en la PBA? — La Izquierda Diario
-- [2026-11-20] Presentan proyecto de telemedicina para atender salud mental y adicciones en Tulancingo — News Hidalgo
-- [2026-11-20] Impulsan telemedicina para atender salud mental y adicciones en Tulancingo — El Sol de México (+1 medios más)
-- [2026-11-20] Agua, salud mental y educación: los retos que UNICEF pide atender para la niñez panameña — La Estrella de Panamá
+- [2026-11-29] A “greve das cores” que causou uma virada estética — Brazil Journal - Latest news
 - [2026-11-22] ¿Hay consecuencias desastrosas tras situaciones de catástrofes? — Redacción Médica - Home
 - [2026-11-22] Psicólogos y ChatGPT: caída de pacientes y autodiagnóstico — El Ecosistema Startup
 - [2026-11-23] Salud mental animal requiere criterios científicos y educación: abogado animalista — MiMorelia.com
@@ -162,44 +144,42 @@
 - [2026-11-28] Frente común de los médicos europeos ante la crisis de personal: "El deseo de seguir la carrera está disminuyendo" — Redacción Médica - Home
 - [2026-11-28] Ingeniería tisular: La piel artificial, un medicamento más con su propio prospecto — DiarioMedico - Plataforma de profesionales sanitarios
 - [2026-11-28] México y Dinamarca acuerdan cooperación en salud mental, atención materna y medicamentos — https://www.elmonitoredomex.com/
-- [2026-11-20] De la soledad al relevo generacional: los retos de los jefes de Anestesia para una gestión adecuada de sus equipos — Redacción Médica - Home
 - [2026-11-22] Ocho semanas entrenando la compasión para afrontar el impacto emocional del cáncer — DiarioMedico - Plataforma de profesionales sanitarios
 - [2026-11-23] Orihuela acogerá el 27 de noviembre una jornada sobre la salud mental en la infancia y la adolescencia — Ayuntamiento de Orihuela
 - [2026-11-23] Caps Ilha celebra 30 anos com programação especial e seminário sobre saúde mental — Prefeitura de Vitória
 - [2026-11-26] 13º Seminário Nacional celebra os 20 anos do CREPOP e o compromisso da Psicologia com a transformação das políticas públicas — Conselho Federal de Psicologia
 - [2026-11-26] Jornada Acadêmica de Residência Multiprofissional em Saúde Mental do Adulto celebra dez anos — Agência Brasília
 - [2026-11-26] La jornada de Atafes analiza la importancia de combatir el estigma de la salud mental — La Tribuna de Talavera
-- [2026-11-20] Do recebimento da denúncia ao recurso: Encontro Nacional reúne Comissões de Ética para alinhamento de processos disciplinares na Psicologia — Conselho Federal de Psicologia
 
 ## Estado de los feeds (hoy)
-- 01 ESPAÑA · Redacción Médica - Home · leídos 30 · nuevos 1 · ok
+- 01 ESPAÑA · Redacción Médica - Home · leídos 30 · nuevos 0 · ok
 - 01 ESPAÑA · https://www.consalud.es/rss · leídos 20 · nuevos 0 · ok
 - 01 ESPAÑA · Gaceta Médica · leídos 10 · nuevos 0 · ok
-- 01 ESPAÑA · infosalus.com · leídos 10 · nuevos 2 · ok
+- 01 ESPAÑA · infosalus.com · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · El Referente · leídos 10 · nuevos 0 · ok
-- 01 ESPAÑA · DiarioMedico - Plataforma de profesionales sanitarios · leídos 10 · nuevos 1 · ok
+- 01 ESPAÑA · DiarioMedico - Plataforma de profesionales sanitarios · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · Agencia Española de Medicamentos y Productos Sanitarios · leídos 30 · nuevos 0 · ok
 - 02 LATAM · https://www.contxto.com/en/feed/ · leídos 100 · nuevos 0 · ok
 - 02 LATAM · LatamList · leídos 10 · nuevos 0 · ok
 - 02 LATAM · LAVCA · leídos 10 · nuevos 0 · ok
-- 02 LATAM · Saludiario · leídos 10 · nuevos 0 · ok
+- 02 LATAM · Saludiario · leídos 10 · nuevos 1 · ok
 - 02 LATAM · iProUp.com - Últimas noticias sobre economía digital, c · leídos 6 · nuevos 0 · ok
 - 03 BRASIL · Saúde Business · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · https://futurodasaude.com.br/feed/ · leídos 0 · nuevos 0 · ERROR HTTPError
 - 03 BRASIL · Medicina S/A · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Startups · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Startupi · leídos 10 · nuevos 0 · ok
-- 03 BRASIL · Brazil Journal - Latest news · leídos 15 · nuevos 0 · ok
-- 03 BRASIL · Conselho Federal de Psicologia · leídos 10 · nuevos 1 · ok
+- 03 BRASIL · Brazil Journal - Latest news · leídos 15 · nuevos 1 · ok
+- 03 BRASIL · Conselho Federal de Psicologia · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Portal Médico · leídos 1 · nuevos 0 · ok
 - 04 GLOBAL  · https://www.fiercehealthcare.com/rss/xml · leídos 0 · nuevos 0 · ERROR HTTPError
-- 05 GOOGLE  · Google News · ES deals · leídos 41 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES regulación · leídos 100 · nuevos 8 · ok
-- 05 GOOGLE  · Google News · MX / LATAM · leídos 100 · nuevos 1 · ok
-- 05 GOOGLE  · Google News · BR deals · leídos 46 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · ES deals · leídos 40 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · ES regulación · leídos 46 · nuevos 2 · ok
+- 05 GOOGLE  · Google News · MX / LATAM · leídos 100 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · BR deals · leídos 48 · nuevos 0 · ok
 - 05 GOOGLE  · Google News · BR regulación · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · PT Portugal · leídos 48 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · PT Portugal · leídos 100 · nuevos 0 · ok
 - 05 GOOGLE  · Google News · ES deals (edición US, hl=en) · leídos 10 · nuevos 0 · ok
 - 05 GOOGLE  · Google News · ES regulación (edición US, hl=en) · leídos 10 · nuevos 0 · ok
 - 05 GOOGLE  · Google News · EN sobre nuestros mercados · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · BR ANVISA (sustituye al feed de gov.br, q · leídos 29 · nuevos 1 · ok
+- 05 GOOGLE  · Google News · BR ANVISA (sustituye al feed de gov.br, q · leídos 78 · nuevos 0 · ok
