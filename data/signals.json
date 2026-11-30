@@ -1,5 +1,277 @@
 [
  {
+  "id": "905c3b90ac5e",
+  "fecha": "2026-11-30",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · MX / LATAM",
+  "medio": "Redacción Médica",
+  "titulo": "El Hospital de Badajoz culmina la reforma de la Unidad de Hospitalización de Salud Mental con una inversión de más de 360.000 euros",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ0tOeS1zOURnLU5vMjFXZFBPaTdXbUJET2NIb3c5Ym5seXktT3BLOGhNV1hxQmxnLWJ3UF9FN3FUVmJLbmJheXM1N1VJTTJldW1ZSW0zeTBFTnpuN3dXQVFXbzZyVzloZXVxRkhIUFlGSkFxRXBKR2Y4QVFHUGVnUWVBNUpldTJBYjBVdnBwWWlsNGZNX2NzYWdUeTZGTUpGSE1XNjB6akpKWVBkYTBoLWo5dThyOG55QmFVVmZ0NkZOdEFpVGU4eDhvR0lRRFExRlF2TlFrZms2THo0ajBjeV9Ed3JCcWVTNWR5UEYzT1hnbEdRckJpRjVCMmZwVUNv0gGGAkFVX3lxTE1vVU1YdEhENU5ZQVVDVmJYcTd1LVVvRFp2NzIxRVhGS3ZkcDdKem5zTUM0VEQxWDFKWFN0UHM0c2lhb29NMHNfM0t4U1VzQmpYdThNcGJsWUVKeHREV1JmMzd1ME5UMTF6dzlpZ185OUJXRkcxWU9RTXo1clZFSU5xREhyQldLSlJLOVZDQlZJTGJLX0lqZnFPMVVBVEpQNnF2aVRFZWlzeEswWlI3WV83TWpNSFVFeF9hcGRDdjFpeHVLckhDZm1RdEYtbXJNTTVISlY1aW00cnpNaDIzek92ZUNyc250TDBCUzBVUWdFUGdyZ2xrb3d1amRwNWM3aGlSTjU2dmc?oc=5",
+  "clave": "badajoz culmina euros hospital hospitalizacion inversion reforma unidad",
+  "capturado": "2026-11-30",
+  "puntos": 12,
+  "prioridad": "A",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "bcb0877b1947",
+  "fecha": "2026-11-30",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "El Sol de México",
+  "titulo": "Impulsan reforma a Ley de Salud Mental de Hidalgo para consultas psiquiátricas a distancia",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSHk1LVV5bENGVTlTNEhUQ0RKLTZYSWh2dVZwT3pES2JJaEtfMjFBX1oyeW40UUFBdTFvMEpOeTdUcDNJMGtxMjFzTlJTTmItRkZ1MEpPVnR5blB5VEZkeEhQc3A4X285MzkzdFNOSzc1VExZdi1IdE8xa2NRalI4VkVkNERMYjJhM0cyQTh1aTcyY0FfQVduWXRxVjI5RHFWeE96Z1ZEdXdHNUV5ek44OXZOdkpYSlJVeEVyREp5TldyaFhMRV9Fa3ByeElWc3lOWmViOHBHRHV5dw?oc=5",
+  "clave": "consultas distancia hidalgo impulsan psiquiatricas reforma",
+  "capturado": "2026-11-30",
+  "puntos": 7,
+  "prioridad": "A",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental",
+   "psiquiatr"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "6ffe4c3cb288",
+  "fecha": "2026-11-30",
+  "carpeta": "01 ESPAÑA",
+  "feed": "infosalus.com",
+  "medio": "infosalus.com",
+  "titulo": "Qué proponen PP y Vox en sanidad: De la reducción de listas de espera a la eutanasia y el aborto",
+  "resumen": "los resultados de las elecciones generales de este domingo abren la puerta a un gobierno de coalicion entre partido popular y vox, que coinciden en buena parte de sus propuestas para el sistema sanitario, lo que podria traducirse en normas encaminadas a reducir listas de espera, mejorar las condiciones de los profesionales sanitarios o reforzar la atencion en salud mental, al tiempo que sus lidere",
+  "url": "https://www.infosalus.com/actualidad/noticia-proponen-pp-vox-sanidad-reduccion-listas-espera-eutanasia-aborto-20261130115241.html",
+  "clave": "aborto espera eutanasia listas proponen reduccion sanidad",
+  "capturado": "2026-11-30",
+  "puntos": 5,
+  "prioridad": "B",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "0230f7f45edc",
+  "fecha": "2026-11-30",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES deals",
+  "medio": "Junta de Extremadura",
+  "titulo": "20261130 HUB culmina la transformacion de la Unidad de Hospitalizacion de Salud Mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNTdmYkxLcnFSeUMzWjJJdDNBMnQ1WWNORE91Z3daZE9fMkxhZXExdU1PQUJlMEVNb0JuY3g0eWNEZjFVeEFfSGJROUFXd2VSM29XYktWeUd4SktRSmRIRElfUkZWb1hNQWZoUzA0OTZPVURwSWFaS0UxS1l3VGJqeXBaTzdhbVhnYTA3b2Jwc3Q2Uks1VVpucF96MDd5STlNanA2bmxRQTZUYlBudjVPYg?oc=5",
+  "clave": "20261130 culmina hospitalizacion transformacion unidad",
+  "capturado": "2026-11-30",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "6d999af87bd3",
+  "fecha": "2026-11-30",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Información",
+  "titulo": "Sanidad aumenta en un 42,6% los fondos destinados a la provincia de Alicante para prevenir adicciones",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNS1NNYmtqTUZFWWl5M0RRU2FUalVKZFhELUlaR3RnU0hRRG9sQUtfeDA3Z1lvX0dITWxmVDVzLVVMUlVhM2xVd09fNVV5ZG5lSVQ4bUxwZllnQTVLWDktcF9QUU9Yem1HVUp1MWV0YWRIV2RRbDZfMG5PMkhidzl5eklRNjV2Zno4SjVTT2hFSEh3cWw3TU5SeUp6S0ZsT0xVVTQxSFRMOXFZVjd3SWpfcnJHMEtXLXRyWURlVVg2bWgyVHZ0bzlTZmtEU2N2VVMySnZCZ2pR0gHbAUFVX3lxTE02ZjVwUmpmYnVJcDhNNUJSblUzNEJNUklkUF93d2NQRm5mZTlqYmtDX1BKeTZJRFVaTVdsMkVXcjRRdzVvSnNBcXRIQ2ZCZlJ3ZHpfc2RaUUlmem4xZFotcl8zNE1KMFl2aldBOVp5ODBWMWtLMkpsNlUyQ2RoMUMwRGFZNGRHWGpRNDdRdk5OMUVIXzg3R1ZOQlNhamw5T1BVQ3ZMMWtCYjItZFpGVDdSdWRCYWpDcEg4NXYxY1E3aHEyTUF0aWw2QmJWMV9tb05qY3RtNlNYTnNXaw?oc=5",
+  "clave": "adicciones alicante aumenta destinados fondos prevenir provincia sanidad",
+  "capturado": "2026-11-30",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "adicci"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "26354ed63427",
+  "fecha": "2026-11-30",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "CTA Autónoma",
+  "titulo": "Fesprosa se manifestó contra la reforma de la Ley de Salud Mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWWRMU0RucnJBcUJqVlFtVy1BeEhXTGxsTHlXNU1PWDNrVGR2MEhSLTZOM0hpU1JqRXJ1V09XekRITVFVLWhTbzNPeG54LU0tYm05Y3lVQ3hMRlk4cFQzQ05qcEwyTFFOejhuYjRJYXNwemp4UTN1c0swUWU3M0VodXdZUUJDQVdxei1SLVBvQQ?oc=5",
+  "clave": "fesprosa manifesto reforma",
+  "capturado": "2026-11-30",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "217a6d067667",
+  "fecha": "2026-11-30",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "El Diario del centro del país",
+  "titulo": "“La reforma de Salud Mental está mal”",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYXBuZ29BWGUzY3lzTDZxOVlkaHA3Mll3cEFNTWVWdVNNLUZ0c1IzbWhESmpQWm5IbDlReGdsUGdnQW9LRkc4QV9yUkdjaXA1a2FKTE8zRlJucXlsZUE0Y0x2aEtXR19ac2F5SHBuWC1wR3ZIQVFKVlFsdWZ2WnNqM0pGYzF5YTl3RndfUVJ6a1lXeEdkMTdnOEhQQmpKUQ?oc=5",
+  "clave": "esta reforma",
+  "capturado": "2026-11-30",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "cab1b45d1bf4",
+  "fecha": "2026-11-30",
+  "carpeta": "01 ESPAÑA",
+  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "titulo": "Nuevo cerco al linfoma B: descubren cambios en el ADN que favorecen su desarrollo",
+  "resumen": "hematologia y hemoterapia raquelserrano se identifican posible dianas terapeuticas el equipo de ari melnick , director del instituto de investigacion contra la leucemia josep carrera, en barcelon a, ha dado un nuevo paso en el abordaje del linfoma de celulas b , enfermedad que representa el 85% de los casos de linfoma no hodgkin, al identificar como unas alteraciones en la organizacion del adn pue",
+  "url": "https://www.diariomedico.com/medicina/hematologia/nuevo-cerco-linfoma-b-descubren-cambios-adn-favorecen-desarrollo.html",
+  "clave": "cambios cerco desarrollo descubren favorecen linfoma nuevo",
+  "capturado": "2026-11-30",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "research",
+  "topic": [
+   "terapeut"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "8e932c99b34a",
+  "fecha": "2026-11-30",
+  "carpeta": "02 LATAM",
+  "feed": "Saludiario",
+  "medio": "Saludiario",
+  "titulo": "EPOC, nuevos medicamentos reducen crisis de una enfermedad pulmonar mortal",
+  "resumen": "la enfermedad pulmonar obstructiva cronica (epoc) representa uno de los principales problemas de salud respiratoria a nivel mundial y se mantiene entre las primeras causas de muerte. aunque durante anos las opciones terapeuticas estuvieron enfocadas en aliviar los sintomas y controlar las complicaciones, nuevos medicamentos estan abriendo alternativas para pacientes que experimentan episodios recu",
+  "url": "https://www.saludiario.com/epoc-nuevos-medicamentos-reducen-crisis-de-una-enfermedad-pulmonar-mortal/",
+  "clave": "crisis enfermedad epoc medicamentos mortal nuevos pulmonar reducen",
+  "capturado": "2026-11-30",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "terapeut"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "ab0cd282e15d",
+  "fecha": "2026-11-30",
+  "carpeta": "03 BRASIL",
+  "feed": "Medicina S/A",
+  "medio": "Medicina S/A",
+  "titulo": "Doenças crônicas afastam trabalhador por quase o dobro do tempo",
+  "resumen": "analise inedita da vr, empresa de solucoes para trabalhadores e empregadores, mostra que os atestados por condicoes cronicas como diabetes, hipertensao, cancer e transtornos mentais (ansiedade e depressao) duraram em media 13,7 dias entre julho de 2025 e julho de 2026, quase o dobro dos 7,1 dias registrados no conjunto dos afastamentos por outras doencas […] the post doencas cronicas afastam traba",
+  "url": "https://medicinasa.com.br/doencas-cronicas-afastamento/",
+  "clave": "afastam cronicas dobro doencas quase tempo trabalhador",
+  "capturado": "2026-11-30",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "empleador_aseguradora",
+  "topic": [
+   "ansiedad",
+   "ansiedade",
+   "depres"
+  ],
+  "ruido": [
+   "mostra"
+  ]
+ },
+ {
+  "id": "2c9e03d44103",
+  "fecha": "2026-11-30",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Talla Politica",
+  "titulo": "Especialistas llaman a fortalecer salud mental y acompañamiento emocional para jóvenes",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbFhfTE8zaF85SDVUTjgwWWhRTGtvWHJYdjFoRnZPRWQ1akNuNFVYZVctSm5MYUpQb1EzTDRuWDFIeVpIakVyempKdV9seFI0M3U5Slp4a1dDVnlJdElqOVNyNGdyUWdRaDZqdG1ady16MmsteXlsaDhRVS1ibW93ZlFINUFvNm9SV3hsQzNaR1h0eUVSaUpRdUlVRTNna3cxT3N5MlJrTlRNOTRIckJkUWdPLVlCcUhIRTFrQQ?oc=5",
+  "clave": "acompanamiento emocional especialistas fortalecer jovenes llaman",
+  "capturado": "2026-11-30",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "4cfbdac3fddc",
+  "fecha": "2026-11-30",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Cuestión Entrerriana",
+  "titulo": "Salud mental en Entre Ríos: denuncian crisis laboral",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQVl3Sk15aXBNMXdnZEJMUHJGVDRoTDdPUTVibFNnM1EzOHRIcEJFdGpJb21RTEYzX3J2Xzk1VjNtVWRRM3IwODVPbEluNVZ1TS1Zc3dCLTlQWVc0Tk8ySFJRUUNBRV9DcUlyTTh4aXJfZGtSa1k0UXJnc1NVb05WWS1BbGtMX1ExZ1RXczBnVUxnSEVyY296ZW5pSThidEhMRGhqRWttS1BWdUJva2trTkxyak9VM2Z4Tmo3aUx3cF9YTUNxUVE?oc=5",
+  "clave": "crisis denuncian laboral rios",
+  "capturado": "2026-11-30",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "13a6c61e3e46",
+  "fecha": "2026-11-30",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Entre Ríos Ahora",
+  "titulo": "Convocan a un Festival por la Salud Mental en Plaza Mansilla",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOTFSOWtWejUwMDJrQXVlNXlUZlZMaGxxbDZYSl96a0dmbzFtNmY2ZF9ieHJ1dHB6aDJ5TExpWWtXemFUU3l1UU1MaUh3UlBza3dYYXlnV0RaSjBoaTZRYU4tVmlHeE9aemJOV0tRYXluc0RnZVVxbVdaalhmUkpUS09hRW5ZWnNlOTlub2pRcVVTUQ?oc=5",
+  "clave": "convocan festival mansilla plaza",
+  "capturado": "2026-11-30",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "8e3bbf9055c8",
+  "fecha": "2026-11-30",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · MX / LATAM",
+  "medio": "Criterio Hidalgo",
+  "titulo": "Con telemedicina, atenderán salud mental y adicciones en Tulancingo",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMjZvWTJ4cTFrcm03bEtGcXc3ZjhDQkRDY0g4bmh5VlhqdVJtXzIzaHFYNnhwaXpqNVZyVGNvNVFScnU3WVcxTEJqUXdGMkNCSjBvNXg3c1NLMFRaUllXRlF6ZmhUclBrX0cxRU5tQnFKeHp5a1IwSzRKc1ZHckNMdDZsbnVsNkNLdk9aNWJrTnd5d0FxVHpxRWNQZ19iS0NlZ2RwSkpXM3BpR2NfLTRXZ0tn?oc=5",
+  "clave": "adicciones atenderan telemedicina tulancingo",
+  "capturado": "2026-11-30",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental",
+   "adicci"
+  ],
+  "ruido": []
+ },
+ {
   "id": "eb3b710a5a43",
   "fecha": "2026-11-29",
   "carpeta": "02 LATAM",
@@ -19,6 +291,25 @@
   "ruido": []
  },
  {
+  "id": "a84a8f86d063",
+  "fecha": "2026-11-29",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Ahora Calafate",
+  "titulo": "Proyecto de Ley: buscan evitar el abandono escolar por problemas de bullying o salud mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVGZEYl9QTFZlcHZuSExrc2hwbUNvbW5HcUFYRGdhMTAyVDNyWGdGTjBhSzZ2aDhLTk5HWnFnd2RZeU81Vm56OUcyWHNJU2gwbDdJbzJtelV2VDNZczZoeUJnaXVJazV3VXdTc2JzN216UGIwUGRDamhjXzFyLTRUalJDUHZoVlhWOHViOGJvaTNnOXVTRzNVaVB3cjQ3MXMyeGZVWE84dEFJREQyWEZlbTBsdU5fcWNfQmxOdlBTc3JIcE3SAbsBQVVfeXFMTVpCWExlWmRxWDJURlhfR3pMXzZtczZVZ0FDcjc0dGk2V2hHRHVLM2ljVDhSWnN1TldlSFFwb2FrWXpvU1EzYVYxNk45VUttYWlDdzBHbk5JZlRKQkF5QXJVTTVPZTJyTzRYaFdvX19yaUpyaDJUZ1Mzbl93U0ppa29Ua3BMWW9oWnc0RXlPYmxGdzF6dUtEaE5CTjNha09qMGwyYXBRR21LalFlemR4UlZ5UWszQUxSMnFtTQ?oc=5",
+  "clave": "abandono bullying buscan escolar evitar problemas proyecto",
+  "capturado": "2026-11-30",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "7e561cf5465c",
   "fecha": "2026-11-29",
   "carpeta": "03 BRASIL",
@@ -34,6 +325,25 @@
   "categoria_auto": "otro",
   "topic": [
    "suicid"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "4aaf710c9361",
+  "fecha": "2026-11-29",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · EN sobre nuestros mercados",
+  "medio": "Yahoo Sports",
+  "titulo": "‘He was messed up’ – UFC teammate reveals Jean Silva’s scary mental health battle",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMkE1dUw5dmhBQ2E4LXk2MkVaZERkdlh4WmsxOGl0RFV4c0huMktRb0stclA0ZnNfQzVXVXlHN0hzSnlNRHctUTFjQlVvTmFoN282OUl5b0ZiUVJqWXRhdnRPNGZYQ3hQS3dQaXFMZWM3M1RiQUtobVdQU0RBbGswckVERjNjM1pxNDcxeW1n?oc=5",
+  "clave": "battle jean messed reveals scary silva teammate",
+  "capturado": "2026-11-30",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "mental health"
   ],
   "ruido": []
  },
@@ -225,6 +535,25 @@
   "categoria_auto": "producto",
   "topic": [
    "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "c97c73530206",
+  "fecha": "2026-11-27",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación (edición US, hl=en)",
+  "medio": "Times of San Diego",
+  "titulo": "IA y salud mental: lo que los padres deben saber",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPamp2YzRjUGRDWWhfczFMWndBS0Jzc1RpbWJRTGNOX0VObmJPRGhBbC1BVGEwLXhQM3RjNWNVcTk1anB3bVNMODZJMmtLbE5NbHhvZ0E5SWZKUkNHZ3ZOMFRtdlcyYTNwbHRnVUItUk9objVxbnUwMXpJNGhPNWNjQVhtVDU3TTE1LXZhZDBsei0ya1FuQWY0?oc=5",
+  "clave": "deben padres saber",
+  "capturado": "2026-11-30",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "producto",
+  "topic": [
+   "salud mental"
   ],
   "ruido": []
  },
@@ -39368,65 +39697,5 @@
    "salud mental"
   ],
   "ruido": []
- },
- {
-  "id": "0fb059af4d86",
-  "fecha": "2026-08-31",
-  "carpeta": "03 BRASIL",
-  "feed": "Conselho Federal de Psicologia",
-  "medio": "Conselho Federal de Psicologia",
-  "titulo": "CFP divulga resultado da seleção de pareceristas do Sistema de Avaliação de Testes Psicológicos",
-  "resumen": "o resultado do processo seletivo para pareceristas ad hoc do satepsi (sistema de avaliacao de testes psicologicos) foi publicado na quinta-feira (27) no diario oficial da uniao (dou). as regras da selecao de pareceristas foram divulgadas no dou no edital … o post cfp divulga resultado da selecao de pareceristas do sistema de avaliacao de testes psicologicos apareceu primeiro em conselho federal de",
-  "url": "https://site.cfp.org.br/cfp-divulga-resultado-da-selecao-de-pareceristas-do-sistema-de-avaliacao-de-testes-psicologicos/",
-  "clave": "avaliacao divulga pareceristas psicologicos resultado selecao sistema testes",
-  "capturado": "2026-09-04",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "03632bb69b18",
-  "fecha": "2026-08-31",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · MX / LATAM",
-  "medio": "El Ecosistema Startup",
-  "titulo": "Kaiser y Rogers: el triaje con IA en salud mental preocupa a clínicos",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVlY2Nk1MdFR0Z05mZldSd2xNU0FhOFo0YTNJb2Izb3VGYTBWNHFZcVIteEtNVWJ3SFhQVWZIRlJMbGtmSjlnYnNNaml5SV9RaDhaR3ZKdklwRUtKN0dQQXExU21qNERUVlROdVhtV3hkUFdJSHBicjQ2STlDNERUajA3YlB0a2VhQ1FRSzVYOXZmb2dzeVVyMkp4RmdpLU4t?oc=5",
-  "clave": "clinicos kaiser preocupa rogers triaje",
-  "capturado": "2026-09-04",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "producto",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "706f5b1908e2",
-  "fecha": "2026-08-31",
-  "carpeta": "03 BRASIL",
-  "feed": "Conselho Federal de Psicologia",
-  "medio": "Conselho Federal de Psicologia",
-  "titulo": "4ª Mostra SUAS: inscrições para a Etapa Sul já podem ser feitas no site da CONPAS/CFP",
-  "resumen": "tem inicio nesta segunda-feira (31) o periodo de inscricoes para a etapa sul da 4ª mostra nacional de praticas em psicologia no sistema unico de assistencia social (suas). iniciativa do conselho federal de psicologia (cfp), por meio da comissao nacional … o post 4ª mostra suas: inscricoes para a etapa sul ja podem ser feitas no site da conpas/cfp apareceu primeiro em conselho federal de psicologia",
-  "url": "https://site.cfp.org.br/4a-mostra-suas-inscricoes-para-a-etapa-sul-ja-podem-ser-feitas-no-site-da-conpas-cfp/",
-  "clave": "conpas etapa feitas inscricoes mostra podem site suas",
-  "capturado": "2026-09-04",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": [
-   "inscricoes",
-   "mostra"
-  ]
  }
 ]
