@@ -1,5 +1,492 @@
 [
  {
+  "id": "39ec3c09ed80",
+  "fecha": "2026-12-03",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "\"El tratamiento farmacológico junto con asesoramiento psicológico es el más eficaz contra el tabaquismo\"",
+  "resumen": "maribel cristobal, psicologa y coordinadora del area de tabaquismo de separ, desgrana en redaccion medica los principales retos del sistema sanitario para avanzar en la lucha contra la adiccion al tabaco y ademas : cataluna trabaja en una ley antitabaco propia para bajar el consumo al 15%",
+  "url": "https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261203/el-tratamiento-farmacologico-junto-con-asesoramiento-psicologico-es-el-mas-eficaz-contra-tabaquismo/366438_0.html",
+  "clave": "asesoramiento eficaz farmacologico junto psicologico tabaquismo tratamiento",
+  "capturado": "2026-12-03",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "psicolog",
+   "adicci"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "b5404935c8db",
+  "fecha": "2026-12-03",
+  "carpeta": "04 GLOBAL (solo con ángulo local)",
+  "feed": "Fierce Healthcare",
+  "medio": "Fierce Healthcare",
+  "titulo": "<a href=\"https://www.fiercehealthcare.com/providers/spotlight-neurodivergent-adults\" hreflang=\"en\">A spotlight on neurodivergent adults</a>",
+  "resumen": "fierce healthcare senior writer anastassia gliadkovskaya sits down with lexi henkel, an investor at maverick ventures, to understand the evolution of adult mental health solutions.",
+  "url": "https://www.fiercehealthcare.com/providers/spotlight-neurodivergent-adults",
+  "clave": "adults neurodivergent spotlight",
+  "capturado": "2026-12-03",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "deal",
+  "topic": [
+   "mental health",
+   "neurodiverg"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "dbd2fa634972",
+  "fecha": "2026-12-03",
+  "carpeta": "04 GLOBAL (solo con ángulo local)",
+  "feed": "Fierce Healthcare",
+  "medio": "Fierce Healthcare",
+  "titulo": "<a href=\"https://www.fiercehealthcare.com/regulatory/ny-behavioral-health-provider-pay-71m-covid-19-era-medicare-fraud-scheme\" hreflang=\"en\">NY behavioral health provider to pay $7.1M in COVID-19-era Medicaid fraud scheme</a>",
+  "resumen": "an investigation found the provider submitted approximately 50,000 fraudulent claims for telehealth calls during the onset of the covid-19 pandemic",
+  "url": "https://www.fiercehealthcare.com/regulatory/ny-behavioral-health-provider-pay-71m-covid-19-era-medicare-fraud-scheme",
+  "clave": "behavioral covid fraud medicaid provider scheme",
+  "capturado": "2026-12-03",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "behavioral health"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "15b9496263d5",
+  "fecha": "2026-12-02",
+  "carpeta": "01 ESPAÑA",
+  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "titulo": "Almirall capta 2,79 millones del CDTI para desarrollar una vacuna de ARNm en dermatología",
+  "resumen": "empresas cristinareal junto a certest biotec la multinacional biofarmaceutica almirall ha dado un paso estrategico decisivo en su apuesta por las modalidades terapeuticas avanzadas con la obtencion de una ayuda publica de 2,79 millones de euros concedida por cdti innovacion . la compania con sede en barcelona -fundada en 1944 y referente global en dermatologia medica con unos ingresos totales de 1",
+  "url": "https://www.diariomedico.com/medicina/empresas/almirall-capta-279-millones-cdti-desarrollar-vacuna-arnm-dermatologia.html",
+  "clave": "almirall arnm capta cdti dermatologia desarrollar millones vacuna",
+  "capturado": "2026-12-03",
+  "puntos": 12,
+  "prioridad": "A",
+  "categoria_auto": "deal",
+  "topic": [
+   "terapeut"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "fd2831e6ae23",
+  "fecha": "2026-12-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "TeleSíntese",
+  "titulo": "Comissão aprova regulação setorial de IA para proteção da saúde mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYm1oNWhMank4dDJuaE44Y254dl9fbExCcDFuV3ZTeFgxczZWTUFsdFUxdVVSaVZObkUwSnI1MUdGUFFIUVJUWGtTRXZ1MXF4WXU5bnBVNmFGak1JWWd4U29IZmd0c3h1a0Nfb2xsT2VjUXY0cE9YNUlTUkMyYTVtYVZTMUY2Y2pRbnpFeG1IYmU0Q3NqOGR4RWtMZjNiVjA?oc=5",
+  "clave": "aprova comissao protecao regulacao setorial",
+  "capturado": "2026-12-03",
+  "puntos": 7,
+  "prioridad": "A",
+  "categoria_auto": "producto",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "17079848dc79",
+  "fecha": "2026-12-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES deals",
+  "medio": "Cartagena Diario",
+  "titulo": "El SMS crea 41 plazas para reforzar la red pública de Salud Mental, con una inversión de más de 2,7 millones de euros",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNEpxWU01aTlnLS0tMlpUYlVVWWdlbzdQYjhiRVBoUGdpRUk0SUs1X1NoVUxOY1dYc1hOVFpCVlY3Ym1FM20xdVF2Nkt4ZDdzTUtIUjhfQy1EeGF0MUJrN1QwMU9rM2s2R0J6bVpfZ1Y2YXUya1NteVZPTHF3ME4xR0JxVVFsajFUWGU3ZTFJS1lNS3lLVlg3ajdR?oc=5",
+  "clave": "crea euros inversion millones plazas publica reforzar",
+  "capturado": "2026-12-03",
+  "puntos": 6,
+  "prioridad": "A",
+  "categoria_auto": "deal",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "8b0cea898d48",
+  "fecha": "2026-12-02",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "La IA 'marca España' que revoluciona el hallazgo de fármacos: \"Encontramos candidatos contra la depresión en dos meses\"",
+  "resumen": "jana selent, ceo de confai, avanza a redaccion medica las claves de esta herramienta pionera que busca hallar nuevas terapias para multiples patologias y ademas : la ia detecta 209 tumores de pulmon no diagnosticados previamente en 41 hospitales europeos",
+  "url": "https://www.redaccionmedica.com/innovacion/20261202/la-ia-marca-espana-que-revoluciona-el-hallazgo-de-farmacos-encontramos-candidatos-contra-la-depresion-en-dos-meses/367235_0.html",
+  "clave": "candidatos depresion encontramos espana farmacos hallazgo marca meses",
+  "capturado": "2026-12-03",
+  "puntos": 5,
+  "prioridad": "B",
+  "categoria_auto": "producto",
+  "topic": [
+   "depres"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "bfe51ab5562e",
+  "fecha": "2026-12-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "GOV.BR",
+  "titulo": "Ministério da Saúde lança cartilhas e podcast para qualificar cuidado em saúde mental de pessoas expostas à violência",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOcWNKTGdvbVFnUHlnRUdzN2JvZHJMcnlsb001eVVHWHlvTXJPb1JqN0Q5OGVFMG9VVDZvTTdUeUxwQlp5MHZwWTNLQUNiT1dNMUJhcFNUZXo0MXUxZHdvWXMtaXJSd3JHZWFWbF9YTDlsOUlnekJ4VFYwbFVQT3BYejR2NHNsdkZDd2tSS1pfQTZpdjRuM1ZBNklLY3Q5NnV6bEtxZnFSVkxmVXRrU2RRT0pvbnBqN01iRVJFWE9vTVNsMkYwUUhqUXJxR1JJLVJ2SVRlZVZsVzFwRG9XdFltUlpiZTZ4TnZtYWFZUW5YMUZldWtNa2V3WEQzLVJFZ0xWNUNOa1ZWTVN6TGZf?oc=5",
+  "clave": "cartilhas cuidado expostas lanca ministerio pessoas podcast qualificar",
+  "capturado": "2026-12-03",
+  "puntos": 5,
+  "prioridad": "B",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "6d23954020f7",
+  "fecha": "2026-12-02",
+  "carpeta": "01 ESPAÑA",
+  "feed": "https://www.consalud.es/rss",
+  "medio": "https://www.consalud.es/rss",
+  "titulo": "c. valenciana | La Comunidad Valenciana incorporará 65 psicólogos generales sanitarios a la sanidad pública",
+  "resumen": "c. valenciana: la comunidad valenciana incorporara 65 psicologos generales sanitarios a la sanidad publica",
+  "url": "https://www.consalud.es/autonomias/c-valenciana/la-comunidad-valenciana-incorporara-65-psicologos-generales-sanitarios-a-la-sanidad-publica.html",
+  "clave": "comunidad generales incorporara psicologos publica sanidad sanitarios valenciana",
+  "capturado": "2026-12-03",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "c920ae00ca07",
+  "fecha": "2026-12-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Infobae",
+  "titulo": "Salud mental y ludopatía: la ley es un avance, ahora hay que hacerla cumplir",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOVdkQ2RZQ2xBWWVObFFsZnlqV2xUZ2NjSnFxZnc5YnhObGRPYXl6Z05YbzZfUkhrRUd1VXpab1U3aGloYUJ2YTducDZnckNNdFFhZVhDN3cyTTFRVHF1bHZCOHRpYzNGNVlOUUhfemtNOG50WFhVOXZNeU5KaThnVzMweDRCbGVtZUZqTFZHcHJwd3p4djY5ckoyQzhDaXVGbXMzNnd0OTVfMkxVenJzaHlRWlZ2aEFoT0HSAdQBQVVfeXFMTTJhc05pVkpOcXVmQ2VoMGpYWDVPME9fYVB6cmh2a0U5dHQwRnoyQWtSVzdhdXctd29VNGoyLV93V1ZwY3BYXzFBbWxpWElZbURuRDM5T0t6d1QtQW4yMjlkVEZUS0tmSDNST29RSEVfRU9nNmZVclNySkVvSmF0R1h6RUtIM09YbUlQX2Vid25lbjdhbGRGWVZlSUduNUJZM294cWxOQ3p4WWYxdGxFVDA0R3F3dXpqQk5WWXAtQU5leXRNYlI3UnlmaWpnVWp1bHpqeVU?oc=5",
+  "clave": "ahora avance cumplir hacerla ludopatia",
+  "capturado": "2026-12-03",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental",
+   "ludopat"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "4a73914e8806",
+  "fecha": "2026-12-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "La Izquierda Diario",
+  "titulo": "Contrarreforma de la Ley de Salud Mental: construir un movimiento para defender la salud pública e integral",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN0NCS1ZQMkZwMzFiY3BodFM5QmZ1V1Q3Z2dkV1R6OHVOOWxyVDlYUW00WHZnQjZHOUpNZjlYeDNRR1hVTkpVLTV2YkZXeDBhQmQtaGxuaG5NNWlLSHoxSU9vamJ0UXdBN3VKSlVRYkVoc21SM2RMWGpUSlpXbHV4TkVFREZweWFDRUxlS1g0SFpEeDg2bnEybEZ3Ykw2Mnp4T1lBMHBleFdZRE95VllKUDJmaVJoSTJUaUNKSVRMeDZDTzBVejJrMThqY9IB0wFBVV95cUxPa2FCX3VJVFlJakx3MW16bVpPUU5sUWpsNDdzY1BEQ3g0V096X3lDTlVuMHZSbi1VUjFjdmJoUktmUGhpTDJpbkUyOGRjUWFfZTJxTUNkY2VMU2RCbUZsTXVRMnJTY0FWOEdTM2t6R08xblhBdW1DWFVfeGUzZ2dvSlJGYTFxSW1vN0Zia2pUMVpDTHVxQlM0ek1mU2FuV0drOWZ2QldyWll4Qm9JT282M1hoV3pvNmU4d3FSQ2tWVVdYWnMydGozRGdfNS1kZGF0MGNr?oc=5",
+  "clave": "construir contrarreforma defender integral movimiento publica",
+  "capturado": "2026-12-03",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "6bfe8e8db7b1",
+  "fecha": "2026-12-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Alacant Extra",
+  "titulo": "Sanidad abrirá el 14 de diciembre las bolsas para contratar a 65 psicólogos en la Comunitat Valenciana",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVEs4RzJRN1U0ZXBZcFVSbjcyWXduVkJyMEFRZ2ZLRi1jU3F4RXlZTGtwaW1yZ19jMzdtVzktUGhuOEJCdWx5WFFGN0hkcUw4Xzgxak1weDBHSDIxQ0NjZ1hJclgyc0pjX09kS2c2NjhCa0NqWV9iUEs1b2JvYW1wUlhyeXFoR3RUb1lVUy1TUFgtX2FndTlfRE1Xd1J1Wi1KaGo4cG5NeEh6N3ZFN3lyR0N0cUxKcFJ3aWxxRTdMaVhWR19IRmhnczd1MmlKN2lMcllfUG53?oc=5",
+  "clave": "abrira bolsas comunitat contratar diciembre psicologos sanidad valenciana",
+  "capturado": "2026-12-03",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "e4de9e782cbb",
+  "fecha": "2026-12-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Prefeitura de São Vicente",
+  "titulo": "“Sorrindo Adoidado”: São Vicente lança projeto para ampliar atendimento odontológico a pacientes da Saúde Mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQmhTOF9Fa0xnbWNqSWpEcmx2X2pZZjNDX2tyc3ZsYzNoNlN5SXhsb3VJV2piWmxBbXJGZ2lQMWV5S1RTaDdFOGJvODZ1aU1UbWJwZWNRR2J4NHdjS2gwNmw0SmxTUmRFME9GdTVuWEE0M3RiN2RmX3hMTWF5WU1ZeDhGNjJWNVFHSWFDb3B4T2Q4UDNURmxjRmlpcGFEQzJhSUJGbk94RU51SjVSQnluM1dwQ3FDZWRwMzVMTzVqc0tkM3phd2xRcE9jcmNGTWNhYkdaRmRXbmxhTHpMOEJOeERkaVRHN2ZHcnhzRU1fWEVQTW8?oc=5",
+  "clave": "adoidado ampliar atendimento lanca odontologico pacientes projeto sorrindo",
+  "capturado": "2026-12-03",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "producto",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "e216871ce132",
+  "fecha": "2026-12-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Información",
+  "titulo": "Sanidad abre las bolsas de empleo para contratar a psicólogos generales sanitarios",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdlVEOVd4U1NORTlTOC05Z25DcG91NFYzbDNtOGZocHE3bWRDaWxQdHdWMW83bDgwQVRQMjBLLVFFUzEyakU3MzhuU2U2YnJGQ1V2V2hWcFFVa19wTHdZaGVIem42Q0JySENkMGdGZC1iVEU1RzN5OXVGbmRNeUpoampSQ1JUWjgtNGF5eUVwSXlQeGVSSEpGRWI3aVU1T3RBbFBnUExVWjZjNWpOOTEtYmZRNk9zSGhKX21XWGxTOHZUWTdoVGlEY9IBzgFBVV95cUxNRFpRSzlBc196cFJPdl9kT3V2WlQ5eXR3V0RtZ1lTcEd4OU5KLWc5V2NuWmptcGxXdGpqVzNFd1ltSHl4OGdxZ20tajFMajNHT3JZVlFRd2QyOHo5Q0E1bWl3Y2VDZklVMlVfVTNZaWZVazVGWlRBV2pUOGpCYXgtVnI3ZS1pX0g5RHFDSWJDaXZ0TzgzS0Z0LVBNR2RfM3lsQlJyZklESkF3Wm5RYVZhTE9mekxvWG9TeVB4eUtHWlI3SmltMXdnODlwaDgzUQ?oc=5",
+  "clave": "abre bolsas contratar empleo generales psicologos sanidad sanitarios",
+  "capturado": "2026-12-03",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "b12b97e6bc74",
+  "fecha": "2026-12-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "AFmedios Noticias",
+  "titulo": "La salud mental ya tiene una ley, ¿pero tendrá presupuesto?",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaXAtZUY4U2pHWTdWZVpoM1JGRGNmVlZLcVU4dDhDY0RaZUpkUl9VcUd1Wjd4S1gtc2JvR292VnRlUzRQTDA2bGZUVlRlajRlZmFHOEFlajhjMGxkNnFMWEM4VnBmUm4yVnlZdlRrNWQzMWpmRGNZZ0lBMzc2OFl1MDRHNjIxWDJTLVE?oc=5",
+  "clave": "pero presupuesto tendra tiene",
+  "capturado": "2026-12-03",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "e42bb45c0938",
+  "fecha": "2026-12-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Primeira Hora",
+  "titulo": "SAÚDE MENTAL | Lei de Thiago Silva institui a “Campanha da Desconexão de Telas”",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUWZJanNXUlFnWjVxaDgxRTZ3UjNjdVFwU3lNRjlydGw5aDBpOHFQanZURVBWUXUyZGdveERrNUt3WUk1VGxYb1dvVjlZR3pUTGZicG11TVRHbG5UY205QWhpUkYzVUFkdkJzS3BBS0VYUExod19jaUU1d3lxN3VWS0hLdVBMOFBGN2I5UVJ1TjlBcEx2TjVza0huNlhtSFJjSzNPcTFiRQ?oc=5",
+  "clave": "campanha desconexao institui silva telas thiago",
+  "capturado": "2026-12-03",
+  "puntos": 1,
+  "prioridad": "C",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": [
+   "campanha"
+  ]
+ },
+ {
+  "id": "c01ffee93c76",
+  "fecha": "2026-12-02",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "¿De verdad el nuevo modelo de IA de Google es capaz de predecir la reacción de las células a los fármacos?",
+  "resumen": "google lanzo anoche su nuevo modelo, cellgemma, afirmando que es capaz de anticipar el comportamiento celular ante un medicamento. analizamos su impacto con el experto en biologia computacional alfonso valencia, de icrea y el barcelona supercomputing center. y ademas: la ia 'marca espana' que revoluciona el hallazgo de farmacos: \"encontramos candidatos contra la depresion en dos meses\"",
+  "url": "https://www.redaccionmedica.com/innovacion/sanidad-digital/20261202/de-verdad-el-nuevo-modelo-de-ia-google-es-capaz-predecir-la-reaccion-las-celulas-los-farmacos/367468_0.html",
+  "clave": "capaz celulas farmacos google modelo nuevo predecir reaccion",
+  "capturado": "2026-12-03",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "producto",
+  "topic": [
+   "depres"
+  ],
+  "ruido": [
+   "que es "
+  ]
+ },
+ {
+  "id": "575f262bf6d9",
+  "fecha": "2026-12-02",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "Martina, la psicóloga que repetirá el PIR las veces que haga falta: \"Somos personas, no máquinas\"",
+  "resumen": "tras estudiar hasta 12 horas diarias en su primera convocatoria, martina explica a redaccion medica como ha aprendido a gestionar mejor el tiempo, la autoexigencia y el descanso para afrontar el examen \"con mas equilibrio\" y ademas: la enfermera escolar que busca plaza en el eir 2027 entre el trabajo y la maternidad: \"tengo que intentarlo\"",
+  "url": "https://www.redaccionmedica.com/formacion/estudiantes/20261202/martina-la-psicologa-que-repetira-el-pir-las-veces-haga-falta-somos-personas-no-maquinas/364070_0.html",
+  "clave": "falta haga maquinas martina personas psicologa repetira somos",
+  "capturado": "2026-12-03",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "934286d72f69",
+  "fecha": "2026-12-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Revista GENTE",
+  "titulo": "La historia de Juan Pablo Talavera: denuncias, controversia y el debate sobre la salud mental en México",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSkFONWhiOUZCQURpVDRKLTVnVVowTzhGYnIwTFJ3dUFyNFk1TFkxajZEUFRlRGthZlNLcmdtVDc5eHlQdDhsUk1ScUswR3dfQlczSWVFUU9fNVFaMkQ3NHEzWXFXZHY2QlFrN3BUQjZ0X3Q3Vng3QjFJcWJNMnk5NFU2WDlrOFpwRDZCT2NqMHpOZDNoTzMtNVNwOUpMNVV5UDNsYlg2MEdPUmVVYVYtZ1Rselluc2l5X0ZpRzEzX0FtYTdxSnZVajhkZFEzVkg5NUJOaHZ4aGNtcXpYMDhKUE1jZlgtcW9RdXc?oc=5",
+  "clave": "controversia debate denuncias historia juan mexico pablo talavera",
+  "capturado": "2026-12-03",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "e52c7911cd13",
+  "fecha": "2026-12-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Entre Ríos Ahora",
+  "titulo": "Designan directora de Salud Mental en la Provincia",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVkRvQ05RY1NkTmlTWU5BN2E3RjVDRTYtZ1ZDTWpWVTVuVnNPYi1UYjVSVVdkejBWTy1jaHJJMmJ3b1lQWklkdUh0ZHE5ejRwOGYtVW00OXAxaFkwOWVhZ2F3WU04YVMyQ01PbkdEcXhWdHZnaWY1YUVudjBBODctUGJDMXM?oc=5",
+  "clave": "designan directora provincia",
+  "capturado": "2026-12-03",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "296042b92062",
+  "fecha": "2026-12-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · MX / LATAM",
+  "medio": "Radio Nervión",
+  "titulo": "Seis alumnos de Erandio crean una app por la salud mental de los jóvenes",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYjIzU3A1alRiU081cmhvaGQ1RFZCeGw2Smd3SW5rZjYyRFQyZ2lGa0kyckNBS1RqT2RBUDM2SkMwSFh4R3NvaVhWSlFvU2dWdlpOUGZqWlVNc0tpTlI5OTc1Z2s0SWx3bktELU1WSDhOb2kwbTVlMmdVTEFuc0NBSXJTcWVLZExwNm83NXlmWHhTRS1YbWtHSlZYY1FQNkZrYWNPbkdwdEtZV2UwNkYxUGtrYw?oc=5",
+  "clave": "alumnos crean erandio jovenes seis",
+  "capturado": "2026-12-03",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "b1e4c99c498c",
+  "fecha": "2026-12-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · MX / LATAM",
+  "medio": "Business Empresarial",
+  "titulo": "La salud mental lidera las preocupaciones sanitarias globales y redefine las expectativas sobre el bienestar",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZy0tWkRJVy1idldRQS1zd3NzbUFhNnhFbFBJbEdWVHFCZ0dZMUNlbzJSOGQ2Y3l0WFIxRVBsdHdDWUYtbjZsRWFaWlJQamNtX3laeTMtV0NlZkRxdHJpU0s4MG15YlByZGJZTWlJOXA3RzRzYll4NFUwajlYSHZqM1ZFWWF1QW9Oc2VhZ2FMVWJReXZjd01kSzlYRGhIUjNrdHNMSEw0aEpfU1Z1SzlmRjg4QXJMUTFzWE9MaVJhc1JPSU9qdTdSSm5mcklRT0daN1ppdjB4WUZDaGs0cFlsV01R?oc=5",
+  "clave": "bienestar expectativas globales lidera preocupaciones redefine sanitarias",
+  "capturado": "2026-12-03",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "33714493eedc",
+  "fecha": "2026-12-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR deals",
+  "medio": "Prefeitura de Penedo / AL",
+  "titulo": "Primeira sede própria do CAPS de Penedo representa investimento inédito em saúde mental no município",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLXJmODNoeTBzb3J2SnVJbmVrLVFLdjZLNmFpSzRzeWF3a0V6X3REbVRuSERhMDJlS1ZmSkx6SDhORnAzVEtiakRuTVZaMjkwSWc3QTZpQTZJZDV5QzFudmFoN3pZajU4MXJNN0F3NmUyZ19ibndlRDBmMWhPM3RJZGFrN0EtWTlCU2ZHeEtKODlfd0FseGR2aWx4X3JSWUhnaDRxVjU3cURQdWtDLWZCVjItV2x3QWFLMEZ2N29JLWV2TjNxZUhDSm9nN085OTFZOENJ?oc=5",
+  "clave": "caps inedito investimento municipio penedo primeira propria representa",
+  "capturado": "2026-12-03",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental",
+   "caps "
+  ],
+  "ruido": []
+ },
+ {
+  "id": "3f183487ead2",
+  "fecha": "2026-12-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "cimacnoticias.com.mx",
+  "titulo": "La detención migratoria y la salud mental de las personas detenidas",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSUY3YW5ScTBydmZaaS12VHBUWDhlRkc5bHZTVXZGV2RmZFc4NGVucmR3OUFWeDRmWEhkMlBFWXJZbVJJU0ExVGRJbEJlX0FBUnZHQkZLSUltMHhRNzRJMmxabTNEMXVCcEtLRXJzMFhtTC01UzNQeE1sSGZXdTdndVZOUTdGZjdCd3k4THVHM3NmdzJFQTBuR2ZiampsVDBSc2ItaXdtUkw3aXRJ?oc=5",
+  "clave": "detencion detenidas migratoria personas",
+  "capturado": "2026-12-03",
+  "puntos": -3,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": [
+   "detenid"
+  ]
+ },
+ {
+  "id": "30cf1835f8b4",
+  "fecha": "2026-12-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Prefeitura Municipal de Sapucaia do Sul",
+  "titulo": "Seminário Municipal promove diálogo sobre saúde mental e educação ambiental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0VMSzlBYjI4MEplaHprNlhaWHJ5VHkwYU9JTTNzc1duX3paWHB1VGpJdVd3NDlmYVc5MlFyUFVrTzdDclU1eTJTVU0xQ1dMT2xTcUxHZnNDVnNRWDBaZzhmMmF1eEc4UzBOcy16cGJmSjEyeEVZX3Z6MVROcEg0dUkybk45R2s3VF84R2ozOHhoRDJXNnh6R1dKOVNWVWlnZDFlVFgtUjVfMFUtMjVLZXZHOXgzcHNRVVdkZUZR?oc=5",
+  "clave": "ambiental dialogo educacao municipal promove seminario",
+  "capturado": "2026-12-03",
+  "puntos": -3,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": [
+   "seminario"
+  ]
+ },
+ {
   "id": "ba0ab0df53b2",
   "fecha": "2026-12-01",
   "carpeta": "01 ESPAÑA",
@@ -289,6 +776,25 @@
   "categoria_auto": "otro",
   "topic": [
    "psiquiatr"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "63ae867f8ef4",
+  "fecha": "2026-12-01",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "chunta.org",
+  "titulo": "CHA reclama un plan de choque integral para reforzar la atención a la salud mental en Aragón",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSmJQWDMyVGRyRVZkQS04N3FlZ3JJUmxXWkwyMTg2T1BRWWx2Tnl4b0s2Yy11NmRHV05oQUtyRWl2SkEtQWtROEtLZzYzMHljcHFPa1VPdlVPRzNDb2c5akRnczFSMllra1NLdGk5bWw4bjhOYzlBVmMxSGcwSFVPYUhLWllxbnlIaTl5N01Wa25OZTlDX2tjcS1KR3FBcmExYXc3QmRjeG0tN3p5RFp4V3VwZFVuS2c?oc=5",
+  "clave": "aragon atencion choque integral plan reclama reforzar",
+  "capturado": "2026-12-03",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
   ],
   "ruido": []
  },
@@ -27303,6 +27809,25 @@
   "ruido": []
  },
  {
+  "id": "16d3ce6ecc64",
+  "fecha": "2026-10-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · EN sobre nuestros mercados",
+  "medio": "BBC",
+  "titulo": "'Here for Chris' mental health initiative launched",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fRW5sN2xINUhlUTdERVZPRktqaGNRcXhncDctMFh3Z3dkLUpRcl9oQXFBRzc0M1c4Vmo5Mk9EcGtlMXFUb0xfLWQ5VEFmQUhNQXpmZkRsRk1JUnc?oc=5",
+  "clave": "chris here initiative launched",
+  "capturado": "2026-12-03",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "mental health"
+  ],
+  "ruido": []
+ },
+ {
   "id": "3dbcfcdf693c",
   "fecha": "2026-10-02",
   "carpeta": "03 BRASIL",
@@ -39242,376 +39767,6 @@
   ],
   "ruido": [
    "evento"
-  ]
- },
- {
-  "id": "8eb7e29caac2",
-  "fecha": "2026-09-03",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "La Capital",
-  "titulo": "Estaban en situación de calle, pero gracias a la ley de salud mental son dueños de su propia empresa",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNa2RkbVNQM3BJT1hNb3hsZU5kQ3pqT2lPdUN0X1pUQjZaV2ZBQnlHWk9jVTU3NnUtRnB5UGplTkFZVnlDLURBU3QyS19rYzNNWmlBUVVvTWY0azM1M1BmckRTX3FZaGJBX19wcG1DS2JrdUloWlgwd09ydnNjOXFkZnNkUHZjQWZyNDNHQWZhOVlLZHZKU0lzMjFPNVphNUVtLVR4TmhRRHhzV0NNMG9KWnZwMFdUYy11Vm8tX19vbTVvcWFEM2szcGdEejNKWW90S0tCSFNB0gHbAUFVX3lxTE9MSEtzRWVvQkNqQ3dKZm13RmptdVRHZlB0bzU5cl9TRXlwMlhPSWx3YXJSN3NKNzk1WDgyTWtTNTJ1WGxraFpKYW41RThQeXZ4Rkdnd3JQbFgyUDJDcTM2ci1xNVMwX2Y2RmVWTjlMRnRFbml3NWdrTzhrM0pONENEQm1IYkh4TUd6Wnk1a1Z6NWFOYW11VHlRTUNjcXgyOFIydjBKQ0gzTXkxRm5QLVZlVUFHeXJfNTRGcVFuamZKSjRiN2syTEY0LV91OXg4NE5FUERGM1cxZEdMdw?oc=5",
-  "clave": "calle duenos empresa estaban gracias pero propia situacion",
-  "capturado": "2026-09-04",
-  "puntos": 7,
-  "prioridad": "A",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "e8a8ba8bd09d",
-  "fecha": "2026-09-03",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR deals",
-  "medio": "Times Brasil | CNBC",
-  "titulo": "Selena Gomez é processada por investidores de startup de saúde mental após aporte de US$ 1,2 milhão",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVHBIUGZERVBlQ2NLLVdjeTVSV25qNVJUMTUzNDJoYU5kUjR6UVd4eEFQNDcwN1RpcU1SVWU5UFBqTHdEa1ZQYkZTTWlPN05KRGFXa0lmY05mQjZkc25vM1l3b09hOFBnUndEYUpqVzg0NnlialFzSHBsLU84YkFrYXczS2F6emhrLWxRRmE4QWtiRFg5ZE9lLTlKTFA2Y3E0UFNrS0dUTFBKcW5BeEFXd1pRUXg0TV85ZFZQdUE2SktQLWVMbENJWGJTTHhnRkxDaUt30gHTAUFVX3lxTFBUcEhQZkRFUGVDY0stV2N5NVJXbmo1UlQxNTM0MmhhTmRSNHpRV3h4QVA0NzA3VGlxTVJVZTlQUGpMd0RrVlBiRlNNaU83TkpEYVdrSWZjTmZCNmRzbm8zWXdvT2E4UGdSd0RhSmpXODQ2eWJqUXNIcGwtTzhiQWthdzNLYXp6aGstbFFGYThBa2JEWDlkT2UtOUpMUDZjcTRQU2tLR1RMUEpxbkF4QVd3WlFReDRNXzlkVlB1QTZKS1AtZUxsQ0lYYlNMeGdGTENpS3c?oc=5",
-  "clave": "aporte apos gomez investidores milhao processada selena startup",
-  "capturado": "2026-09-04",
-  "puntos": 6,
-  "prioridad": "A",
-  "categoria_auto": "deal",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": [
-   "selena gomez"
-  ]
- },
- {
-  "id": "5f5a8bb63844",
-  "fecha": "2026-09-03",
-  "carpeta": "03 BRASIL",
-  "feed": "Conselho Federal de Psicologia",
-  "medio": "Conselho Federal de Psicologia",
-  "titulo": "CFP intensifica ações para implementação da lei que determina a contratação de profissionais de Psicologia nas escolas",
-  "resumen": "no primeiro semestre de 2026, o conselho federal de psicologia (cfp) realizou diversas acoes de articulacao institucional e producao de conhecimento para contribuir com a implementacao da lei 13.935/2019, que determina a contratacao de profissionais de psicologia e servico social … o post cfp intensifica acoes para implementacao da lei que determina a contratacao de profissionais de psicologia nas",
-  "url": "https://site.cfp.org.br/cfp-intensifica-acoes-para-implementacao-da-lei-que-determina-a-contratacao-de-profissionais-de-psicologia-nas-escolas/",
-  "clave": "acoes contratacao determina escolas implementacao intensifica profissionais psicologia",
-  "capturado": "2026-09-04",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "025b21bacb0a",
-  "fecha": "2026-09-03",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Eldía",
-  "titulo": "Salud mental en Canarias: más de 1.500 pacientes acuden cada mes al psicólogo de la sanidad pública",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ1EyelpEN1UxU3dvaWFpTm14REZrZVhxQ2k0OU53bkZHN29NSW5aUFJXYzEwRWJwQU9ZX2xPN0tEMXV0M3JUY1NuNHNZejd2d3RhS1BLTkFEWVF1WTdRQWNCWk9tYXZGNnNVd042ck84QjMtTmhIUENUcXQwYjhCMHVkeUJVR1VwRU5n0gGQAUFVX3lxTE96RkpHUTZWZmp5SFlLNmw2WTZ2RFNIZFpnZVA0QlRFdEhzdm1hZTJ6Tkl5MzRIMjFFRHdVZzktS2hfdWlOVjNrRExBblNTdlMtSmhmSjMyUkMwdHc0QVowam5wTzVVdlBHUjJMR3p6cnk4QTl1UmRFaW0yNFdXR3FGR1pqYWFfUGRMZkNDaTFpeQ?oc=5",
-  "clave": "acuden cada canarias pacientes psicologo publica sanidad",
-  "capturado": "2026-09-04",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental",
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "ea2ad6660c90",
-  "fecha": "2026-09-03",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Dossier Político",
-  "titulo": "Presenta diputada Deni Gastélum reformas a la Ley de Salud y de Salud Mental en Sonora",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdk5QVXp3Q2loY2VtcTdsdmc1N1NOcEVEMkJCUW5Ga1U1eFcwY3hLT0pjYjJKaFp3YVRYMlN1cklIRjNSSDJMZ0RXMUpkTW91MzJVZFlueWV1ZGVJaHFlTWdqREtQR3ppbnRsdlMyT0FpV2hSSC1reFd5ZmJGeUZSTG1Ya18yTlZkV0FBNDA1OFJSTUtWZlVraHQwM0pwZHI0X1BuV2hUTmpDeUZpaktXZHhyQXdlRFZZM3A5bGFFbFJSbS1j?oc=5",
-  "clave": "deni diputada gastelum presenta reformas sonora",
-  "capturado": "2026-09-04",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "64be87f6a26d",
-  "fecha": "2026-09-03",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Primeira Hora",
-  "titulo": "Setembro Amarelo: lei de Vinícius Amoroso reforça atenção à saúde mental nas escolas de Rondonópolis",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3dNcGlVd0VIRXlEQzN6eGNPbGJfNjhiaHNjMl9EcXd4Q0NnVXhKU3h3ZFpGdEZ5OW1ydVAwVXo5X043RmFOZkhxMHN4NDNoN3RobjExTjhNYjhFS1NrVFREaHFNSnJWQ292amNZUXZUS1p3Q3BqVHloVDFDUWdsX3gtTi1xWmktbS1BMUpXZk5sdnBGLUhkM1FyYzVHbGRlNXlVNTVIbHRIQ1h0TDAxeXM4VnhCUjhqeS1fZXlUT01KWEVyRllV?oc=5",
-  "clave": "amarelo amoroso atencao escolas reforca rondonopolis setembro vinicius",
-  "capturado": "2026-09-04",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "a2578c28ce30",
-  "fecha": "2026-09-03",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · EN sobre nuestros mercados",
-  "medio": "mexicobusiness.news",
-  "titulo": "The Week in Health: Mental Health Strategy, Public Funding Boosts",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV2dKYmdEbmI1VE1rUzJhNHpzU1lzRXNRTHc4RXpfZW5heVJDMmhSSlAyWWVzYi1OM2dTM1dxdlNzUlpyRGZfTUI2WGl1TkFLelVvYTBlV0RlVGpPdjlaZ3FkbFZ1R3RJS1RkWGhuU2lsZk80dWpaY1kxV1BGbngzR2cwblIwSEpvcHIxaVZPSmpqSFpvVnpmWEt1ZEk?oc=5",
-  "clave": "boosts funding public strategy week",
-  "capturado": "2026-09-04",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "deal",
-  "topic": [
-   "mental health"
-  ],
-  "ruido": []
- },
- {
-  "id": "0fe40a36cea2",
-  "fecha": "2026-09-03",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Proceso Digital",
-  "titulo": "Diputado pide aprobar una Ley de Salud Mental ante creciente afectación psicológica",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3V3M21zOXByeUluS0N4bTRSNmRtXzNOdkNaaEZHZEUyazdUMzhGZmtRNzRRVTdEMk5YVWJsNHk2aENtd0ZsN3FLV0VZUDNaSXRHejh2WnlweEF0dUhvU1BSd1ZUVk5YSVpJSDRVWU5iWGVLX29oWFBBR2l3YlAyMmZsbXBJdWZaNXNzdDh0SlpONjdjNGVCSmh2MnplMzVPZE1Mb3JB?oc=5",
-  "clave": "afectacion ante aprobar creciente diputado pide psicologica",
-  "capturado": "2026-09-05",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental",
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "feeef74ead7f",
-  "fecha": "2026-09-03",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Senado Federal",
-  "titulo": "Proposta de cidadão sobre exercício da psicoterapia vira projeto de lei",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY2RMdnNUY0ZxOFJHc3Uxak5UWmRxVFpFdFg1dUFhRXJYTGFHRDBiQzVha21YbFRORXJ4UWNscV8zbk4wUXZEX2RIcnluMWFobGh1NFZqVkcyejVQdHExdFJuNS1xcEUxOW1CR05kZWFEZ25wbUhFdjZmczN3MUZpZjlNY0ZOU3N6VGFuZXNaQWIxR0QtUWxRbWE5aGtUZ2VXYnZkV3VQdWNGZ2pnNUJkZWxXcUx2OGRIU3dReGZMSng4XzdiRXFJ?oc=5",
-  "clave": "cidadao exercicio projeto proposta psicoterapia vira",
-  "capturado": "2026-09-07",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "psicoterap"
-  ],
-  "ruido": []
- },
- {
-  "id": "b26afdc5f79d",
-  "fecha": "2026-09-03",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Xunta de Galicia",
-  "titulo": "Gómez Caamaño avanza el refuerzo de la atención a las adicciones en Noia con un espacio en el futuro centro de salud y medidas específicas en el nuevo Plan de Salud Mental 2026-2030",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV1l1R3NWNlRJV1FFTERFS295RDQ0UmROMi1VMEVTQzJFWWp2T3JkLVVPdnV6T2tKN2YxQ2t4ZEVGZnMycEc5Z3RzOEFiZHlCT2Q2Y1VuLWRrMFF2bTJHWm54TUhOaHgtWE5pZExYbllRd0JTZ2s3eUZZMzJQS2hDRnAzcjJMWHkzeUF3MERxV3I4STktMDRrSWJKbjdocXA4SWpET21pWThtejEtQTJibmxMUlR2elNMMEpFX3ZtZWxCOE45Ul9aZ2ExM0w?oc=5",
-  "clave": "2026 2030 adicciones atencion avanza caamano centro espacio",
-  "capturado": "2026-10-29",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental",
-   "adicci"
-  ],
-  "ruido": []
- },
- {
-  "id": "c048cfd1d7fd",
-  "fecha": "2026-09-03",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "La Enfermería que trata la Piel de Mariposa, ante el freno a Vyjuvek: \"Las familias no pueden esperar\"",
-  "resumen": "natividad romero, enfermera en la asociacion 'debra piel de mariposa', reclama agilizar el acceso a la terapia genica y advierte del impacto fisico y psicologico de una enfermedad que obliga a los pacientes a afrontar curas de hasta cuatro horas",
-  "url": "https://www.redaccionmedica.com/politica/sanidad-hoy/20260903/la-enfermeria-que-trata-la-piel-de-mariposa-ante-el-freno-vyjuvek-las-familias-no-pueden-esperar/350081_0.html",
-  "clave": "ante enfermeria esperar familias freno mariposa piel pueden",
-  "capturado": "2026-09-04",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "0e1052498a38",
-  "fecha": "2026-09-03",
-  "carpeta": "02 LATAM",
-  "feed": "Saludiario",
-  "medio": "Saludiario",
-  "titulo": "Rinitis alérgica y sinusitis infantil: importancia de los aseos nasales durante el regreso a clases",
-  "resumen": "promover los aseos nasales es importante porque son el pilar terapeutico para padecimientos como la rinitis alergica y la sinusitis infantil.",
-  "url": "https://www.saludiario.com/rinitis-alergica-y-sinusitis-infantil-importancia-de-los-aseos-nasales-durante-el-regreso-a-clases/",
-  "clave": "alergica aseos clases durante importancia infantil nasales regreso",
-  "capturado": "2026-09-04",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "terapeut"
-  ],
-  "ruido": []
- },
- {
-  "id": "fcadbc8e4f0c",
-  "fecha": "2026-09-03",
-  "carpeta": "03 BRASIL",
-  "feed": "Medicina S/A",
-  "medio": "Medicina S/A",
-  "titulo": "Reabilitação Paliativa ganha novo marco regulatório no Brasil",
-  "resumen": "publicadas em 24 de agosto, as resolucoes coffito nº 660/2026 e nº 661/2026 representam um marco regulatorio para o fortalecimento da reabilitacao paliativa no brasil e para a qualificacao da atuacao de fisioterapeutas e terapeutas ocupacionais nos cuidados paliativos. as normas reforcam a integracao entre reabilitacao e cuidados paliativos, com atuacao transversal nos diferentes niveis […] the po",
-  "url": "https://medicinasa.com.br/fisio-cuidados-paliativos/",
-  "clave": "brasil ganha marco novo paliativa reabilitacao regulatorio",
-  "capturado": "2026-09-04",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "terapeut"
-  ],
-  "ruido": []
- },
- {
-  "id": "2f8cc820467d",
-  "fecha": "2026-09-03",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Revista Quórum",
-  "titulo": "Emergencia en salud mental: el proyecto que busca enfrentar el aumento de suicidios y adicciones digitales",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRHpFMFBoR2NFOFNJbVlGQlNXOHZwcmNMY1hkaG9sZlo2T0ZRci1aTkFFMjZhQXVDSG1fTWpYOHpVOUQyVGRKNllZeDVPa1lOeU9JQlJyb3FpQmMzWkJpY2o5M1pnOElSOGo2MVp5REhNaDNvbjItdWNKN3ZCMXhsRVdXamFma1RuN2M2dlM4LVY1TG5vSC1nMGVZSFcwbFhhTGdHbXktSlphNFR6cmUteUVrNWdpX2ZsbkY5QWY1cVZZR3VTYjl2VjZzREl4WWRNT3JuV0lwTGJHbGVfczZz?oc=5",
-  "clave": "adicciones aumento busca digitales emergencia enfrentar proyecto suicidios",
-  "capturado": "2026-09-04",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental",
-   "suicid",
-   "adicci"
-  ],
-  "ruido": []
- },
- {
-  "id": "4423f2c64ca2",
-  "fecha": "2026-09-03",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "La Verdad Junín",
-  "titulo": "Presentaron un proyecto para declarar la emergencia nacional en salud mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTTROeGJCaWZvVmJaZHFxZXlFQVl6cmczWG9BZjRMbjNreEl3czNQR3pDa1N5djVsblRveU1naDBtTXBXdE1hM2Zfa2tWdDNuT2dzWjg3d096Z3drZE9DNmpmYU5aQzBpcFA4RkhVdWd1NVBpd0FYMGwzakFNUWNaZHhROGJBSi1lS2M3QWg0bWQ3VlJ2Q3oyNjhsTGFZUHFtQ2hVNVFUZw?oc=5",
-  "clave": "declarar emergencia nacional presentaron proyecto",
-  "capturado": "2026-09-05",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "07a1eff10dda",
-  "fecha": "2026-09-03",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Diario Hoy En la noticia",
-  "titulo": "Diputados impulsan la emergencia nacional en salud mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNmpuT0oyZFB5N3NTS0hsRTIwSzNPYmNMNGZieEtNQmtGOE5qNjRRWkNYbGs1WkRSTTUwdnhub2FFc3JmSjZHR2FRU2VtRmpNYmJweUtfSF9FZmtYc3piQXlkSkZxazhZZFhsVnNON0E2RE1PTlNucUs4VnI2YWVFSl8tZ2taNEhGbnBDMmg2V1h1c2p6X3ZTenAwQdIBoAFBVV95cUxPampBUHk4ZEt4NGV5STJrUUFqb3dDaGVoQ0pEaDZGZVpNMW1fNnk0c3hLeDV0VkZoQlExMms1UVJuUF9rbjFERGYyeWptYmkyR1lVNXNLOFpRWFUwUDNRb1AwYzRSUlcwaEJCVmFBaG9wMVQtdlppU1FQSVFhM0FQcUYtSTROU2Q2YnRyYWczUEdRRXNDVDJZakFud0NPRmM4?oc=5",
-  "clave": "diputados emergencia impulsan nacional",
-  "capturado": "2026-09-05",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "8286265f5ec9",
-  "fecha": "2026-09-03",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Câmara Municipal de Manaus",
-  "titulo": "Joelson Silva amplia defesa da saúde mental e propõe programa para guardas municipais de Manaus",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc05vTDFFRXhqek0tMTIwT3RxYWJ0a2k4VWhpb1QwZmdXWlJvNE5mT0F1UTA2Qlh1QmhGMzdlaXVDUWF6Vi1YS0VQYXpCVzk2bmtjdUEycmJJZUtlZWExdlZtX0tvTE5xQWJlbEl6aXJkWVBVYUVCdk4yRjE5TFBWN1o4WHV2WXJrSjVhRTMtT0h1NE9wUUxrSERvMEJEVXRnaHpxdG1JSXFLLXdKVHBsck93WXM3RUxGd1QwYTEwbw?oc=5",
-  "clave": "amplia defesa guardas joelson manaus municipais programa propoe",
-  "capturado": "2026-10-24",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "cca1a4ff9a50",
-  "fecha": "2026-09-03",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura de Vitória",
-  "titulo": "Setembro Amarelo: Vitória oferece serviços de prevenção e cuidado em saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNckZZcGNQZlE3Z1hERzlwZ1Q0RlVIazhtQ3NZYjZOYkN1bDVFS2lDQlVjLUUwaWVRaXZBdVVPeVlfTTdYMTF3Qnh3MXJUMW1LcjBWVEdaWDRRWnFnQ05rdVg4RHFLbzlyMWxEbTBTQWdhYnF4NnhmNHFtbk9vZnpiQWE4dmc4SHVUQU0xMVdQU0tyWGdTazZxNHdsSkhWVWEtalFlQmI4V3BhVWNpZm1LdHdrNFBoR3NDOGtlQ19FX1BIdw?oc=5",
-  "clave": "amarelo cuidado oferece prevencao servicos setembro vitoria",
-  "capturado": "2026-10-28",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "cd4b12b62f7a",
-  "fecha": "2026-09-03",
-  "carpeta": "01 ESPAÑA",
-  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "titulo": "Las consecuencias del uso masivo de GLP-1: entre la medicalización y la brecha social",
-  "resumen": "endocrinologia carmenfernandez obesidad el uso masivo y casi popular de los farmacos analogos del receptor glp-1 -o, mejor dicho, el famoso ozempic y compania- ha superado los margenes de la practica medica habitual. lo que nacio como una herramienta terapeutica prometedora frente a la diabetes y la obesidad se ha transformado en un terremoto social, economico y mediatico global. sin embargo, tras",
-  "url": "https://www.diariomedico.com/medicina/endocrinologia/consecuencias-masivo-glp-1-medicalizacion-brecha-social.html",
-  "clave": "brecha consecuencias masivo medicalizacion social",
-  "capturado": "2026-09-04",
-  "puntos": -1,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "terapeut"
-  ],
-  "ruido": [
-   "famoso"
   ]
  }
 ]
