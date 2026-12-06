@@ -1,5 +1,126 @@
 [
  {
+  "id": "5fafdafab189",
+  "fecha": "2026-12-06",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "¿El sueño limpia igual el cerebro a los 20 que a los 70? Una \"vía de investigación prometedora\" en busca de la respuesta",
+  "resumen": "un trabajo del mit detecta oscilaciones de liquido cefalorraquideo mas debiles en mayores sanos y las liga a dos mecanismos en los jovenes el lcr sube al dormir, pero en los mayores el aumento no es significativo y ademas: el insomnio, senal de alarma cerebral: se asocia con un riesgo tres veces mayor de depresion y un 26% mas de ictus",
+  "url": "https://www.redaccionmedica.com/innovacion/avances/20261206/el-sueno-limpia-igual-el-cerebro-los-que-una-via-de-investigacion-prometedora-en-busca-la-respuesta/367360_0.html",
+  "clave": "busca cerebro igual investigacion limpia prometedora respuesta sueno",
+  "capturado": "2026-12-06",
+  "puntos": 5,
+  "prioridad": "B",
+  "categoria_auto": "research",
+  "topic": [
+   "depres",
+   "insomni"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "413255fe4b2e",
+  "fecha": "2026-12-06",
+  "carpeta": "01 ESPAÑA",
+  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "titulo": "¿Está la inteligencia artificial debilitando nuestro cerebro?",
+  "resumen": "psiquiatria raquelserrano memoria y juicio critico, lo mas afectado no hay marcha atras. la inteligencia artificial (ia) forma ya parte de nuestras vidas. y lo ha hecho un a un ritmo vertiginoso convirtiendose en un companero laboral, como apoyo a los estudios e incluso de ocio. sin embargo, un uso excesivo o desmedido puede tener consecuencias negativas para el adecuado funcionamiento del cerebro",
+  "url": "https://www.diariomedico.com/medicina/psiquiatria/inteligencia-artificial-debilitando-cerebro.html",
+  "clave": "artificial cerebro debilitando esta inteligencia nuestro",
+  "capturado": "2026-12-06",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "producto",
+  "topic": [
+   "psiquiatr"
+  ],
+  "ruido": [
+   "juicio"
+  ]
+ },
+ {
+  "id": "dc402d388882",
+  "fecha": "2026-12-06",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · MX / LATAM",
+  "medio": "Cadena SER",
+  "titulo": "El IRJ lanza una app para los jóvenes riojanos con información sobre vivienda, empleo, educación, salud mental, transporte y cultura",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPZDh3NGQ5UjBqNS00ZEFDS3dZZW55UGhPY2pUNWk4U1pTTy1DNE1ZbEFqNzdVOTlpYVM4a2ZQTThBSlRuYnc0dVM0MTRKREJvNnJBd0dUX2VrWEl4MlptTmZhdXFHMWdRMFB6eTUwRV82TlJpM29oZFRDWmlWNHk4Z2FlWGtKSkFZQS0wMlEwZXZtVXotYlFTa0FLN2ZCemlFb3ZIMjYtWkJXVm9CUVdGYXB0aVpQTXlESEZEcHYzaURoanMyRl95TW93cmV3em04Z1ZKQmtMUUNWMVZSZHp6alVjQUtqR0lTcUU2SGNramRTOWFpWmdaS2lPNVZCdG5fOVQ3OFotZ2pWZVA30gGgAkFVX3lxTE5Yay1zd1FBNEIxVEJaOUh2ejNxMTZOanFfSnpaRUdIVl9VNUhwMnhnSWNFVkM0Wl9JaXZJV2ozUm4yTjBOUHRjaEtGV0gwX2VKQkwtWmhkUHRGWTVCSHVBckQ3NFVpamhLN3E5WVNTXzFFZkRlOHRYaHUwQWV1TWZtcmlBWEE0dmNjY3lVV2tBY1BLUUhVWVFKT3ZoU3pjT2tvcm9YbG80elMwZW81Ml9RaFR3MzNhTU9rWU9iNWljSllwRXRyNzg0WkhZLUNaVVc3bXczSWswWVpUSTFFYUlQNThJVDdRLWY5QW9CaFFpMjNQYmlqdUNGWXpwZ0VfRnRKM0tkT295ZFRjZXFFUGFoWTFNUWQ0a283SWMyQ0tsaw?oc=5",
+  "clave": "cultura educacion empleo informacion jovenes lanza riojanos transporte",
+  "capturado": "2026-12-06",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "producto",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "3b53498d655b",
+  "fecha": "2026-12-06",
+  "carpeta": "01 ESPAÑA",
+  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "titulo": "Enfermedad cardiovascular: compartir lo que ya existe, cocrear lo que falta por hacer",
+  "resumen": "cardiologia saradomingo innovacion la enfermedad cardiovascular es una de las principales causas de muerte en todo el mundo. prevenirla y abordarla centra los esfuerzos de la comunidad medica, no solo a nivel terapeutico, sino tambien mediante un abordaje integral y coordinado entre profesionales que abarque todo el recorrido asistencial del paciente. con ese afan de coordinacion entre niveles, de",
+  "url": "https://www.diariomedico.com/medicina/cardiologia/enfermedad-cardiovascular-compartir-existe-cocrear-falta.html",
+  "clave": "cardiovascular cocrear compartir enfermedad existe falta hacer",
+  "capturado": "2026-12-06",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "terapeut"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "08f536559026",
+  "fecha": "2026-12-06",
+  "carpeta": "01 ESPAÑA",
+  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "titulo": "Cómo hacer de las bacterias intestinales aliadas frente a obesidad y depresión",
+  "resumen": "endocrinologia raquelserrano relacion de mutualismo la microbiota intestinal nos protege frente al impacto de factores ambientales adversos, como dietas hipercaloricas y proinflamatorias, efectos secundarios por consumo de antibioticos y otros farmacos que no tienen accion antimicrobiana o exposicion a agentes infecciosos, entre otros. interactua ademas con diversos organos y sistemas, regulando m",
+  "url": "https://www.diariomedico.com/medicina/endocrinologia/bacterias-intestinales-aliadas-frente-obesidad-depresion.html",
+  "clave": "aliadas bacterias depresion frente hacer intestinales obesidad",
+  "capturado": "2026-12-06",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "empleador_aseguradora",
+  "topic": [
+   "depres"
+  ],
+  "ruido": [
+   "dieta"
+  ]
+ },
+ {
+  "id": "07185284b148",
+  "fecha": "2026-12-06",
+  "carpeta": "03 BRASIL",
+  "feed": "Brazil Journal - Latest news",
+  "medio": "Brazil Journal - Latest news",
+  "titulo": "Kahneman e os vieses da vida",
+  "resumen": "em 2002, o psicologo israelense daniel kahneman recebeu o nobel de economia junto com vernon smith por um conjunto de pesquisas que desafiava uma das premissas mais fundamentais da teoria economica: a racionalidade humana. ao lado de amos tversky, seu parceiro intelectual durante decadas e falecido em 1996, antes do premio, kahneman demonstrou que nossas decisoes sao frequentemente influenciadas p",
+  "url": "https://braziljournal.com/kahneman-e-os-vieses-da-vida",
+  "clave": "kahneman vida vieses",
+  "capturado": "2026-12-06",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "research",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": [
+   "premio"
+  ]
+ },
+ {
   "id": "a5302d7a3afd",
   "fecha": "2026-12-05",
   "carpeta": "05 GOOGLE NEWS",
@@ -10,6 +131,25 @@
   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUTFRVHRfLXlNWHZWdzctZlZENGg1SHVMdHRmc0xtdjB6TXJZWC1OcjFSdVRyWkdFdTIzTU5OOTBPeWdQNzJURndVSVR4ak85dmRWMHM5N29TUmxCM09YWUxPZHVqSWNMTENEWGFZcUJUUlVWU004Ql9qc1ZsNGhaZll3Slc5eWhNeEE3RVZ0Wl9fRld6X2pORUpHMW9pdzlXZmo2NjJTY0lCVVpfaGl3NUxhLW00c29sbDhrUFh1Ul9iclRkX2IxZzRKQkJjdW5BZEI0YVVBbnR1cS0yTXFGbnBYeERqRkdrQ0N6V253?oc=5",
   "clave": "2026 alfaia balanco dudu encerra joelson leis novas",
   "capturado": "2026-12-05",
+  "puntos": 8,
+  "prioridad": "A",
+  "categoria_auto": "partnership",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "dd01f045f8da",
+  "fecha": "2026-12-05",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Câmara Municipal de Manaus",
+  "titulo": "Joelson Silva encerra 2026 com novas leis, pautas de saúde mental e balanço de parceria com Dudu Alfaia",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNU2NUd0pqV3NTNzVMQ3NFZHFQQnJ3cXVXRjkwR200TTBqUHlSRUNxVFlKX1RKbVgtWjc0WjRWd1JqcW9JUkVRRDAzZ3F3YVFOclpUYUhMbEh6NFZzYTEwakxydnhid2tZNFk0a2k2MFRCZWdVRnc4OTdrckVIa2ZoM2JPMWRaODJmdWNOUTN5UnBIa0xwenNEN2FNcmsxNlpIWkVVbm8xeUxWN0JJRXYxa2R2TDMzWVlyM1VyQXlPVnlhOUk0NjVCTg?oc=5",
+  "clave": "2026 alfaia balanco dudu encerra joelson leis novas",
+  "capturado": "2026-12-06",
   "puntos": 8,
   "prioridad": "A",
   "categoria_auto": "partnership",
@@ -632,6 +772,25 @@
   "categoria_auto": "otro",
   "topic": [
    "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "751af113f072",
+  "fecha": "2026-12-03",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES deals",
+  "medio": "Presidencia de la República Dominicana",
+  "titulo": "SNS inaugura Unidad de Salud Mental en el Hospital Infantil Dr. José Manuel Rodríguez Jimenes",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTkhkYkhVT29EUnU4NWpOZmRXM3hfdi1qSVlrVWNRU2RaaGxDMTdReTlxai1hZ3dhcm9mWkRsOFZXcnRzN2lZSUlXWE93UGR0ZTk5Yk5YdnNOeVJWeXBFN1J2Z0ktUHlkb2ZUY29DTFdxNUMxMDdOUTVIby1mQUxxVENNa1IxOHFSSG9wUl83MXF0UnNDeG9DTGYtdDlzc2Q4WTRMM0FrN2c0ZkR0bGY3Z2VJTGdsMGhLYUdGVw?oc=5",
+  "clave": "hospital inaugura infantil jimenes jose manuel rodriguez unidad",
+  "capturado": "2026-12-06",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
   ],
   "ruido": []
  },
@@ -6646,6 +6805,25 @@
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSHJwVFY1MlpxRjFpV2xYNFdwRFk1aHJXeExmMVRNQnJnOEZSS0tNX2NfOFA5NC1DcXdmdW8xd05zQXJVTDg5MnRLZWdZdnZNWjl2OWJwWGRKZ1hZLWVQcnZjb3FLdDFOVjRmUmlveWlZQVVmZ2hNbC03Um1UanlpMVEwcjRtQnpUa2hDemY5SHBTSXlKTHg2cWF1bUZlV1J0eTY4UUhsLS1MaVhDQ1NpRQ?oc=5",
   "clave": "afectada dana estudio poblacion primeros publica resultados sanidad",
   "capturado": "2026-11-23",
+  "puntos": 8,
+  "prioridad": "A",
+  "categoria_auto": "research",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "8738058785ff",
+  "fecha": "2026-11-12",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Ministerio de Sanidad",
+  "titulo": "Sanidad publica los primeros resultados del estudio sobre la salud mental de la población afectada por la DANA",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tQXZGYXZvRnE1ZHdtVFR1a01XNUMybVQ2UVRjQ1A5Q3Q0SThlbFVCc0thZVhjUHd0YnpLRTlIQ3BpTmZOcUoxODZWTGxFOUluOWZiT2YybEdvOE45YnVybFdweWpOLTJGZ1E?oc=5",
+  "clave": "afectada dana estudio poblacion primeros publica resultados sanidad",
+  "capturado": "2026-12-06",
   "puntos": 8,
   "prioridad": "A",
   "categoria_auto": "research",
@@ -40051,43 +40229,5 @@
   "ruido": [
    "libro"
   ]
- },
- {
-  "id": "f589e5c861ca",
-  "fecha": "2026-09-06",
-  "carpeta": "01 ESPAÑA",
-  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "titulo": "Al descubierto el blindaje del cáncer de hígado agresivo",
-  "resumen": "oncologia mariasanchezmonge nueva via terapeutica el escudo antiquimioterapia del cancer de vias biliares intrahepatico se encuentra en los fibroblastos , unas celulas del microambiente tumoral, lo que abre una nueva via para abordar este tumor de higado muy agresivo, de diagnostico tardio y, en muchos casos, resistente al tratamiento. este es el principal hallazgo de un estudio del centro de inve",
-  "url": "https://www.diariomedico.com/medicina/oncologia/descubierto-blindaje-cancer-higado-agresivo.html",
-  "clave": "agresivo blindaje cancer descubierto higado",
-  "capturado": "2026-09-06",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "research",
-  "topic": [
-   "terapeut"
-  ],
-  "ruido": []
- },
- {
-  "id": "5142dba9c6f2",
-  "fecha": "2026-09-06",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Español",
-  "titulo": "El Gobierno actualizará los tiempos óptimos para las bajas por incapacidad temporal y rebajará las de salud mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVHVYR3pXVDAzSk0zdzhUdGhkdWNIWVFILTFxeFVXb3FscVJKaTd6MFZuN0R0MmVzOGdveG9hd0x6aDRtajFsTHZEQ3Q5a09YTWRBeFF4SHdPVmlUbzFMcmg1Uy1MelNlaFowMndTdm5lM3R4d1g5TnhBUl83MzFISjQ0VDdzQ1QxMU81aFBhUFVEMmZSWi1SWDFUTFhmRUhMdW1tdG10TVJ2bmtvNWM0LXcwd00xOGVCYXM3NXREbHYtdjVKWDVVd2FqYlpLSGljWEwyUW9sU0ZaUW1lSmlDRzF2bEZINU5UUzc3ckxETXJLNjEtMDhmU3VlSzRoOTR1RHfSAYcCQVVfeXFMTzJlQkl1WFRKWHprNWp2OEFfUW9Oa1dMZnlHRkNoV29udUc3UldzNlJSQXBWelIxelluOTZRa0NnMmxHQWtaTnlyUlVLbmp1SmFISTYzXy1PMmduZUVxX25veGkwUWpXN2RQYURfRTFFWnk2MjBNZ3RjSVBzRmt2ZVpsYjhfazhmRU1wRzlHS1g0SW0tR2FYaHRXX3RUcVNtWWJ2ZzloNldqMTRsNWQxVUswRDRMallHZUhieVc0NHRIMGd1MkoyWEIwVnU0VjZsd2phckJiYW9hQzQzbG9SWXJCWkh3d1o1cUUzV19RenZSalRpT1JKYy1VUkhNLTgyRW80VEFRR2s?oc=5",
-  "clave": "actualizara bajas gobierno incapacidad optimos rebajara temporal tiempos",
-  "capturado": "2026-09-07",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
  }
 ]
