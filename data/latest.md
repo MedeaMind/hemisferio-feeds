@@ -1,5 +1,5 @@
-# Hemisferio — señales 2026-11-29 → 2026-12-07
-132 ítems con tema salud mental de 1215 leídos · 130 historias únicas · A=24 B=40 C=66
+# Hemisferio — señales 2026-11-30 → 2026-12-08
+139 ítems con tema salud mental de 1165 leídos · 137 historias únicas · A=24 B=43 C=70
 
 ## PRIORIDAD A — hechos con datos (leer artículo completo)
 - [2026-12-01] [01] **Entra en vigor la 'baja por menopausia': "Antes, la niebla mental se atribuía a la edad o la ansiedad"** — Redacción Médica - Home · cat≈regulacion · 13 pts
@@ -18,9 +18,6 @@
   https://site.cfp.org.br/mobilizacao-abre-caminho-no-senado-federal-para-projeto-de-lei-que-regulamenta-atendimentos-psicologicos-em-planos-de-saude-e-aplicativos/
 - [2026-12-04] [05] **Participe da audiência pública sobre a saúde mental dos servidores e a regulamentação da NR-1** — Sindserv Santos · cat≈regulacion · 9 pts
   https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN3g4aHhtdzlUMFZoMDgzRjNYeWJ0bC1kOWoyQVRJcFF5cWl2b0M5UW5OZHBsQzlZdU5tNG4zMTRLdzRiOVB0Y2RIa3NfajhUSjlRWlptcWk0c19pckdoZHVLWXpUWlFCRlViejh3SDNoWUo0RXI0bXZ5YW1MS3FncUktaE5sNDFoX1lJbEdTMUlnNHc4cFhQZXBXVloxYzdsX2p6dFpPQlEwdWYwY1RuMFJ2bVVPZ3BTVmVDcVQtTEk5djY2ZENUQndzTkRrQ3FveEpXZlRVNEMtQQ?oc=5
-- [2026-11-29] [02] **CagriSema logra pérdida de peso de 25% en pacientes que respondieron temprano al tratamiento** — Saludiario · cat≈research · 8 pts
-  la investigacion sobre medicamentos contra la obesidad continua avanzando con nuevas combinaciones terapeuticas que buscan mejorar la perdida de peso y la calidad de vida de los pacientes. novo nordisk presento nuevos re
-  https://www.saludiario.com/cagrisema-logra-perdida-de-peso-de-25-en-pacientes-que-respondieron-temprano-al-tratamiento/
 - [2026-11-30] [05] **Badajoz moderniza su Unidad de Hospitalización de Salud Mental con una inversión de 361.881 euros** — www.elcomentariodigital.com · cat≈sistema_publico · 8 pts
   https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnJlY051Qzh0NWUzWHo2TWdpV19LNzFfU2drUHpvUkhmVUJlekNBNWx2bFk2Zk9ja2F1ajg4U1B1Z3dqb1EtTmRKWTdBUEFaNXk5THkzMlUzRGl1bVZWMGczbkNVR28yZzdxbVk0MnoyTHk4cjdNOE5WSjVoU2xwaHc1aTh0SERLaDdMdXJGUGE2NHlPNmxWdEtjYlZoYWxleFBoLWV3Y1BsbElNeE9mOWljc0lrdw?oc=5
 - [2026-12-01] [05] **El Hospital Universitario de Badajoz culmina la transformación de la Unidad de Hospitalización de Salud Mental con una inversión de más de 360.000 euros** — Onda Cero Sur Extremadura · cat≈sistema_publico · 8 pts
@@ -63,6 +60,9 @@
   https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261207/frente-comun-de-pediatria-psicologia-contra-el-abuso-en-redes-lupa-plataformas-deben-retirar-contenido-bloquear-los-agresores/366017_0.html
 - [2026-12-07] [05] **Talkspace (TALK) amplía su guía de salud mental con IA a empresas y atención especializada** — TradingView · cat≈producto · 6 pts
   https://news.google.com/rss/articles/CBMibkFVX3lxTE1pX1JkSEJ0YXQzVy1Mb0pjczdnWThaTFZ5OGFJV1hweE84dnJocWtFTzhUOGlRTjB2b1pKZEZjbnYwc0hzZldYcE9yQ3dlWDJveHdUQllRNW83bzJqRDNJN1o0OU9NYUlaM19YSkx3?oc=5
+- [2026-12-08] [03] **Proposta prevê tecnologia para diagnóstico precoce do autismo no SUS** — Medicina S/A · cat≈regulacion · 6 pts
+  a comissao de saude da camara dos deputados aprovou proposta que obriga o sistema unico de saude (sus) a oferecer tecnologias para ajudar no diagnostico precoce do transtorno do espectro autista (tea). o texto nao define
+  https://medicinasa.com.br/tecnologias-sus-tea/
 
 ## PRIORIDAD B — contexto útil
 - [2026-11-30] [01] **Qué proponen PP y Vox en sanidad: De la reducción de listas de espera a la eutanasia y el aborto** — infosalus.com · cat≈sistema_publico · 5 pts
@@ -84,11 +84,14 @@
 - [2026-12-06] [01] **¿El sueño limpia igual el cerebro a los 20 que a los 70? Una "vía de investigación prometedora" en busca de la respuesta** — Redacción Médica - Home · cat≈research · 5 pts
   un trabajo del mit detecta oscilaciones de liquido cefalorraquideo mas debiles en mayores sanos y las liga a dos mecanismos en los jovenes el lcr sube al dormir, pero en los mayores el aumento no es significativo y adema
   https://www.redaccionmedica.com/innovacion/avances/20261206/el-sueno-limpia-igual-el-cerebro-los-que-una-via-de-investigacion-prometedora-en-busca-la-respuesta/367360_0.html
+- [2026-12-06] [05] **NR-1 entra em vigor nesta terça-feira; entenda o que muda** — Migalhas · cat≈empleador_aseguradora · 5 pts
+  https://news.google.com/rss/articles/CBMioAFBVV95cUxQdW5ZVEhkZXBmYkFYamxFWk1IaHlody1SWlNpT0ZrVlUtYVZGZ0FyX3hTc2ZXcUl6VGFPNm5iRm5iU2hER1FzNm0wM2RwaDdKWW42TnA0OElodzJ4NXAxNG5DSlc3Q3d1eVl1WlMyUXJtYV9IbVFiSW91czlYTjFDbHI4TXYxNGJGeU9QajV0Q0JGdEc5bDJNdEM0UXRqbTJf?oc=5
 - [2026-12-07] [01] **Bellvitge avanza en el ensayo CAR-T para la miastenia gravis: buena tolerancia, a la espera de eficacia** — Redacción Médica - Home · cat≈mercado · 5 pts
   el hospital catalan es el unico representante espanol en este proyecto internacional en el que tambien participan polonia e italia el especialista carles casasnovas avanza que podria aplicarse a los pacientes mas graves,
   https://www.redaccionmedica.com/autonomias/catalunya/20261207/bellvitge-avanza-en-el-ensayo-car-t-para-la-miastenia-gravis-buena-tolerancia-espera-de-eficacia/367415_0.html
-- [2026-11-29] [05] **Proyecto de Ley: buscan evitar el abandono escolar por problemas de bullying o salud mental** — Ahora Calafate · cat≈regulacion · 4 pts
-  https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVGZEYl9QTFZlcHZuSExrc2hwbUNvbW5HcUFYRGdhMTAyVDNyWGdGTjBhSzZ2aDhLTk5HWnFnd2RZeU81Vm56OUcyWHNJU2gwbDdJbzJtelV2VDNZczZoeUJnaXVJazV3VXdTc2JzN216UGIwUGRDamhjXzFyLTRUalJDUHZoVlhWOHViOGJvaTNnOXVTRzNVaVB3cjQ3MXMyeGZVWE84dEFJREQyWEZlbTBsdU5fcWNfQmxOdlBTc3JIcE3SAbsBQVVfeXFMTVpCWExlWmRxWDJURlhfR3pMXzZtczZVZ0FDcjc0dGk2V2hHRHVLM2ljVDhSWnN1TldlSFFwb2FrWXpvU1EzYVYxNk45VUttYWlDdzBHbk5JZlRKQkF5QXJVTTVPZTJyTzRYaFdvX19yaUpyaDJUZ1Mzbl93U0ppa29Ua3BMWW9oWnc0RXlPYmxGdzF6dUtEaE5CTjNha09qMGwyYXBRR21LalFlemR4UlZ5UWszQUxSMnFtTQ?oc=5
+- [2026-12-08] [01] **Joan, el pediatra que acompaña a sus pacientes con su violín: "La atención debe ir más allá del diagnóstico y los fármacos"** — Redacción Médica - Home · cat≈sistema_publico · 5 pts
+  el especialista de sant joan de deu y en el de la cerdanya integra la musica en directo siempre que puede para reducir la ansiedad hospitalaria y crear un vinculo unico con los ninos y sus familias y ademas: los talleres
+  https://www.redaccionmedica.com/profesionales/medicina/20261208/joan-el-pediatra-que-acompana-sus-pacientes-con-su-violin-la-atencion-debe-ir-mas-alla-del-diagnostico-los-farmacos/366545_0.html
 - [2026-11-30] [05] **20261130 HUB culmina la transformacion de la Unidad de Hospitalizacion de Salud Mental** — Junta de Extremadura · cat≈sistema_publico · 4 pts
   https://news.google.com/rss/articles/CBMisAFBVV95cUxNNTdmYkxLcnFSeUMzWjJJdDNBMnQ1WWNORE91Z3daZE9fMkxhZXExdU1PQUJlMEVNb0JuY3g0eWNEZjFVeEFfSGJROUFXd2VSM29XYktWeUd4SktRSmRIRElfUkZWb1hNQWZoUzA0OTZPVURwSWFaS0UxS1l3VGJqeXBaTzdhbVhnYTA3b2Jwc3Q2Uks1VVpucF96MDd5STlNanA2bmxRQTZUYlBudjVPYg?oc=5
 - [2026-11-30] [05] **Sanidad aumenta en un 42,6% los fondos destinados a la provincia de Alicante para prevenir adicciones** — Información · cat≈sistema_publico · 4 pts
@@ -159,9 +162,13 @@
 - [2026-12-07] [01] **Llega un test pionero para detectar el 'burnout' en autónomos y empresarios** — DiarioMedico - Plataforma de profesionales sanitarios · cat≈empleador_aseguradora · 3 pts
   farmacia comunitaria carmentorrente impulsado por el psiquiatra benedikt amann muchos farmaceuticos titulares trabajan enfermos. lo sabe bien carme rigall, presidenta de la federacion de asociaciones de farmacias de cata
   https://www.diariomedico.com/farmacia/comunitaria/llega-test-pionero-detectar-burnout-autonomos-empresarios.html
+- [2026-12-08] [01] **¿Qué asignaturas tendrán más peso en el próximo MIR y EIR? Las academias analizan las tendencias** — DiarioMedico - Plataforma de profesionales sanitarios · cat≈research · 3 pts
+  mir saradomingo fse en los ultimos anos han ido ganando peso los casos clinicos largos en los que se combinan conocimientos de varias especialidades, obligando al opositor a interpretar pruebas complementarias, priorizar
+  https://www.diariomedico.com/medicina/medico-joven/mir/asignaturas-tendran-mas-peso-proximo-mir-eir-academias-analizan-tendencias.html
+- [2026-12-08] [05] **Parenting program reports perceived mental health gains for migrant families in Tijuana** — Bioengineer.org · cat≈research · 3 pts
+  https://news.google.com/rss/articles/CBMisgFBVV95cUxOUjRXSlphSk5LYzdvR0h0QjRxQTFYWGRUUDFqdndaTUFPeHhSUHdFWS1iVk5jaThTdjR2X0dyTV9zRngxUVRBR0c1b01sSTJUb1hXQVFiRWVyVjdHT3VCV3kwMWVzN0JFWW8ySlJuYmxqLXo2aHAxY0YybUhjZVdXYnFEaXZuZ1JDZThNR1FYSEFWU1ZSOHFyOGMxRVlJejYwcU5ERzlPUlJpeG16NjV1SXZR?oc=5
 
 ## PRIORIDAD C — probable ruido (solo títulos)
-- [2026-11-29] A “greve das cores” que causou uma virada estética — Brazil Journal - Latest news
 - [2026-12-02] Sanidad abre las bolsas de empleo para contratar a psicólogos generales sanitarios — Información
 - [2026-12-02] La salud mental ya tiene una ley, ¿pero tendrá presupuesto? — AFmedios Noticias
 - [2026-12-03] <a href="https://www.fiercehealthcare.com/regulatory/ny-behavioral-health-provider-pay-71m-covid-19-era-medicare-fraud-scheme" hreflang="en">NY behavioral health provider to pay $7.1M in COVID-19-era Medicaid fraud scheme</a> — Fierce Healthcare
@@ -175,12 +182,12 @@
 - [2026-12-05] La sanidad pública valenciana incorpora la Psicología de la Salud al tratamiento de las enfermedades físicas — Denia Digital
 - [2026-12-06] Enfermedad cardiovascular: compartir lo que ya existe, cocrear lo que falta por hacer — DiarioMedico - Plataforma de profesionales sanitarios
 - [2026-12-07] Corrida e caminhada marcaram o 2º Natal no Pace da Saúde Mental em Lages — Prefeitura de Lages
+- [2026-12-08] El San Agustín realizará mejoras en la unidad de hospitalización de Salud Mental — La Voz de Asturias
+- [2026-12-08] 1st Reference Center for Psychosocial Care-Mental Health Spain Conference: Consolidating Peer Support in Spain - UB — Universitat de Barcelona
 - [2026-12-01] Pelo direito de viver sem discriminação: CFP destaca a importância do enfrentamento ao estigma relacionado ao HIV — Conselho Federal de Psicologia
 - [2026-12-01] Profesionales de la salud mental rechazan la reforma de la ley y convocan a una jornada en Plaza Rivadavia — BVC Noticias
 - [2026-12-03] CFP abre inscrições para prêmio que divulga inovações na Psicologia — Conselho Federal de Psicologia
 - [2026-12-04] Saúde Mental: Lei de Thiago Silva institui a “Campanha da Desconexão de Telas” — A Tribuna MT (+1 medios más)
-- [2026-11-29] ‘He was messed up’ – UFC teammate reveals Jean Silva’s scary mental health battle — Yahoo Sports
-- [2026-11-29] Ricky Hatton’s son opens up on mental health struggles — BBC
 - [2026-11-30] EPOC, nuevos medicamentos reducen crisis de una enfermedad pulmonar mortal — Saludiario
 - [2026-11-30] Doenças crônicas afastam trabalhador por quase o dobro do tempo — Medicina S/A
 - [2026-11-30] Especialistas llaman a fortalecer salud mental y acompañamiento emocional para jóvenes — Talla Politica
@@ -223,13 +230,18 @@
 - [2026-12-07] La salud mental pendiente de los sanitarios tras una catástrofe: "Estar preparado para ciertas situaciones no te hace inmune" — Redacción Médica - Home
 - [2026-12-07] <a href="https://www.fiercehealthcare.com/sponsored/depression-care-has-moved-fine-hasnt" hreflang="en">Depression Care Has Moved On. “Fine” Hasn’t.</a> — Fierce Healthcare
 - [2026-12-07] Men’s Mental Health: What Keeps Men From Seeking Help? — Medscape
+- [2026-12-07] Governo do Estado promove ações de saúde mental para apoiar população de Tupanciretã — Portal do Estado do Rio Grande do Sul
+- [2026-12-07] SECRETARIA MUNICIPAL DE SAÚDE PROMOVE O XIX FÓRUM DE SAÚDE MENTAL EM DUQUE DE CAXIAS — Prefeitura Municipal de Duque de Caxias
+- [2026-12-07] Comissão debate criação de programa de financiamento estudantil na área de saúde mental — Agora ES
+- [2026-12-08] Afrontar la muerte en la clínica veterinaria: "Muchos profesionales sufren desgaste emocional y no pueden" — Redacción Médica - Home
+- [2026-12-08] Busca Gabriela Hernández atención a la salud mental del personal docente — Gente Tlx
 - [2026-11-30] Vitória realiza 2º Seminário de Saúde Mental e celebra 30 anos do CAPS Ilha — Prefeitura de Vitória
 - [2026-12-01] Movimento Saúde Mental celebra 30 anos de atuação com evento solidário em Fortaleza nesta quarta (2) — Salete em Sociedade
 - [2026-12-02] La detención migratoria y la salud mental de las personas detenidas — cimacnoticias.com.mx
 - [2026-12-02] Seminário Municipal promove diálogo sobre saúde mental e educação ambiental — Prefeitura Municipal de Sapucaia do Sul
 
 ## Estado de los feeds (hoy)
-- 01 ESPAÑA · Redacción Médica - Home · leídos 30 · nuevos 3 · ok
+- 01 ESPAÑA · Redacción Médica - Home · leídos 30 · nuevos 2 · ok
 - 01 ESPAÑA · https://www.consalud.es/rss · leídos 20 · nuevos 0 · ok
 - 01 ESPAÑA · Gaceta Médica · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · infosalus.com · leídos 10 · nuevos 0 · ok
@@ -239,24 +251,24 @@
 - 02 LATAM · https://www.contxto.com/en/feed/ · leídos 100 · nuevos 0 · ok
 - 02 LATAM · LatamList · leídos 10 · nuevos 0 · ok
 - 02 LATAM · LAVCA · leídos 10 · nuevos 0 · ok
-- 02 LATAM · Saludiario · leídos 10 · nuevos 1 · ok
+- 02 LATAM · Saludiario · leídos 10 · nuevos 0 · ok
 - 02 LATAM · iProUp.com - Últimas noticias sobre economía digital, c · leídos 6 · nuevos 0 · ok
 - 03 BRASIL · Saúde Business · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · https://futurodasaude.com.br/feed/ · leídos 0 · nuevos 0 · ERROR HTTPError
-- 03 BRASIL · Medicina S/A · leídos 10 · nuevos 0 · ok
+- 03 BRASIL · Medicina S/A · leídos 10 · nuevos 1 · ok
 - 03 BRASIL · Startups · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Startupi · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Brazil Journal - Latest news · leídos 15 · nuevos 0 · ok
 - 03 BRASIL · Conselho Federal de Psicologia · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Portal Médico · leídos 1 · nuevos 0 · ok
-- 04 GLOBAL  · Fierce Healthcare · leídos 25 · nuevos 1 · ok
+- 04 GLOBAL  · Fierce Healthcare · leídos 25 · nuevos 0 · ok
 - 05 GOOGLE  · Google News · ES deals · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES regulación · leídos 100 · nuevos 1 · ok
+- 05 GOOGLE  · Google News · ES regulación · leídos 100 · nuevos 2 · ok
 - 05 GOOGLE  · Google News · MX / LATAM · leídos 100 · nuevos 1 · ok
-- 05 GOOGLE  · Google News · BR deals · leídos 100 · nuevos 1 · ok
-- 05 GOOGLE  · Google News · BR regulación · leídos 100 · nuevos 1 · ok
+- 05 GOOGLE  · Google News · BR deals · leídos 100 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · BR regulación · leídos 100 · nuevos 4 · ok
 - 05 GOOGLE  · Google News · PT Portugal · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES deals (edición US, hl=en) · leídos 38 · nuevos 1 · ok
-- 05 GOOGLE  · Google News · ES regulación (edición US, hl=en) · leídos 51 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · EN sobre nuestros mercados · leídos 100 · nuevos 1 · ok
+- 05 GOOGLE  · Google News · ES deals (edición US, hl=en) · leídos 39 · nuevos 0 · ok
+- 05 GOOGLE  · ES regulación (edición US, hl=en) · leídos 0 · nuevos 0 · ERROR HTTPError
+- 05 GOOGLE  · Google News · EN sobre nuestros mercados · leídos 100 · nuevos 2 · ok
 - 05 GOOGLE  · Google News · BR ANVISA (sustituye al feed de gov.br, q · leídos 79 · nuevos 0 · ok
