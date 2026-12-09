@@ -1,12 +1,10 @@
-# Hemisferio — señales 2026-11-30 → 2026-12-08
-139 ítems con tema salud mental de 1165 leídos · 137 historias únicas · A=24 B=43 C=70
+# Hemisferio — señales 2026-12-01 → 2026-12-09
+132 ítems con tema salud mental de 1214 leídos · 130 historias únicas · A=20 B=42 C=68
 
 ## PRIORIDAD A — hechos con datos (leer artículo completo)
 - [2026-12-01] [01] **Entra en vigor la 'baja por menopausia': "Antes, la niebla mental se atribuía a la edad o la ansiedad"** — Redacción Médica - Home · cat≈regulacion · 13 pts
   marilo gallego, miembro del grupo de trabajo de atencion a la mujer de semergen, destaca la importancia de realizar una valoracion individualizada para reconocer cuando las patologias asociadas impiden trabajar y ademas:
   https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261201/entra-en-vigor-la-baja-por-menopausia-antes-niebla-mental-se-atribuia-edad-ansiedad/367037_0.html
-- [2026-11-30] [05] **El Hospital de Badajoz culmina la reforma de la Unidad de Hospitalización de Salud Mental con una inversión de más de 360.000 euros** — Redacción Médica · cat≈sistema_publico · 12 pts
-  https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ0tOeS1zOURnLU5vMjFXZFBPaTdXbUJET2NIb3c5Ym5seXktT3BLOGhNV1hxQmxnLWJ3UF9FN3FUVmJLbmJheXM1N1VJTTJldW1ZSW0zeTBFTnpuN3dXQVFXbzZyVzloZXVxRkhIUFlGSkFxRXBKR2Y4QVFHUGVnUWVBNUpldTJBYjBVdnBwWWlsNGZNX2NzYWdUeTZGTUpGSE1XNjB6akpKWVBkYTBoLWo5dThyOG55QmFVVmZ0NkZOdEFpVGU4eDhvR0lRRFExRlF2TlFrZms2THo0ajBjeV9Ed3JCcWVTNWR5UEYzT1hnbEdRckJpRjVCMmZwVUNv0gGGAkFVX3lxTE1vVU1YdEhENU5ZQVVDVmJYcTd1LVVvRFp2NzIxRVhGS3ZkcDdKem5zTUM0VEQxWDFKWFN0UHM0c2lhb29NMHNfM0t4U1VzQmpYdThNcGJsWUVKeHREV1JmMzd1ME5UMTF6dzlpZ185OUJXRkcxWU9RTXo1clZFSU5xREhyQldLSlJLOVZDQlZJTGJLX0lqZnFPMVVBVEpQNnF2aVRFZWlzeEswWlI3WV83TWpNSFVFeF9hcGRDdjFpeHVLckhDZm1RdEYtbXJNTTVISlY1aW00cnpNaDIzek92ZUNyc250TDBCUzBVUWdFUGdyZ2xrb3d1amRwNWM3aGlSTjU2dmc?oc=5
 - [2026-12-02] [01] **Almirall capta 2,79 millones del CDTI para desarrollar una vacuna de ARNm en dermatología** — DiarioMedico - Plataforma de profesionales sanitarios · cat≈deal · 12 pts
   empresas cristinareal junto a certest biotec la multinacional biofarmaceutica almirall ha dado un paso estrategico decisivo en su apuesta por las modalidades terapeuticas avanzadas con la obtencion de una ayuda publica d
   https://www.diariomedico.com/medicina/empresas/almirall-capta-279-millones-cdti-desarrollar-vacuna-arnm-dermatologia.html
@@ -18,8 +16,6 @@
   https://site.cfp.org.br/mobilizacao-abre-caminho-no-senado-federal-para-projeto-de-lei-que-regulamenta-atendimentos-psicologicos-em-planos-de-saude-e-aplicativos/
 - [2026-12-04] [05] **Participe da audiência pública sobre a saúde mental dos servidores e a regulamentação da NR-1** — Sindserv Santos · cat≈regulacion · 9 pts
   https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN3g4aHhtdzlUMFZoMDgzRjNYeWJ0bC1kOWoyQVRJcFF5cWl2b0M5UW5OZHBsQzlZdU5tNG4zMTRLdzRiOVB0Y2RIa3NfajhUSjlRWlptcWk0c19pckdoZHVLWXpUWlFCRlViejh3SDNoWUo0RXI0bXZ5YW1MS3FncUktaE5sNDFoX1lJbEdTMUlnNHc4cFhQZXBXVloxYzdsX2p6dFpPQlEwdWYwY1RuMFJ2bVVPZ3BTVmVDcVQtTEk5djY2ZENUQndzTkRrQ3FveEpXZlRVNEMtQQ?oc=5
-- [2026-11-30] [05] **Badajoz moderniza su Unidad de Hospitalización de Salud Mental con una inversión de 361.881 euros** — www.elcomentariodigital.com · cat≈sistema_publico · 8 pts
-  https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnJlY051Qzh0NWUzWHo2TWdpV19LNzFfU2drUHpvUkhmVUJlekNBNWx2bFk2Zk9ja2F1ajg4U1B1Z3dqb1EtTmRKWTdBUEFaNXk5THkzMlUzRGl1bVZWMGczbkNVR28yZzdxbVk0MnoyTHk4cjdNOE5WSjVoU2xwaHc1aTh0SERLaDdMdXJGUGE2NHlPNmxWdEtjYlZoYWxleFBoLWV3Y1BsbElNeE9mOWljc0lrdw?oc=5
 - [2026-12-01] [05] **El Hospital Universitario de Badajoz culmina la transformación de la Unidad de Hospitalización de Salud Mental con una inversión de más de 360.000 euros** — Onda Cero Sur Extremadura · cat≈sistema_publico · 8 pts
   https://news.google.com/rss/articles/CBMikgJBVV95cUxQVC1BNGRfQllHLXZPdXhkMUZfUklWZHdOOGt5ZXVuTUx6alA4ZjZWWEEzbzBaei1HX3k5aEJUUmFnWjdmUlhFUHF0NXItaXg4cUV6Nmx4eVRWbXgxbTFNQ2lMS0FrODhXaWYtQWhIaTVYZF9fdkY0TTc2UkxzS0p0YkwtUHFidS01bmd0RERVdGhRNnJFSTBKUV8xcmhwRnRZTGN0MmU2S21UYU1hUk9Ocm95X1VUVXBVeS1ZNkR3TXFyT1VSUFZLNGVsWC1aZ0VHUGtjUGZ2ZE9PUWlsVTVTT1RBZzdQemxZYzVkcUg5VFpiRnNZSGYwMHF5c09CNVFBZjE1U01WdnBZWE4zR1JSd1Zn?oc=5
 - [2026-12-05] [05] **Joelson Silva encerra 2026 com novas leis, pautas de saúde mental e balanço de parceria com Dudu Alfaia** — Portal Flagrante (+1 medios más) · cat≈partnership · 8 pts
@@ -27,17 +23,12 @@
 - [2026-12-07] [02] **El farmaco que mejora la supervivencia en cáncer gástrico avanzado en un 30%** — Saludiario · cat≈research · 8 pts
   el tratamiento del cancer gastrico avanzado suma una nueva alternativa terapeutica con resultados favorables en supervivencia. se trata de trastuzumab deruxtecan, un medicamento desarrollado por daiichi sankyo y astrazen
   https://www.saludiario.com/el-farmaco-que-mejora-la-supervivencia-en-cancer-gastrico-avanzado-en-un-30/
-- [2026-11-30] [05] **Impulsan reforma a Ley de Salud Mental de Hidalgo para consultas psiquiátricas a distancia** — El Sol de México · cat≈regulacion · 7 pts
-  https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSHk1LVV5bENGVTlTNEhUQ0RKLTZYSWh2dVZwT3pES2JJaEtfMjFBX1oyeW40UUFBdTFvMEpOeTdUcDNJMGtxMjFzTlJTTmItRkZ1MEpPVnR5blB5VEZkeEhQc3A4X285MzkzdFNOSzc1VExZdi1IdE8xa2NRalI4VkVkNERMYjJhM0cyQTh1aTcyY0FfQVduWXRxVjI5RHFWeE96Z1ZEdXdHNUV5ek44OXZOdkpYSlJVeEVyREp5TldyaFhMRV9Fa3ByeElWc3lOWmViOHBHRHV5dw?oc=5
-- [2026-11-30] [03] **CFP orienta psicólogas e psicólogos sobre a nova inscrição para pessoas físicas** — Conselho Federal de Psicologia · cat≈regulacion · 7 pts
-  a partir de 30 de novembro de 2026, a receita federal disponibiliza o novo sistema de inscricao no cadastro nacional da pessoa juridica (cnpj) para pessoas fisicas que exercem determinadas atividades economicas e precisa
-  https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/
+- [2026-12-08] [05] **El Hospital Universitario San Agustín mejora sus instalaciones de Salud Mental con una inversión de 70.400 euros** — El Búscolu · cat≈sistema_publico · 8 pts
+  https://news.google.com/rss/articles/CBMi_wFBVV95cUxObFNIdFJxRVFIMGthODdndHNiV1Nqai1OZ2Z3cDRUZTRmbmQ2N1B1UmlIWXBsOGNwSkxMMkFBbjZrZXl2c3hraGhXRUtid016MXNzZmZwZ29wN3VVd2lRNXJ4THkzZkN1ekM4VjVDcHc0VXIyOXFuQ2hDSlk1RXRKZmdLR1J3bURJSFd2MEhoR24xVzNMNndpVkhQLUhKWUJCY3BDSjF1UUZYX2FtWmFyaU44YmdaM0lBM3VSS2RzQnZHczRSNVBpaDhzOC1wcU5UZlBFbWtkRFROQTdFUnRsaGJ3dzFYWWpmVnBPTHZNcGNSaHRYY21vNFExTzFkbWc?oc=5
 - [2026-12-02] [05] **Comissão aprova regulação setorial de IA para proteção da saúde mental** — TeleSíntese · cat≈producto · 7 pts
   https://news.google.com/rss/articles/CBMinwFBVV95cUxNYm1oNWhMank4dDJuaE44Y254dl9fbExCcDFuV3ZTeFgxczZWTUFsdFUxdVVSaVZObkUwSnI1MUdGUFFIUVJUWGtTRXZ1MXF4WXU5bnBVNmFGak1JWWd4U29IZmd0c3h1a0Nfb2xsT2VjUXY0cE9YNUlTUkMyYTVtYVZTMUY2Y2pRbnpFeG1IYmU0Q3NqOGR4RWtMZjNiVjA?oc=5
 - [2026-12-05] [05] **La sanidad privada concentra el 86% de las consultas ambulatorias de psiquiatría en España** — El Mundo · cat≈research · 7 pts
   https://news.google.com/rss/articles/CBMieEFVX3lxTE5rUUg4M0QwLXM2ZENNY2pCOWhHdWlkUkdnNDR4TmxyNEI4NlVTT3c0bHFOSWtESlE4bUtRYnJtMThrS2lNSDBEelRLVmR4Q1FqX3hhOE56azAtMjYtRnFOWkxrZTJaVWg5WG9GNXhVckc2ek9lc1hRedIBeEFVX3lxTE95NDlWMmhSUmRzS05JSmItaC1QbHA5M2dKUXJqejhNX1F3aEJuXzRieHRVOWQ1RUVLOEpZTHo5NDN5UkF3bDZFMFFTYTVuN25PbnZOalZXOU12bEgzS1BwOHZva2pScTVpRVZSUTVyVTZyc01mZVlQZg?oc=5
-- [2026-11-30] [05] **Reforma de la Unidad de Hospitalización de Salud Mental** — Extremadura · cat≈sistema_publico · 6 pts
-  https://news.google.com/rss/articles/CBMirAJBVV95cUxQdGpnNU9DN0t6UFAtdkl5T20zVTQ4eWc0cTFBamxyam5lRXZVRlhTbERLWGM2c1NjYk9NenpVX3hzU1dORGhTWjViZjk3SWN1and0OTVHeUpkUWVlTTdCWU9uM1NSb3RXS2RPU2p1NGNOTjkySG5EbEtxekVFNnRkUkl3N0EzakRMWXI0TEg4dV9ueXdhR3BxWDRKbE4zUV9WSUtuLU50aXM1M1JrRFdnRVplaEc3bU9nUV9vOHotVlZXcEdwMlJDbWtxMmE0aXhIa09NZ2gwLUxQek54QlExa1BXcmo1VnB0TUJXR1NBamFMNDN2VEFOam1xb2lVbEJoYm5RcXZDbkUzVHNhWWZadUhWdl9KdkZGUTVFLVdVY0F1VDJQMmd6MHhKSUU?oc=5
 - [2026-12-01] [01] **Adolescencia y regulación emocional: cómo acompañar a nuestros hijos en una etapa de grandes cambios** — infosalus.com · cat≈regulacion · 6 pts
   aprender a identificar, a expresar, y a regular las emociones es uno de los grandes retos de la adolescencia, una etapa especialmente relevante para el desarrollo de la salud mental. en este proceso, los padres desempena
   https://www.infosalus.com/salud-investigacion/noticia-adolescencia-regulacion-emocional-acompanar-hijos-etapa-grandes-cambios-20261201083847.html
@@ -65,9 +56,6 @@
   https://medicinasa.com.br/tecnologias-sus-tea/
 
 ## PRIORIDAD B — contexto útil
-- [2026-11-30] [01] **Qué proponen PP y Vox en sanidad: De la reducción de listas de espera a la eutanasia y el aborto** — infosalus.com · cat≈sistema_publico · 5 pts
-  los resultados de las elecciones generales de este domingo abren la puerta a un gobierno de coalicion entre partido popular y vox, que coinciden en buena parte de sus propuestas para el sistema sanitario, lo que podria t
-  https://www.infosalus.com/actualidad/noticia-proponen-pp-vox-sanidad-reduccion-listas-espera-eutanasia-aborto-20261130115241.html
 - [2026-12-01] [05] **Coren-SC destaca ética, saúde mental e lançamento de livro sobre puericultura no 2º dia do 28º CBCENF** — Coren-SC · cat≈producto · 5 pts
   https://news.google.com/rss/articles/CBMixwFBVV95cUxPdV9Wa0R6aHhxN3FLcGk4UG1HYXd0ajhXNkFVSTBWdGcwVXg4RUxFTmFpQl9OSk52Q1JyWEt2UEVtNG9kMmdMMjVhMnYxVWxnMVBOQ2ZrSHR0V1FqWmZiRGhMVHYwQS10ZnlOTFFKbWh6QjRCMWtxSXV1VWpyOE1zLUdlM3VVWnFOaXBYUXdSaDlGOGFNUHdOeDlkUW14NlVwaW9pS3E3a0lac24zeW1rT0xodHg4UDMxdmZMQWtDRlktMVdkNmdV?oc=5
 - [2026-12-02] [01] **La IA 'marca España' que revoluciona el hallazgo de fármacos: "Encontramos candidatos contra la depresión en dos meses"** — Redacción Médica - Home · cat≈producto · 5 pts
@@ -92,16 +80,9 @@
 - [2026-12-08] [01] **Joan, el pediatra que acompaña a sus pacientes con su violín: "La atención debe ir más allá del diagnóstico y los fármacos"** — Redacción Médica - Home · cat≈sistema_publico · 5 pts
   el especialista de sant joan de deu y en el de la cerdanya integra la musica en directo siempre que puede para reducir la ansiedad hospitalaria y crear un vinculo unico con los ninos y sus familias y ademas: los talleres
   https://www.redaccionmedica.com/profesionales/medicina/20261208/joan-el-pediatra-que-acompana-sus-pacientes-con-su-violin-la-atencion-debe-ir-mas-alla-del-diagnostico-los-farmacos/366545_0.html
-- [2026-11-30] [05] **20261130 HUB culmina la transformacion de la Unidad de Hospitalizacion de Salud Mental** — Junta de Extremadura · cat≈sistema_publico · 4 pts
-  https://news.google.com/rss/articles/CBMisAFBVV95cUxNNTdmYkxLcnFSeUMzWjJJdDNBMnQ1WWNORE91Z3daZE9fMkxhZXExdU1PQUJlMEVNb0JuY3g0eWNEZjFVeEFfSGJROUFXd2VSM29XYktWeUd4SktRSmRIRElfUkZWb1hNQWZoUzA0OTZPVURwSWFaS0UxS1l3VGJqeXBaTzdhbVhnYTA3b2Jwc3Q2Uks1VVpucF96MDd5STlNanA2bmxRQTZUYlBudjVPYg?oc=5
-- [2026-11-30] [05] **Sanidad aumenta en un 42,6% los fondos destinados a la provincia de Alicante para prevenir adicciones** — Información · cat≈sistema_publico · 4 pts
-  https://news.google.com/rss/articles/CBMi1gFBVV95cUxNS1NNYmtqTUZFWWl5M0RRU2FUalVKZFhELUlaR3RnU0hRRG9sQUtfeDA3Z1lvX0dITWxmVDVzLVVMUlVhM2xVd09fNVV5ZG5lSVQ4bUxwZllnQTVLWDktcF9QUU9Yem1HVUp1MWV0YWRIV2RRbDZfMG5PMkhidzl5eklRNjV2Zno4SjVTT2hFSEh3cWw3TU5SeUp6S0ZsT0xVVTQxSFRMOXFZVjd3SWpfcnJHMEtXLXRyWURlVVg2bWgyVHZ0bzlTZmtEU2N2VVMySnZCZ2pR0gHbAUFVX3lxTE02ZjVwUmpmYnVJcDhNNUJSblUzNEJNUklkUF93d2NQRm5mZTlqYmtDX1BKeTZJRFVaTVdsMkVXcjRRdzVvSnNBcXRIQ2ZCZlJ3ZHpfc2RaUUlmem4xZFotcl8zNE1KMFl2aldBOVp5ODBWMWtLMkpsNlUyQ2RoMUMwRGFZNGRHWGpRNDdRdk5OMUVIXzg3R1ZOQlNhamw5T1BVQ3ZMMWtCYjItZFpGVDdSdWRCYWpDcEg4NXYxY1E3aHEyTUF0aWw2QmJWMV9tb05qY3RtNlNYTnNXaw?oc=5
-- [2026-11-30] [05] **Fesprosa se manifestó contra la reforma de la Ley de Salud Mental** — CTA Autónoma · cat≈regulacion · 4 pts
-  https://news.google.com/rss/articles/CBMijwFBVV95cUxNWWRMU0RucnJBcUJqVlFtVy1BeEhXTGxsTHlXNU1PWDNrVGR2MEhSLTZOM0hpU1JqRXJ1V09XekRITVFVLWhTbzNPeG54LU0tYm05Y3lVQ3hMRlk4cFQzQ05qcEwyTFFOejhuYjRJYXNwemp4UTN1c0swUWU3M0VodXdZUUJDQVdxei1SLVBvQQ?oc=5
-- [2026-11-30] [05] **“La reforma de Salud Mental está mal”** — El Diario del centro del país · cat≈regulacion · 4 pts
-  https://news.google.com/rss/articles/CBMingFBVV95cUxNYXBuZ29BWGUzY3lzTDZxOVlkaHA3Mll3cEFNTWVWdVNNLUZ0c1IzbWhESmpQWm5IbDlReGdsUGdnQW9LRkc4QV9yUkdjaXA1a2FKTE8zRlJucXlsZUE0Y0x2aEtXR19ac2F5SHBuWC1wR3ZIQVFKVlFsdWZ2WnNqM0pGYzF5YTl3RndfUVJ6a1lXeEdkMTdnOEhQQmpKUQ?oc=5
-- [2026-11-30] [05] **Referentes en salud mental analizaron enfoques periciales sobre la Ley Penal Juvenil** — Poder Judicial Mendoza · cat≈regulacion · 4 pts
-  https://news.google.com/rss/articles/CBMisAFBVV95cUxPLVVyOU40MEpNMXY3bUllcmRUcWI4SEwwTTFOTjdZcnhpYlktREZHME5PTkpSTVFPRkpTeXFSTVdpT2FCYVRYSEhWVmppUXBpZ3ZmcmhpMnd3XzFNZnVmZjhLOEY1QWctUUEwRkNSdWFtYnp3VmRURmxIbFlKalczZU5HQmhtLUdzU1NNdnU0XzNzWHBpZlNieVdCZlNGTTRsdmhuRGNYMjQzOE1rT0t6dw?oc=5
+- [2026-12-09] [01] **Sanidad ya tiene empresa para los protocolos de cribado de cáncer de mama y colorrectal: así se diseñarán** — Redacción Médica - Home · cat≈sistema_publico · 5 pts
+  el ministerio detalla los requisitos que deberan tener estos documentos el departamento de monica garcia pretende homogeneizar los protocolos en el sns y ademas: una nueva diana terapeutica abre la puerta a combatir las 
+  https://www.redaccionmedica.com/politica/ministerio-sanidad/20261209/sanidad-ya-tiene-empresa-para-los-protocolos-de-cribado-cancer-mama-colorrectal-asi-se-disenaran/367854_0.html
 - [2026-12-01] [01] **La Sanidad militar se reforzará con la contratación de casi 200 profesionales** — Redacción Médica - Home · cat≈sistema_publico · 4 pts
   la oferta del ministerio de defensa busca la incorporacion de 85 medicos de distintas especialidades, ademas de enfermeras, farmaceuticos, odontologos, fisioterapeutas o psicologos. y ademas: defensa publica los listados
   https://www.redaccionmedica.com/politica/empleo/20261201/la-sanidad-militar-se-reforzara-con-la-contratacion-de-casi-profesionales/367248_0.html
@@ -144,9 +125,12 @@
   https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUZLR25xeE5GVFdqSm1iLXpJbEhMbWNFNG1nREMxemJudXpKU2JHb0R4T01tdmdtM0VxMlJ0S2JsdXJxXzd4WFJ0X0U3bjZvLXVCbHpCRjZnRmg3TWNUNE8xN0FrTUVsZVFaNVNVUkgtU18xMXk2WjJnb1JYelB5dlhsaDBFU1hEeVdDSS1vLU05cWZjX013aHEzdDY3b0ZfRWlOeXFaYTJxLVJ4NXBTQjdqcWs?oc=5
 - [2026-12-05] [05] **Sanidad destinará cinco millones de euros anuales a ampliar la atención psicológica en la Comunitat Valenciana** — Marina Baixa Digital · cat≈sistema_publico · 4 pts
   https://news.google.com/rss/articles/CBMikgFBVV95cUxPX3NIdTJHaVl5Q2hDcUxjU2RoRnZMSUhrR2Q2THhxelhuUWVDT3owdG5udndnc0x4VmlQRFlITDRETmFkLVctaWtyMnlUSUU4dzM3Vk45aUZJWjZlWlJtY3BvQlRxQU9yclZiOWJNUEdUN21jMFNYZVg5TVV2TzdFc3FJTjl5R2J4LUVqR0MwQUJ1QQ?oc=5
-- [2026-11-30] [01] **Nuevo cerco al linfoma B: descubren cambios en el ADN que favorecen su desarrollo** — DiarioMedico - Plataforma de profesionales sanitarios · cat≈research · 3 pts
-  hematologia y hemoterapia raquelserrano se identifican posible dianas terapeuticas el equipo de ari melnick , director del instituto de investigacion contra la leucemia josep carrera, en barcelon a, ha dado un nuevo paso
-  https://www.diariomedico.com/medicina/hematologia/nuevo-cerco-linfoma-b-descubren-cambios-adn-favorecen-desarrollo.html
+- [2026-12-08] [05] **Salud mental docente será derecho por ley en Tlaxcala** — Periódico Síntesis · cat≈regulacion · 4 pts
+  https://news.google.com/rss/articles/CBMifkFVX3lxTE5mN2YyelVzSzN5U21zVloyM3k4b0JTdER2c3JLd21fSks2dElxZDFabC16Q3c0N1ZzRkdHeDJjXy12a0lJS2VHUXAtdE43cHFfQy1YREc5ZDIzZm0zWlk1bDNXNFdZZ1hIc3l0TTR4ZkxsN2lBSy1WOVV5VnNvQQ?oc=5
+- [2026-12-09] [05] **Psiquiatras y pediatras piden más plazas MIR, PIR y EIR en el diseño de la ley de salud mental infantojuvenil catalana** — Redacción Médica · cat≈regulacion · 4 pts
+  https://news.google.com/rss/articles/CBMilwJBVV95cUxNZHctcmluSmVTRkpoOEhJYlk5S2tsYVZMNW4yQnpTQV9DbERrLTUwS29OLVFUdTduS0VpdXpZYjlTMDRiOXN6dUhSLUVSR3JZZFhpeEJ4VWNKajFjdHhKYzY2by1ZMXYzdk9UNUJ0Nmo2bGw3aktOWElFeTRjUUhBMGl1cm1OZGhlZkpUcjRMSkNpd3B1OERibkx1Y0gwQkE1dHBBTEtHR0k1ZFJsYUJIUFdqbkEyMy1kNXB6aEJXeXBOUXNMWTFiSGEyajFPcHQ0X1hGeXU2eXh0eTlBUmxuNEhmY3dTXzJZRDNFRWh5NC11TVlOTUhjOUlfRF9QdlFnb3E4QXZKdE1zUGtrWDUtZDBfNFg5cnPSAZwCQVVfeXFMTk9lMHItUWFMYm1sU0NteFZzUmJsOHplaHRhTWFta0tPU3FXN3JzSEZ0Q3g5MjlQcURuNWZmSlRVV0wtWEdPV0I2Yk1DVndocXlSVzlqNUR2VEdBWWEzaXFPVUhXVzZJNFJpQjJsMUNQb3pvWDQyMGQzOXFRMzhyaVg2allHQ2xWNkVFSEN4SFpNZjVuVUlHN1YwdWw1V3VXeldKM19oeWdvOTBoaDhZR1JZTTRQU0FkZlEwVnVua01iOXp3cDhWSDZuWjNLV2JLRHIwLW04My1qU3ZWbkhBTHRGSlR3T1FVRlBGN0JzZW9qbHVXV1hOQWNzUmowNnVKdTNyeVRnMS1TUDYwNjJoYlBtTk0zZXpSUjd5TXM?oc=5
+- [2026-12-09] [05] **Sanidad destina 20,5 millones a obras del nuevo Centro de Salud y la Unidad de Salud Mental de Tamaraceite** — Digital Faro Canarias · cat≈sistema_publico · 4 pts
+  https://news.google.com/rss/articles/CBMi9gFBVV95cUxPajVlQl9UcndoNnhHQ2JwV0J6a3BHSGNuTl9aLUpaajJIUmZZbWhtaHBGU0FxTC1EQWlZRDlDSXNnNnFVSzNsXzNUVFNHOS04Y2FnMHJOX3VBb3dLSk9mWnRGdGYyc0FzZDY5bXNCZGI4eHptN1JkUENmRWNYeWdpdkt1NFBSUlI3R0htbG83TDAyY1N5TEdzSWhKM2FYeUlWTTlwN2lOekc0RndLRTVjclh3Y3N0X1Z6VG13Ym1aZzJ1TVBwWVVzR05FZ3ZibVdtWFQ5a3VFS1FfY1c2aW9FaEpIbE4xWFJYR3JHOW5hWS1Xdkstb3c?oc=5
 - [2026-12-01] [05] **Salud mental: lanzan una app gratuita de ayuda en MDQ** — Vive Click · cat≈producto · 3 pts
   https://news.google.com/rss/articles/CBMifEFVX3lxTE5BeXFEU0YtT0xSZkdMOTVGUWxhVUtGdnpaQy1LVnVyemRRWGZBRXNaV3RBX1h6UDZCQ21FX1lrMm05dDl6dWhtdmJKYU1WU3pac2QtUXd0SVZDM00tU0VVendoM3BfZFdVMHhqVkNUQ3NKb2toLTRCMFRFQm4?oc=5
 - [2026-12-02] [05] **“Sorrindo Adoidado”: São Vicente lança projeto para ampliar atendimento odontológico a pacientes da Saúde Mental** — Prefeitura de São Vicente · cat≈producto · 3 pts
@@ -167,6 +151,10 @@
   https://www.diariomedico.com/medicina/medico-joven/mir/asignaturas-tendran-mas-peso-proximo-mir-eir-academias-analizan-tendencias.html
 - [2026-12-08] [05] **Parenting program reports perceived mental health gains for migrant families in Tijuana** — Bioengineer.org · cat≈research · 3 pts
   https://news.google.com/rss/articles/CBMisgFBVV95cUxOUjRXSlphSk5LYzdvR0h0QjRxQTFYWGRUUDFqdndaTUFPeHhSUHdFWS1iVk5jaThTdjR2X0dyTV9zRngxUVRBR0c1b01sSTJUb1hXQVFiRWVyVjdHT3VCV3kwMWVzN0JFWW8ySlJuYmxqLXo2aHAxY0YybUhjZVdXYnFEaXZuZ1JDZThNR1FYSEFWU1ZSOHFyOGMxRVlJejYwcU5ERzlPUlJpeG16NjV1SXZR?oc=5
+- [2026-12-09] [05] **Goiânia cria certificado para empresas que promovem a saúde mental dos trabalhadores** — GYN Noticias · cat≈empleador_aseguradora · 3 pts
+  https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeFYyYjNkZDgybWEycFVIamxyWERsWEVCQzJkeGNwS1JGb2xWQkJpZHZWYXJRSVNKRzZONmg0U0lmZHVOVmFPSmMxbkMxOVhRTGdMRWxGcVZvUlkzcGtaMEVTT3ZEb25KMHRzMHY0SHJmTWp1c2EyU3lxQnhEaFBoT3h1WmN5LU9HRFdPOFFZZFFjSElLZnBGcmUxV3dTbzJtaEdzRXQtbU1hcDR0dENVTmxLVnNfR1h3ZGVEVUNjVzdCNENVOW9CVw?oc=5
+- [2026-12-09] [05] **Mental Health Spain launches a campaign to demand the effective application of the figure of the judicial facilitator person** — Demócrata · cat≈producto · 3 pts
+  https://news.google.com/rss/articles/CBMi8gFBVV95cUxQLXdIeEl1eEJZV0pBTHVfMzBuTTFFbWN0czR5R1c0V21TakI1YWhJYnlmaEtyZGRfdGhQblZoUWY1NHhXNG1WdFVYQTVYWlNYSFM3cllXYy1LUWhvb0pJdHgyV2FpTzEwaktZODNETUQwbVdtdDZ0WDRCWF9pd3pXYnI2S2c4SjNWdnBENWNQczFUelBacktxTVE4UERaaXVNSXpIT3psWWdUSHI0N1hfcXBwNzdnZnV5T3BnOThhU1E2eE1VOWZkakhfVlRvYXlMOURDNjJLbUthV3hhRDR0R0Z2TWZtN3E1VDVVQ1BKMzZoQdIB9wFBVV95cUxPSlhjbnRIUUJBcktFYUVLTWF1eGllOFJ6emZpMGQ4LVhmc2pmN1ZCQ0U5QThpX2NFRVJwM2dYUlZTOUh6ZDd0RUUwbWZUdVBCekpHaWdIanh6YWpXT3JpQ3drYm9LcEdqb05RLURvdTRMY2lTNnRsLTB6dWhLbS0weW9EOVpJOHI2Z29DTlJEbG1ZbVkwNVhLY3l0aTYybjRNZXJ5NXBySHVmbXRoMFlKbjR1eDVQVnJOR1VLUUhPNGRYYmlWVVctZGJFMmhSRlVkSnREV2dOakQ4SlMyai1kbEx1ZVlJVmx5SVcwUDNsTHh1dXRWd3Fv?oc=5
 
 ## PRIORIDAD C — probable ruido (solo títulos)
 - [2026-12-02] Sanidad abre las bolsas de empleo para contratar a psicólogos generales sanitarios — Información
@@ -184,18 +172,12 @@
 - [2026-12-07] Corrida e caminhada marcaram o 2º Natal no Pace da Saúde Mental em Lages — Prefeitura de Lages
 - [2026-12-08] El San Agustín realizará mejoras en la unidad de hospitalización de Salud Mental — La Voz de Asturias
 - [2026-12-08] 1st Reference Center for Psychosocial Care-Mental Health Spain Conference: Consolidating Peer Support in Spain - UB — Universitat de Barcelona
+- [2026-12-09] Partidos de Guanajuato exigen mayor presupuesto y atención permanente para salud mental de policías — MILENIO
+- [2026-12-09] Los internamientos forzosos por salud mental crecen hasta 184 — El Día de la Rioja
 - [2026-12-01] Pelo direito de viver sem discriminação: CFP destaca a importância do enfrentamento ao estigma relacionado ao HIV — Conselho Federal de Psicologia
 - [2026-12-01] Profesionales de la salud mental rechazan la reforma de la ley y convocan a una jornada en Plaza Rivadavia — BVC Noticias
 - [2026-12-03] CFP abre inscrições para prêmio que divulga inovações na Psicologia — Conselho Federal de Psicologia
 - [2026-12-04] Saúde Mental: Lei de Thiago Silva institui a “Campanha da Desconexão de Telas” — A Tribuna MT (+1 medios más)
-- [2026-11-30] EPOC, nuevos medicamentos reducen crisis de una enfermedad pulmonar mortal — Saludiario
-- [2026-11-30] Doenças crônicas afastam trabalhador por quase o dobro do tempo — Medicina S/A
-- [2026-11-30] Especialistas llaman a fortalecer salud mental y acompañamiento emocional para jóvenes — Talla Politica
-- [2026-11-30] Salud mental en Entre Ríos: denuncian crisis laboral — Cuestión Entrerriana
-- [2026-11-30] Convocan a un Festival por la Salud Mental en Plaza Mansilla — Entre Ríos Ahora
-- [2026-11-30] Con telemedicina, atenderán salud mental y adicciones en Tulancingo — Criterio Hidalgo
-- [2026-11-30] Declarada la emergencia en salud mental, exigen políticas públicas e inversión presupuestaria en la provincia — APFDigital
-- [2026-11-30] Salud mental: ASSE inicia, con apoyo de la OPS la transición hacia un modelo de atención comunitario — Pan American Health Organization (PAHO)
 - [2026-12-01] terapias | La estimulación cerebral abre nuevas vías para aliviar la depresión y los pensamientos suicidas — https://www.consalud.es/rss
 - [2026-12-01] Los chatbots de IA podrían cambiar la forma en que los adultos jóvenes buscan apoyo para su salud mental — infosalus.com
 - [2026-12-01] La memoria emocional ofrece pistas sobre la respuesta al tratamiento antidepresivo — DiarioMedico - Plataforma de profesionales sanitarios
@@ -235,40 +217,44 @@
 - [2026-12-07] Comissão debate criação de programa de financiamento estudantil na área de saúde mental — Agora ES
 - [2026-12-08] Afrontar la muerte en la clínica veterinaria: "Muchos profesionales sufren desgaste emocional y no pueden" — Redacción Médica - Home
 - [2026-12-08] Busca Gabriela Hernández atención a la salud mental del personal docente — Gente Tlx
-- [2026-11-30] Vitória realiza 2º Seminário de Saúde Mental e celebra 30 anos do CAPS Ilha — Prefeitura de Vitória
+- [2026-12-09] política | Las adicciones en España cambian de cara: menos alcohol, tabaco y cannabis, pero más psicofármacos — https://www.consalud.es/rss
+- [2026-12-09] <a href="https://www.fiercehealthcare.com/payers/aetna-rolling-out-new-programs-aimed-more-personalized-autism-care" hreflang="en">Aetna rolling out new programs aimed at more personalized autism care</a> — Fierce Healthcare
+- [2026-12-09] Salud Mental España impulsa una campaña para exigir la aplicación efectiva de la figura de la persona facilitadora judicial — Demócrata
 - [2026-12-01] Movimento Saúde Mental celebra 30 anos de atuação com evento solidário em Fortaleza nesta quarta (2) — Salete em Sociedade
+- [2026-12-09] Saúde Mental de Barra Mansa promove a 1ª Mostra de Talentos e Afetos da Região Leste — barramansa.rj.gov.br
 - [2026-12-02] La detención migratoria y la salud mental de las personas detenidas — cimacnoticias.com.mx
 - [2026-12-02] Seminário Municipal promove diálogo sobre saúde mental e educação ambiental — Prefeitura Municipal de Sapucaia do Sul
+- [2026-12-09] EN VÍDEO - Cuartas Jornadas de Salud Mental: infancia y juventud, redes sociales y crisis de la vivienda — RTVE.es
 
 ## Estado de los feeds (hoy)
-- 01 ESPAÑA · Redacción Médica - Home · leídos 30 · nuevos 2 · ok
-- 01 ESPAÑA · https://www.consalud.es/rss · leídos 20 · nuevos 0 · ok
+- 01 ESPAÑA · Redacción Médica - Home · leídos 30 · nuevos 1 · ok
+- 01 ESPAÑA · https://www.consalud.es/rss · leídos 20 · nuevos 1 · ok
 - 01 ESPAÑA · Gaceta Médica · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · infosalus.com · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · El Referente · leídos 10 · nuevos 0 · ok
-- 01 ESPAÑA · DiarioMedico - Plataforma de profesionales sanitarios · leídos 10 · nuevos 1 · ok
+- 01 ESPAÑA · DiarioMedico - Plataforma de profesionales sanitarios · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · Agencia Española de Medicamentos y Productos Sanitarios · leídos 30 · nuevos 0 · ok
 - 02 LATAM · https://www.contxto.com/en/feed/ · leídos 100 · nuevos 0 · ok
 - 02 LATAM · LatamList · leídos 10 · nuevos 0 · ok
 - 02 LATAM · LAVCA · leídos 10 · nuevos 0 · ok
 - 02 LATAM · Saludiario · leídos 10 · nuevos 0 · ok
-- 02 LATAM · iProUp.com - Últimas noticias sobre economía digital, c · leídos 6 · nuevos 0 · ok
+- 02 LATAM · iProUp.com - Últimas noticias sobre economía digital, c · leídos 7 · nuevos 0 · ok
 - 03 BRASIL · Saúde Business · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · https://futurodasaude.com.br/feed/ · leídos 0 · nuevos 0 · ERROR HTTPError
-- 03 BRASIL · Medicina S/A · leídos 10 · nuevos 1 · ok
+- 03 BRASIL · Medicina S/A · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Startups · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Startupi · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Brazil Journal - Latest news · leídos 15 · nuevos 0 · ok
 - 03 BRASIL · Conselho Federal de Psicologia · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Portal Médico · leídos 1 · nuevos 0 · ok
-- 04 GLOBAL  · Fierce Healthcare · leídos 25 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES deals · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES regulación · leídos 100 · nuevos 2 · ok
-- 05 GOOGLE  · Google News · MX / LATAM · leídos 100 · nuevos 1 · ok
+- 04 GLOBAL  · Fierce Healthcare · leídos 25 · nuevos 1 · ok
+- 05 GOOGLE  · Google News · ES deals · leídos 100 · nuevos 2 · ok
+- 05 GOOGLE  · Google News · ES regulación · leídos 100 · nuevos 7 · ok
+- 05 GOOGLE  · Google News · MX / LATAM · leídos 100 · nuevos 0 · ok
 - 05 GOOGLE  · Google News · BR deals · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · BR regulación · leídos 100 · nuevos 4 · ok
+- 05 GOOGLE  · Google News · BR regulación · leídos 100 · nuevos 2 · ok
 - 05 GOOGLE  · Google News · PT Portugal · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES deals (edición US, hl=en) · leídos 39 · nuevos 0 · ok
-- 05 GOOGLE  · ES regulación (edición US, hl=en) · leídos 0 · nuevos 0 · ERROR HTTPError
-- 05 GOOGLE  · Google News · EN sobre nuestros mercados · leídos 100 · nuevos 2 · ok
+- 05 GOOGLE  · Google News · ES deals (edición US, hl=en) · leídos 37 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · ES regulación (edición US, hl=en) · leídos 50 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · EN sobre nuestros mercados · leídos 100 · nuevos 1 · ok
 - 05 GOOGLE  · Google News · BR ANVISA (sustituye al feed de gov.br, q · leídos 79 · nuevos 0 · ok

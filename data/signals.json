@@ -1,5 +1,257 @@
 [
  {
+  "id": "c29e45b325fb",
+  "fecha": "2026-12-09",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "Sanidad ya tiene empresa para los protocolos de cribado de cáncer de mama y colorrectal: así se diseñarán",
+  "resumen": "el ministerio detalla los requisitos que deberan tener estos documentos el departamento de monica garcia pretende homogeneizar los protocolos en el sns y ademas: una nueva diana terapeutica abre la puerta a combatir las recaidas del cancer de mama triple negativo",
+  "url": "https://www.redaccionmedica.com/politica/ministerio-sanidad/20261209/sanidad-ya-tiene-empresa-para-los-protocolos-de-cribado-cancer-mama-colorrectal-asi-se-disenaran/367854_0.html",
+  "clave": "cancer colorrectal cribado disenaran empresa mama protocolos sanidad",
+  "capturado": "2026-12-09",
+  "puntos": 5,
+  "prioridad": "B",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "terapeut"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "9cc94a53d370",
+  "fecha": "2026-12-09",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Redacción Médica",
+  "titulo": "Psiquiatras y pediatras piden más plazas MIR, PIR y EIR en el diseño de la ley de salud mental infantojuvenil catalana",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNZHctcmluSmVTRkpoOEhJYlk5S2tsYVZMNW4yQnpTQV9DbERrLTUwS29OLVFUdTduS0VpdXpZYjlTMDRiOXN6dUhSLUVSR3JZZFhpeEJ4VWNKajFjdHhKYzY2by1ZMXYzdk9UNUJ0Nmo2bGw3aktOWElFeTRjUUhBMGl1cm1OZGhlZkpUcjRMSkNpd3B1OERibkx1Y0gwQkE1dHBBTEtHR0k1ZFJsYUJIUFdqbkEyMy1kNXB6aEJXeXBOUXNMWTFiSGEyajFPcHQ0X1hGeXU2eXh0eTlBUmxuNEhmY3dTXzJZRDNFRWh5NC11TVlOTUhjOUlfRF9QdlFnb3E4QXZKdE1zUGtrWDUtZDBfNFg5cnPSAZwCQVVfeXFMTk9lMHItUWFMYm1sU0NteFZzUmJsOHplaHRhTWFta0tPU3FXN3JzSEZ0Q3g5MjlQcURuNWZmSlRVV0wtWEdPV0I2Yk1DVndocXlSVzlqNUR2VEdBWWEzaXFPVUhXVzZJNFJpQjJsMUNQb3pvWDQyMGQzOXFRMzhyaVg2allHQ2xWNkVFSEN4SFpNZjVuVUlHN1YwdWw1V3VXeldKM19oeWdvOTBoaDhZR1JZTTRQU0FkZlEwVnVua01iOXp3cDhWSDZuWjNLV2JLRHIwLW04My1qU3ZWbkhBTHRGSlR3T1FVRlBGN0JzZW9qbHVXV1hOQWNzUmowNnVKdTNyeVRnMS1TUDYwNjJoYlBtTk0zZXpSUjd5TXM?oc=5",
+  "clave": "catalana diseno infantojuvenil pediatras piden plazas psiquiatras",
+  "capturado": "2026-12-09",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental",
+   "psiquiatr"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "c2d23f590501",
+  "fecha": "2026-12-09",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Digital Faro Canarias",
+  "titulo": "Sanidad destina 20,5 millones a obras del nuevo Centro de Salud y la Unidad de Salud Mental de Tamaraceite",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPajVlQl9UcndoNnhHQ2JwV0J6a3BHSGNuTl9aLUpaajJIUmZZbWhtaHBGU0FxTC1EQWlZRDlDSXNnNnFVSzNsXzNUVFNHOS04Y2FnMHJOX3VBb3dLSk9mWnRGdGYyc0FzZDY5bXNCZGI4eHptN1JkUENmRWNYeWdpdkt1NFBSUlI3R0htbG83TDAyY1N5TEdzSWhKM2FYeUlWTTlwN2lOekc0RndLRTVjclh3Y3N0X1Z6VG13Ym1aZzJ1TVBwWVVzR05FZ3ZibVdtWFQ5a3VFS1FfY1c2aW9FaEpIbE4xWFJYR3JHOW5hWS1Xdkstb3c?oc=5",
+  "clave": "centro destina millones nuevo obras sanidad tamaraceite unidad",
+  "capturado": "2026-12-09",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "53dc1c128fb6",
+  "fecha": "2026-12-09",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "GYN Noticias",
+  "titulo": "Goiânia cria certificado para empresas que promovem a saúde mental dos trabalhadores",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeFYyYjNkZDgybWEycFVIamxyWERsWEVCQzJkeGNwS1JGb2xWQkJpZHZWYXJRSVNKRzZONmg0U0lmZHVOVmFPSmMxbkMxOVhRTGdMRWxGcVZvUlkzcGtaMEVTT3ZEb25KMHRzMHY0SHJmTWp1c2EyU3lxQnhEaFBoT3h1WmN5LU9HRFdPOFFZZFFjSElLZnBGcmUxV3dTbzJtaEdzRXQtbU1hcDR0dENVTmxLVnNfR1h3ZGVEVUNjVzdCNENVOW9CVw?oc=5",
+  "clave": "certificado cria empresas goiania promovem trabalhadores",
+  "capturado": "2026-12-09",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "empleador_aseguradora",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "1e91e3dfe7e5",
+  "fecha": "2026-12-09",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · EN sobre nuestros mercados",
+  "medio": "Demócrata",
+  "titulo": "Mental Health Spain launches a campaign to demand the effective application of the figure of the judicial facilitator person",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQLXdIeEl1eEJZV0pBTHVfMzBuTTFFbWN0czR5R1c0V21TakI1YWhJYnlmaEtyZGRfdGhQblZoUWY1NHhXNG1WdFVYQTVYWlNYSFM3cllXYy1LUWhvb0pJdHgyV2FpTzEwaktZODNETUQwbVdtdDZ0WDRCWF9pd3pXYnI2S2c4SjNWdnBENWNQczFUelBacktxTVE4UERaaXVNSXpIT3psWWdUSHI0N1hfcXBwNzdnZnV5T3BnOThhU1E2eE1VOWZkakhfVlRvYXlMOURDNjJLbUthV3hhRDR0R0Z2TWZtN3E1VDVVQ1BKMzZoQdIB9wFBVV95cUxPSlhjbnRIUUJBcktFYUVLTWF1eGllOFJ6emZpMGQ4LVhmc2pmN1ZCQ0U5QThpX2NFRVJwM2dYUlZTOUh6ZDd0RUUwbWZUdVBCekpHaWdIanh6YWpXT3JpQ3drYm9LcEdqb05RLURvdTRMY2lTNnRsLTB6dWhLbS0weW9EOVpJOHI2Z29DTlJEbG1ZbVkwNVhLY3l0aTYybjRNZXJ5NXBySHVmbXRoMFlKbjR1eDVQVnJOR1VLUUhPNGRYYmlWVVctZGJFMmhSRlVkSnREV2dOakQ4SlMyai1kbEx1ZVlJVmx5SVcwUDNsTHh1dXRWd3Fv?oc=5",
+  "clave": "application campaign demand effective facilitator figure judicial launches",
+  "capturado": "2026-12-09",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "producto",
+  "topic": [
+   "mental health"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "89f890a865f1",
+  "fecha": "2026-12-09",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES deals",
+  "medio": "MILENIO",
+  "titulo": "Partidos de Guanajuato exigen mayor presupuesto y atención permanente para salud mental de policías",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNXJqTFdKT1d5QnBFOTdQcUxjTkFVVkQyMHlZLVkzR0ZtOHh1Yk9kd2lFek5ZSzA5VUVKTFRmWVlnQ01DU3QxbS1CeXgwQnFDSnFoSXZGS0dTbWpaZzZsNHpDTlNBZVEydER2YmlnclZwcHRYYktmY0o4cUROWTFhMmFLeldUbk1hYzJNcEdlSGUzc0JoOUF0NFJWbDRvVzTSAZ8BQVVfeXFMUHVaMDl2MDhqWENBaWVWd3J0eGc5XzdQRGhjNnZmNURPTEVfZG01T3JBeGRWdTdUbVdpaG1fMk14VTlJRHNZWVljVElwaC1DTXhBcHZSTVNJSjRvM29zWk1yblViUm1Nb2pmdFJWMTJja05aVWRIeEd0dFRVZEt5ODlpV0lOMGowWnliUTRPdjNzb21KTUFqejlKektNWVlB?oc=5",
+  "clave": "atencion exigen guanajuato mayor partidos permanente policias presupuesto",
+  "capturado": "2026-12-09",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "5fee78de2b1c",
+  "fecha": "2026-12-09",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "El Día de la Rioja",
+  "titulo": "Los internamientos forzosos por salud mental crecen hasta 184",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLXhVQ2pvT0F5NnBvSWVZU2tMRTBKR1RGN2tFaFAxQTVuT1BhYW55aDd1WE0zYlBHNFlSMDBqNmJKQV9OajJPb1NGeXQzZVpWUkdvNWJMYllLOHNyVDk2RTMxeUFjMWJfOEFXYWk1V2toQlc0WEU2Skc5Z2xwWTgyUTd5REd3WTlZc1VtcHIwbWZ0UjBQZEZEaURjbmswMlB6S2VJaXNaLVBWWHhkYjNmaVNnVUN5NlN2aVkwMmJqT1ZVRl92dGlqd0M3WlJoRXNwZ2trcmJiaUpocE0?oc=5",
+  "clave": "crecen forzosos hasta internamientos",
+  "capturado": "2026-12-09",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "1c23b261f8e3",
+  "fecha": "2026-12-09",
+  "carpeta": "01 ESPAÑA",
+  "feed": "https://www.consalud.es/rss",
+  "medio": "https://www.consalud.es/rss",
+  "titulo": "política | Las adicciones en España cambian de cara: menos alcohol, tabaco y cannabis, pero más psicofármacos",
+  "resumen": "politica: las adicciones en espana cambian de cara: menos alcohol, tabaco y cannabis, pero mas psicofarmacos",
+  "url": "https://www.consalud.es/politica/las-adicciones-en-espana-cambian-de-cara-menos-alcohol-tabaco-y-cannabis-pero-mas-psicofarmacos.html",
+  "clave": "adicciones alcohol cambian cannabis cara espana menos pero",
+  "capturado": "2026-12-09",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "adicci"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "ba6d3e83edf4",
+  "fecha": "2026-12-09",
+  "carpeta": "04 GLOBAL (solo con ángulo local)",
+  "feed": "Fierce Healthcare",
+  "medio": "Fierce Healthcare",
+  "titulo": "<a href=\"https://www.fiercehealthcare.com/payers/aetna-rolling-out-new-programs-aimed-more-personalized-autism-care\" hreflang=\"en\">Aetna rolling out new programs aimed at more personalized autism care</a>",
+  "resumen": "aetna is continuing to build out its personalized care management programs with a new offering that seeks to support members with autism and their families.",
+  "url": "https://www.fiercehealthcare.com/payers/aetna-rolling-out-new-programs-aimed-more-personalized-autism-care",
+  "clave": "aetna aimed autism care more personalized programs rolling",
+  "capturado": "2026-12-09",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "autis"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "89a3764e2c40",
+  "fecha": "2026-12-09",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Demócrata",
+  "titulo": "Salud Mental España impulsa una campaña para exigir la aplicación efectiva de la figura de la persona facilitadora judicial",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNGZIM2NMSE9DdVpQV0U3WTF4dWlZSG1oNWNFU3c5a21kWlNVMW91Vm9wR1V5bTdLNnpWeFl6MzZCYnQ1TWJTemFNTnMyd0U5ek01UVV4aVlvd3BHNW1JOUMzSXBmOFVadTdvRFJDTEY2VlBVcnBRQUNURHZrVl9IcTNpdWptend2ajFpY3g5M1Bvd1R2cERfN0dKNDVPeU90UmItVFJtTkZ6R0E0aXdaMldjZFdzbVBDdFJkNDVuOHk2MWxjVGx5eHBRbTVSeUdHVzRZSFRsTTJBSGRoY29LYm40bmowNEdIWTRWSTRn0gHzAUFVX3lxTFA5T3hZNFFraFgwRlcxd0FpSEJ0ZFN6VlpRaW1CU0hnZjhyTm1hdTVaZGNDUDItM0NiR1B4X3VXRHl5Um00bmNQakZhWVc2ZnM5UGpURXg4dlNRaVlrWUY2MjhNem1uRG1kX3hKMjdZN3lkdkNZbHJLTXc3cEZnMWM2ZlpNQ0xMUk9DcTRBVkJ6Uk5ZdGQxUFdER1NCRTBpNU40TzNubzZqdlNMQmg2QnRRUHo5V3ZXcm93M1IteHBWcGF4R1VIM0ZLajFrcE9mTzRwYzBEZW15OFVzNm85anZZckRYYS1xd2NXcEJtc1cwZk9vUQ?oc=5",
+  "clave": "aplicacion campana efectiva espana exigir facilitadora figura impulsa",
+  "capturado": "2026-12-09",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "5b36d9094035",
+  "fecha": "2026-12-09",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "barramansa.rj.gov.br",
+  "titulo": "Saúde Mental de Barra Mansa promove a 1ª Mostra de Talentos e Afetos da Região Leste",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNWpWMm01SGxBMzFFY3ZLczBRMmZwU1hCdDJJNVJPT3dqSjVjbnl0WTMydm1mdnFUV0JBd0F0UkxWMDk1UGo5NlNHcURyMGxoWkhRLUg3ZGZkQ004WWdVMzA5NEdBQ3BZRFpmU3FTTENGVVZYaG95MUdaMUt5dlFBb0NfNi1CNHIxbldRdmdQbjZXTWRf?oc=5",
+  "clave": "afetos barra leste mansa mostra promove regiao talentos",
+  "capturado": "2026-12-09",
+  "puntos": -1,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": [
+   "mostra"
+  ]
+ },
+ {
+  "id": "b83c6d696fc4",
+  "fecha": "2026-12-09",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "RTVE.es",
+  "titulo": "EN VÍDEO - Cuartas Jornadas de Salud Mental: infancia y juventud, redes sociales y crisis de la vivienda",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNLTB0R0wxVV9mVzF5a1dUS2d6Q0NCc2x2MEtBaFYtcjUtMm14RVFHVzRvMVhCZENzZ0hPVG15TExvV2hZNkZYMzUxXzhocW5pZDNKUVgtM0hyYmh2VnJUT1Fsb3lGVUZiX1FNcVVxNFJ2R1V5RF9id1hESkU1ekw3VWtIN3d6UzhoS0lQTWY1SEVaNWQ3U3ZjQVUtblp6NEd3R2FHTnBpY3A5cW1vWms4R0JkbUIwQm0yVHZHeXFmTUR0M2RIZHhUdGlxMnFvbmZqYVQ3R01uOXNLSEdJTHJHdnpOZGtBd0JEOHc?oc=5",
+  "clave": "crisis cuartas infancia jornadas juventud redes sociales video",
+  "capturado": "2026-12-09",
+  "puntos": -3,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": [
+   "jornada"
+  ]
+ },
+ {
+  "id": "f29fdef5e7a5",
+  "fecha": "2026-12-08",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES deals",
+  "medio": "El Búscolu",
+  "titulo": "El Hospital Universitario San Agustín mejora sus instalaciones de Salud Mental con una inversión de 70.400 euros",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxObFNIdFJxRVFIMGthODdndHNiV1Nqai1OZ2Z3cDRUZTRmbmQ2N1B1UmlIWXBsOGNwSkxMMkFBbjZrZXl2c3hraGhXRUtid016MXNzZmZwZ29wN3VVd2lRNXJ4THkzZkN1ekM4VjVDcHc0VXIyOXFuQ2hDSlk1RXRKZmdLR1J3bURJSFd2MEhoR24xVzNMNndpVkhQLUhKWUJCY3BDSjF1UUZYX2FtWmFyaU44YmdaM0lBM3VSS2RzQnZHczRSNVBpaDhzOC1wcU5UZlBFbWtkRFROQTdFUnRsaGJ3dzFYWWpmVnBPTHZNcGNSaHRYY21vNFExTzFkbWc?oc=5",
+  "clave": "agustin euros hospital instalaciones inversion mejora universitario",
+  "capturado": "2026-12-09",
+  "puntos": 8,
+  "prioridad": "A",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "2c97ea79bb83",
   "fecha": "2026-12-08",
   "carpeta": "03 BRASIL",
@@ -34,6 +286,25 @@
   "categoria_auto": "sistema_publico",
   "topic": [
    "ansiedad"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "a2d4b147f4ae",
+  "fecha": "2026-12-08",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Periódico Síntesis",
+  "titulo": "Salud mental docente será derecho por ley en Tlaxcala",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mN2YyelVzSzN5U21zVloyM3k4b0JTdER2c3JLd21fSks2dElxZDFabC16Q3c0N1ZzRkdHeDJjXy12a0lJS2VHUXAtdE43cHFfQy1YREc5ZDIzZm0zWlk1bDNXNFdZZ1hIc3l0TTR4ZkxsN2lBSy1WOVV5VnNvQQ?oc=5",
+  "clave": "derecho docente sera tlaxcala",
+  "capturado": "2026-12-09",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
   ],
   "ruido": []
  },
@@ -7483,6 +7754,25 @@
   "topic": [
    "salud mental",
    "psiquiatr"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "68b02ac8d1a4",
+  "fecha": "2026-11-12",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Telemundo 52",
+  "titulo": "Se suponía que esta ley obligaría a más californianos a recibir tratamiento de salud mental. ¿Qué pasó?",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVkZ5Yy1SeFZ4aFZZTzBpUV9Zd3ZHRzZIT1psRzhuNmh0bUZaOWFBRWVSZU43NG5TemFPd1lfWmZ3MFBsX0dKZ2hUR0l4UGRBS0N6b1dQUWJIekFiMHB1U1l3SkRITHl0eFNYVlBEaFptbERjaU5kb2xsTmdVcUkxaDZoRlE4MXZoaXR2LTRMLUpiR0FGdHNkYmtBMzBRZkhReGY4clB6WFpycklNOWZHbzdYTTBod2_SAb8BQVVfeXFMTTFwRko0Zk1zR3dmeWRmUkJUcjFwSzFXemRTekxMWWE4OGhydU9DdHZtc0YxNGJYZ3ZxVEpqVVFQUGc3anhYeHpaZXlVdUZqdmoxdHlRSUxRSy1mc1kzMlBUc2M3SmN0RTdyYkpDT1dxOU1rTDBRTHJnYXhCMThwUVlYNTdLblFmZFVfY2JmTDFmWHFIVDI4alAyU2JsM1o0VWVKTWhULVprNDdScjRGWjNQMzF0WENaamduNUlmRW8?oc=5",
+  "clave": "californianos esta obligaria paso recibir suponia tratamiento",
+  "capturado": "2026-12-09",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
   ],
   "ruido": []
  },
@@ -39420,467 +39710,5 @@
    "seminario",
    "campanha"
   ]
- },
- {
-  "id": "c9574eba6d88",
-  "fecha": "2026-09-09",
-  "carpeta": "03 BRASIL",
-  "feed": "Medicina S/A",
-  "medio": "Medicina S/A",
-  "titulo": "Comissão aprova regras para acompanhante de autistas na saúde",
-  "resumen": "a comissao de defesa dos direitos das pessoas com deficiencia da camara dos deputados aprovou projeto de lei que estabelece regras para o acompanhamento de criancas e adolescentes com transtorno do espectro autista (tea) durante atendimentos clinicos, terapeuticos e outros procedimentos de saude. pela proposta, o acompanhante podera ser um dos pais, o responsavel legal […] the post comissao aprova",
-  "url": "https://medicinasa.com.br/acompanhante-autistas/",
-  "clave": "acompanhante aprova autistas comissao regras",
-  "capturado": "2026-09-09",
-  "puntos": 7,
-  "prioridad": "A",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "terapeut",
-   "autis"
-  ],
-  "ruido": []
- },
- {
-  "id": "e4cc72d68ff2",
-  "fecha": "2026-09-09",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES deals",
-  "medio": "ORAIN",
-  "titulo": "Será noticia: EITB Data sobre salud mental, ronda de reuniones del lehendakari y resultados Informe PISA",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTmExSDQ3WjFRU0ZreElBeGxuZHZBZlFWWWk0VHFEN21aSmdlTWw5cHgzV0Nlal81VGI1ZVNnNkRfQ1FYcjY1VlBhRTR1VTZ3eko5UG1jRDR0OXp1MGx2bm1GeXhvUi1IRlZoZEJETE5hZ1o4VkJKdFVfbHJIdWlDc0tCQ3N3cDd3TXVqWFVHMzMzSFRTQ1VNLU1iRm53b0Z2LWIzdmEyT25fSEloZ0NlekY0dnNqVHBOcmxNRzA2NTJ6a1hzdXZXOFBmeGdhTnRCTWdRZzFDUzJVckVv?oc=5",
-  "clave": "data eitb informe lehendakari noticia pisa resultados reuniones",
-  "capturado": "2026-09-09",
-  "puntos": 6,
-  "prioridad": "A",
-  "categoria_auto": "research",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "5df0a59054f6",
-  "fecha": "2026-09-09",
-  "carpeta": "04 GLOBAL (solo con ángulo local)",
-  "feed": "Fierce Healthcare",
-  "medio": "Fierce Healthcare",
-  "titulo": "<a href=\"https://www.fiercehealthcare.com/telehealth/quel-health-launches-telehealth-platform-addiction-treatment-using-glp-1s\" hreflang=\"en\">Quel Health launches telehealth platform for addiction treatment using GLP-1s</a>",
-  "resumen": "the platform is currently available in 41 states and washington, d.c., with plans to expand nationally by the end of 2026.",
-  "url": "https://www.fiercehealthcare.com/telehealth/quel-health-launches-telehealth-platform-addiction-treatment-using-glp-1s",
-  "clave": "addiction launches platform quel telehealth treatment using",
-  "capturado": "2026-09-09",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "producto",
-  "topic": [
-   "addiction"
-  ],
-  "ruido": []
- },
- {
-  "id": "5ac8a1831d60",
-  "fecha": "2026-09-09",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Nueva Rioja",
-  "titulo": "Ratifican la defensa de la Ley Nacional de Salud Mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbTdZTmRZeW9NZXdWT3BFa0g1NFV6c0ZGa1dsS0h6LVdYYlg5QnlsZXp6UFFQc182ODRDWjlvb0Q1eU5meGdEek9zMXZsZTN5Y25mbzUwaEpDZzA3Q3JPY3EtUXUzUVg0UERSNXIxaU5DRVR3MDZYUDk5SktVQTFtT2VlcXF6LXEtWUlSakVPeEpsaHZNdVNVWENn0gGTAUFVX3lxTE5OSERoOHlOcm50b2RHZllsMzlKaHNPY1c2QU15c3YwNU1TdlIxQkJhaDk3d1ZMOGJ5RV9xcFhDcnNHNDhCU2tlNnB0bUhFMUhtRlRKNEkwX1pCS0NKLUhYVVZtaWc2eERUbk5aN0NPakR3SEpsR09PVUpSZVliamhKRGxldlpYb3ZyRnNibEJqQWRCWQ?oc=5",
-  "clave": "defensa nacional ratifican",
-  "capturado": "2026-09-09",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "279c25de4805",
-  "fecha": "2026-09-09",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "LA17",
-  "titulo": "Reforma Ley Salud Mental: Nuevas reglas para internaciones",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc093aEFVQV9NdXVTZWlBOVNCbEVEclZJaUVrXzFjZVJwT2dPZDcxZ29pWDhyOXV2eDZfdDY4NFpuYjdFb3ZEOTlMczNWeGUybVpUam5VMDdUcXI1UDFHeUIwWlJldDJmM3dEUTNXaktWRlZ5Yms1blJUTG9wWG03Sllkdnl6V1BWc0o5TktlSE1Sa0dXSmRKWlAxeVVYOG8xVktHZ0VrX1ZKSndvSFF2NjNOZXBSSV9MNlg5NDR0cmxQdXpL?oc=5",
-  "clave": "internaciones nuevas reforma reglas",
-  "capturado": "2026-09-09",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "394d8bdd9ec3",
-  "fecha": "2026-09-09",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "APFDigital",
-  "titulo": "Tres meses después, el Senado vuelve a tratar la reforma en Salud Mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUEtSVld0SWtyYnRWeXNkTzVNa2JnR3d1d1ZueDVfRTE4Z3Ixb3VDaEpNd2tZU1Z0ekR6MVNUSVE2VlMtanRtT2kySlFIQlVGdUh4LV8waEs0WGM2bl9tT1JDYzl2c282QlplT3Nsb0JvXzNJT18zNTBpeFdHYWFSVmxQMTZyaF9RbGF6ajBWTTVMVjFBT1FLdWYxa3dMU2dPLTV2VWxVdjFwZGVsaENiYnFpWkFjU19TT1ZuUG5mWkUzN2hBel9r0gHMAUFVX3lxTFB1VTJjaUdqSV9kZUVfOXBYdkVreVJpUEJOWDV2V0V5UjRxbnNXazNQcjdiTGxyeFdFWmtrWGM2RHFVd1p4N2tzbS1jLW0ya1hVb3BWajEwbjh3ejMtM2ptXzVNQVNjYmNCQlNSOVIxNnRCYnBEZVQtLVZ3d1ZmQ3gzLTg3Z2I5VmNSa3hJMEdtbWxLdTYtWWU1eTRQTEJUYXhxakk0VTV5UnRZZHJJcWd1Q0QwTkVlQXYxdG1tTkEzaTBXQ1lydkt6bkk2Nw?oc=5",
-  "clave": "despues meses reforma senado tratar tres vuelve",
-  "capturado": "2026-09-09",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "3f2260fe657c",
-  "fecha": "2026-09-09",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "castellonaldia.elmundo.es",
-  "titulo": "Sanidad pone en marcha un servicio de seguimiento 24 h para personas con riesgo de suicidio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPemkxcG9sQXlkOUYwdHQ2SFNHeFpLQW9KVWtaRC1jaEEzRWpwNkdOb1BPT0p0eHIwMXVlZmh0M01OOFItQ2xBRFAzTWU3QXBzeXhMcHkwaVRaLU1mVDk3T0JSbUhzdFhVS0JoOTB4cG1LOUtFR3dpaF9VWXpHZC1sSzBiNGw1S3VZdXoyZ3JKQVJGRmhGeWdIMkxYWDhMNlUxX1ZzM0o4dWhQMkdaR19uSWRDX01SWHZHd095Rk9TTUxuSDlRQ0J5YjhnaVBfT0hHZlJVSHRhQWh3ODBm?oc=5",
-  "clave": "marcha personas pone riesgo sanidad seguimiento servicio suicidio",
-  "capturado": "2026-09-10",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "68c3a6b9f361",
-  "fecha": "2026-09-09",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "bahiaeconomica.com.br",
-  "titulo": "SAÚDE MENTAL NO TRABALHO: NOVA REGRA FORTALECE DIREITOS DOS TRABALHADORES",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMm9NUF84c2JILTRIX21XSzBvNjVTenhSVzhXbUxJT1BVTWNSWkozOVNWYzRocHRnODdzNWx3X2pNZEVMLW1pajdDbTdMQ2haVWQ1V1VOSWdXQ0RuOTczMDFoanNjc1VMd244UncxS3E1b0hfbTM2d2hXUlNsOHVNLVpjN19hNDZmM09OSGFWd3UwaFBPV3NhejNuZmh0dzBadjJnUWIxVklhWVUxSm5yV0VncktJVXNI?oc=5",
-  "clave": "direitos fortalece nova regra trabalhadores trabalho",
-  "capturado": "2026-09-10",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "81d9e12b6051",
-  "fecha": "2026-09-09",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Bahia Econômica",
-  "titulo": "SAÚDE MENTAL NO TRABALHO: NOVA REGRA FORTALECE DIREITOS DOS TRABALHADORES",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNF8wMGMtYnlYUFpoY1haWnJKd3VsUVl4SDlYY19laUh6bllyN1JmYVFOVHQ2dHVKVzRrWEJsd3dqaVE3SVA4NUhERUhNcnh5ZEJNMldUdXhWdGtGaTNlZ19rS21BWUJzR2tLNlVPS2JzZ19SV0ZabW9HcHpzVlB6WGlUMlV3NVB1cVVPT1VOMXhkRkZ5S3ZhY28xeHVIekRZZ2d1QUdXeS1wT2JfMGFCdUEzbw?oc=5",
-  "clave": "direitos fortalece nova regra trabalhadores trabalho",
-  "capturado": "2026-10-18",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "a11931e889fe",
-  "fecha": "2026-09-09",
-  "carpeta": "04 GLOBAL (solo con ángulo local)",
-  "feed": "Fierce Healthcare",
-  "medio": "Fierce Healthcare",
-  "titulo": "<a href=\"https://www.fiercehealthcare.com/hospitals/hospitals-need-better-sud-care-heres-how-few-are-leading-way\" hreflang=\"en\">Hospitals need better SUD care. Team-based approaches are bringing results</a>",
-  "resumen": "amid new implementation guidelines from the american society of addiction medicine on improving substance use disorder care, some successful hospital addiction medicine programs have leaned on multidisciplinary consult teams.",
-  "url": "https://www.fiercehealthcare.com/hospitals/hospitals-need-better-sud-care-heres-how-few-are-leading-way",
-  "clave": "approaches based better bringing care hospitals need results",
-  "capturado": "2026-09-09",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "addiction"
-  ],
-  "ruido": []
- },
- {
-  "id": "94918b2aed6a",
-  "fecha": "2026-09-09",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Infobae",
-  "titulo": "Efemérides 9 de septiembre: Perú conmemora fechas transcendentales en la literatura, salud mental y periodismo",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaXBlcjRMVzhZaldBUTlDRkhxeWRsY21uZDFBVXQwbFlaSUNqdmFUd25RY1VZd2dWRW9QcHVQcEdiaVc1RWpIMGY4LXZ4S2Q4TkROOWxjVlV6ajZ1ZTF1Qmw3cDRYaUxuOWd4bl8tSnp2UUpudlJrUWYtSGNBbGpCSmt6ZFl4Mk0yS1lVMWJzcldUWWpMWnFDb0pYaE1lZlo4WlkzTGYwUWdFTVcxTUtERE1WME12Y25lZTQ5STRqa0RzcVlHbTZ3NkN5STNUOWcyOFpKQldtUGlFdFJ3LVNiVG5ia9IB_gFBVV95cUxORXlXSDh1aXVNenQ3bGxiMjg1RnhnS1N0LXNLdWpZQWgxeVhORGk2bDVjZTV6SUJXN3ZsdDZfbklzc1ZUb0RhRVFwOWtBY0ZrM2dTek52djllbHdMSk52c19VRWtaa3ZPcU52MmpOYnhIRXhKeWNxcVdPYk51RmViSmhZc1Jzb194SzRFT3E4Q3RIMU5BVERqTnV0NU5MMFpxT2VfLTNUVl9FRl9fUlFQUnRNTDlvZ3pxZGVEQUI4VTF2TEtEWi1HOFFNUjllMlI1enNhLV9fVU5BNDllcWNRVGY2YjdBd2tFbk8waEN4UGZsX3AtRWRac0JlRVlGUQ?oc=5",
-  "clave": "conmemora efemerides fechas literatura periodismo peru septiembre transcendentales",
-  "capturado": "2026-09-10",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "afdd7f368246",
-  "fecha": "2026-09-09",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Castelló Extra",
-  "titulo": "Sanidad pone en marcha el servicio Acompaña para el seguimiento de personas con alto riesgo suicida",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNEpwQUVoSnRtckJsQS1OMVNZNmh2YzVKbmoza2VCZ3VlV0l3aEI4cUpsTkhGYWoweUJtOWxqTVhpT1ladkxGQVFUVUkwRlFmcG9QdG9GT2M0NTd6Qm1vbmhObUpudXcwMXkwZmNzR0xwLTM0ajZOOGt4NkRVTzZZMGU3TnhIM2Q1LUZfWGVSTkdYVzY4NXB0RUxGV3NTZWVobDRUN1pyemQzLWRYSll0ZWpWVXBkQmY3MkIzTVRSNVNYbGpXZFE3aHRKV1Rvb00tUUJmYU45Ym1Ec04tYlV2dTliOGtfaU8x?oc=5",
-  "clave": "acompana alto marcha personas pone riesgo sanidad seguimiento",
-  "capturado": "2026-09-11",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "e453bea6907f",
-  "fecha": "2026-09-09",
-  "carpeta": "01 ESPAÑA",
-  "feed": "https://www.consalud.es/rss",
-  "medio": "https://www.consalud.es/rss",
-  "titulo": "psicólogos | Los psicólogos clínicos piden una nueva cultura de prevención del suicidio, la segunda causa externa de muerte en España",
-  "resumen": "psicologos: los psicologos clinicos piden una nueva cultura de prevencion del suicidio, la segunda causa externa de muerte en espana",
-  "url": "https://www.consalud.es/profesionales/psicologos/los-psicologos-clinicos-piden-una-nueva-cultura-de-prevencion-del-suicidio-la-segunda-causa-externa-de-muerte-en-espana.html",
-  "clave": "causa clinicos cultura espana externa muerte nueva piden",
-  "capturado": "2026-09-09",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "psicolog",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "be291e3b65e2",
-  "fecha": "2026-09-09",
-  "carpeta": "01 ESPAÑA",
-  "feed": "infosalus.com",
-  "medio": "infosalus.com",
-  "titulo": "La cara menos conocida del deporte infantil: ansiedad, miedo a fallar, y presión pueden convertirlo en un problema",
-  "resumen": "un partido puede ser una oportunidad para aprender a gestionar la frustracion, ganar confianza, y sentirse parte de un equipo, pero tambien puede convertirse en una fuente de ansiedad, de miedo a fallar, o de presion. la diferencia no siempre esta en el deporte que practica el nino, sino en todo lo que ocurre a su alrededor.",
-  "url": "https://www.infosalus.com/salud-investigacion/noticia-cara-menos-conocida-deporte-infantil-ansiedad-miedo-fallar-presion-pueden-convertirlo-problema-20260909082349.html",
-  "clave": "ansiedad cara conocida convertirlo deporte fallar infantil menos",
-  "capturado": "2026-09-09",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "ansiedad"
-  ],
-  "ruido": []
- },
- {
-  "id": "a24ad035502a",
-  "fecha": "2026-09-09",
-  "carpeta": "03 BRASIL",
-  "feed": "Medicina S/A",
-  "medio": "Medicina S/A",
-  "titulo": "Setembro Amarelo: quem cuida também precisa ser cuidado",
-  "resumen": "por caroline daitx quando pensamos no setembro amarelo, e natural que nosso olhar se volte para o paciente. falamos sobre prevencao do suicidio, depressao, ansiedade e busca por ajuda. mas ha uma pergunta que precisa entrar nessa conversa: quem cuida de quem passa a vida cuidando dos outros? medicos e demais profissionais da saude adoecem. […] the post setembro amarelo: quem cuida tambem precisa s",
-  "url": "https://medicinasa.com.br/quem-cuida-precisa-cuidado/",
-  "clave": "amarelo cuida cuidado precisa quem setembro tambem",
-  "capturado": "2026-09-09",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "ansiedad",
-   "ansiedade",
-   "depres"
-  ],
-  "ruido": []
- },
- {
-  "id": "53504121e412",
-  "fecha": "2026-09-09",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · MX / LATAM",
-  "medio": "enlalinea.cl",
-  "titulo": "Chile enfrenta una silenciosa crisis de salud mental: experto llama a hablar, escuchar y pedir ayuda a tiempo",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObWhMX1Z2OE5CaEJYemdMVVYxQVdqX3VtcUIyMkpMeS11RkEwZ1NUTy1iNy1tcXBiWDlMdC1rZWdBVzVueEVQbVJXOFhBMFpJeDBvXzVUMVJIVzRYR0VxUXozZ09zeExXbm5zMG5lUUUzRVJyNnZnYTJqQjB6NDFFYWtoZGo3TTJOSnFkYXhnQXdkTjFYN0VPYWFubG1PcXBSUDdnbE9RbGtZOW5uU1pyZzFHZ0wxUWZHUlhNT1RzaE1mbWJlSF9LdG1SeUNEZw?oc=5",
-  "clave": "ayuda chile crisis enfrenta escuchar experto hablar llama",
-  "capturado": "2026-09-09",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "5a2acfd10db9",
-  "fecha": "2026-09-09",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Cadena SER",
-  "titulo": "Puesto en marcha el nuevo programa Acompaña dirigido a la salud mental y prevención de autolesiones",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZ01GbDUxTWR4dU84aWZpUnpMX1ptNmpHZk9KOTYyUFVUUlRiVVgwWWI4MUVSX1ZYZHJUc3RqaGQzU3lnQmhydUFBMWZWX2dkZXlMRktlRzUyWnJjbEdZTXYwN3ZFa0pyeVJKLW5kVFVOYWQwNUhXYXdLUGNURVRpQW5CQ3BkaGhJM0sxOEdNZGkxWkMtdUpXLWllYjBaWGt0NXNWVHN0Zk11UVhubEZPcUl5TGRFVGJHcURFRGtnck9qZm9JYzBKOEpHWVFCb0JOTTdKUXh2bzJUS2wxY0kwNDY2S3M1R1gtRHRYTzZCMGlINVRKSkpRbWszN2tvQdIBkgJBVV95cUxPYWxTZExEX0tsQ2puOUtNUXJ5OFhQQ0g0V0xkbWZucWxfQnNCa3gxZF85R0p4dy1aNUNyazZZMThDekNRX3NjTldsYk1DMUJzQkYxZ09ERmRMZERWd0otRGxpaXFEX29zNFp0N0pqQmk4bTFZZ240Z2xCVVBCZnZuWkVtaXpIaXdudnMxeXJSV1FDa3cxeE9UUWlUaWZUMVlKV0RSUzVnQmF4YTl3T09zUjhVRHNqSkwtTGdOUFpvZjFTQ0lpRU1jUTJrUWVza3ZKNlRsbmtkdFhVZmx6Q0lmS0k5cFZIS040SEZmWXNmX3FCQ1dUaEl0MEI4VllMUDJ0cDJTcGxaZnZCblQxQzQtb093?oc=5",
-  "clave": "acompana autolesiones dirigido marcha nuevo prevencion programa puesto",
-  "capturado": "2026-09-10",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental",
-   "autolesi"
-  ],
-  "ruido": []
- },
- {
-  "id": "d6d1a2340cc3",
-  "fecha": "2026-09-09",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · MX / LATAM",
-  "medio": "Cadena SER",
-  "titulo": "El Colegio de Psicología valora el nuevo plan de salud mental de Galicia: \"Hay una apuesta real por la psicología clínica\"",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNWFlZOGFxLUxRMDR3N3EyRVphOTFYZ1ZKdk5Ydzl3Z0xkZHc1WkpTYzduQWNoeHZ1NzRvN01HMGpicVI3dG5XajZmVUJmY3JETzZuTTVDNllBMF9jRXczYXRMSnpEeGh3eUxRalNqOTlXWW10MUNTdWRrUW1RV1FwcUp2b0doRE9IRGV3SHVmRGFyMGI3OEcxNXJ6aU9WeHU3bDR5S0V4eE12bC1laXkyd0ZlbDhNa3NBRDFCaVdKMzMyY2NYMU83TXFnMWl6d3ItbnBPcUZWYWlUY2ZOZ1NNRFREQmRGVzhOM3FTbHExVk54Y0VWZS1YeHh1R3dpTzFyUzVwS9IBmAJBVV95cUxNSlF0RjN3NS11b0EwV2FQeXNQU0hvTEtRODY1MDBnZ1lNeExiSUNSUk9xTm5ha2RTS3o4UGQ4ajRTUUpqYTBNb2dXSG56bjNzYTFJWGtJMGlCUnNIa1V4UEp1UVRicG83Z2xEVW5XT3lDUkhpX0twbTZkMXhPRXhobGZUajlfaEw0VVlTMUhUTUx3ajNlQV9SNVdzZnEyS19nWUZjY2drcVFjcjRVelRmeHNrN3JyV0N5amxCMUNHYy03WnF1OFJ3cWhhaXBrTTF1ZWdkVzNQc0hqUmdEdy0zVnc3TmVVOE12TG54NWRJbWd2S2ZZaUFsNUxfVHdVMjlyZnNsZFdrQ3hBUUFRZGhmdER5Ym8yOV9D?oc=5",
-  "clave": "apuesta clinica colegio galicia nuevo plan psicologia real",
-  "capturado": "2026-09-10",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental",
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "cf955b6de3d7",
-  "fecha": "2026-09-09",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR ANVISA (sustituye al feed de gov.br, que rechaza conexiones)",
-  "medio": "jornalatitude.com.br",
-  "titulo": "Projeto limita a rolagem contínua de vídeos em redes sociais para proteger saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcU01cl80QllPRUhxTTVPeFRVNjZoS1ZqZ2lBNlFFQ0JlcTBpNjkzMHNDYlRYanVkU1l1b3U4al9sZHZIZ0J1YTN2Tk02S2s1bkxGeFVGOGhaUXFnV1M1cWQzQlhQb1djZEsxSmxmUEJFenFwTG1iaFJ6dDlZZDBCUS1BZmc0RHZrZFowcDBVWVFFT2VrZ0t1N3J1RUsyMnNkTkRmbVBKa0luVWp6WkJHcExmbHQ1a3U1andwSlEtSWVuQkFBR2FB?oc=5",
-  "clave": "continua limita projeto proteger redes rolagem sociais videos",
-  "capturado": "2026-09-10",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "146bcf804058",
-  "fecha": "2026-09-09",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR ANVISA (sustituye al feed de gov.br, que rechaza conexiones)",
-  "medio": "Prefeitura de Blumenau",
-  "titulo": "Setembro Amarelo: Blumenau promove ações de valorização da vida e saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTTVpTdktXTlNyZWVRMUd2WHRoeVJ2dFhfWXd5U25YYjdLbUJ5czJGSF92aDBrNmM3Y3VvZDRYNWJMSnZ5NVdzdDlXaGNsSEVSTEt2aEw2WUM2RmR2NUoydldn?oc=5",
-  "clave": "acoes amarelo blumenau promove setembro valorizacao vida",
-  "capturado": "2026-10-14",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "06a0c6a44d01",
-  "fecha": "2026-09-09",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Portal da Câmara dos Deputados",
-  "titulo": "Projeto limita a rolagem contínua de vídeos em redes sociais para proteger saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeVRGajNNczVLUHJiSy1nNFhWNjRoSF9QR250WnZCdmRxS2VOZHhkd2l2THVSbDhiSFN6QThiQWtSWGQ2SXI2TmptYzl3T2pOcHFBUGdkaHZmWTBWTDhEU0VjaW5qbUpZMTFiQ0VOZDFYUklJTVFQYXpMUmkwTG5TRUlwa1ZFbHU1T3AzYV9XdERQeVhRSl96dTg1MkxldnNGMzY5Y1YwTEJ6V2EzR2kxR0d5S0VqbjYyTU9DLW0wZUxnd04yWlluanZ3?oc=5",
-  "clave": "continua limita projeto proteger redes rolagem sociais videos",
-  "capturado": "2026-10-24",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "ef8b610e689f",
-  "fecha": "2026-09-09",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Portal da Assembleia Legislativa de Minas Gerais",
-  "titulo": "Comissão debate saúde mental de veteranos da segurança pública",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0lnbHFKTUh6Y0s1a2RyUzBTdnRIQVFSY0ZfbVlTRzRMcW9aY1pjV3EwRk9MQmJMVzBzMG9NbjFEY0RhbmtzdzdpODViTW53MDJFTDBUUlhwaGxDRnN5MTFmaFZyUnRjZDdFbXJlQ3BQbE9Ia092b2V6X2hNeDRFN1R1dUhBV0xpV3diTV9teDVyUFlkb0NrdG5mV0JIRHVKWFEzWmRRY2c2bzlXS0dRTDF6QzZ4ZEVq?oc=5",
-  "clave": "comissao debate publica seguranca veteranos",
-  "capturado": "2026-10-28",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "5a940fd7e7a6",
-  "fecha": "2026-09-09",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura Municipal do Natal",
-  "titulo": "Semtas realiza encontro sobre saúde mental da pessoa idosa durante o Setembro Amarelo",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NT1hGNFhhZy1iN2pZYTlqZjAyWXNzUGY1bnloSUw1bE5NTHktX2cyWDNDc0lnQjVSTmZBSEpPM0lFei1hSlVPUXk2eWdJclRuNlE?oc=5",
-  "clave": "amarelo durante encontro idosa pessoa realiza semtas setembro",
-  "capturado": "2026-11-20",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "52d6a089479e",
-  "fecha": "2026-09-09",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · EN sobre nuestros mercados",
-  "medio": "The Lancet",
-  "titulo": "Brazilian higher education system at the crossroads: the undergraduate student mental health crisis",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMTJBUWRrUkw5RW1ERHN2amgtaG9ZNmhYM3B1LU1XRTZVdWE4U0NxVDhpd0h0S3U3bVBNbm5RS2lkQ2Qtby1ZOXFxUE8zQTQzbmZOZ0pLbkk3Rm42d3liLUdGR0xhRWo1dW1Iczd4S2ZzZUROMXpLOWFiakdPdkIxSHBNUkZreTN0U3c?oc=5",
-  "clave": "brazilian crisis crossroads education higher student system undergraduate",
-  "capturado": "2026-12-05",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "mental health"
-  ],
-  "ruido": []
  }
 ]
