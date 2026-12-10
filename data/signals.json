@@ -1,5 +1,279 @@
 [
  {
+  "id": "7bb1693ee327",
+  "fecha": "2026-12-10",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Câmara Municipal de Juiz de Fora",
+  "titulo": "Notícias - Câmara JF aprova - SAMU para atendimentos em saúde mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYUhEMTdQWlFlaXplcGxYM3dqenc0RWZsUGQwXzBwT3ZVT25MQlpqNnNsQk91cU9HcnNxWXVha3BJb2ZmTjI0YmhuTHg2YTJmSVRzWXgwVkt3bXNVT3U4OVNOUFM4WTVNMEtmNXg4QjVaUWR2NmNxVTRldkZUaER4dC1heV9KMXYxeEdtekdkMzN0d3BGUlVfQlFvbk1UVWstX3lBekdqS2cxbXBaZjdOdVlJLTU4SkxnV3JV?oc=5",
+  "clave": "aprova camara noticias",
+  "capturado": "2026-12-10",
+  "puntos": 7,
+  "prioridad": "A",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "2f4c6190916d",
+  "fecha": "2026-12-10",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Infobae",
+  "titulo": "Radicaron proyecto de ley para atender la crisis de salud mental en Colombia: hay más de 100 intentos de suicidio al día",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdjN2WFVNMF9kM1B5T18xNHVlVGFKeTFrblk1VUFRZkFVc190cC1MeVBvSDNzdG95ZE5weUpOTGtDbzVxRUdIZ3JTb2FnVlg4QnZrMWc1bFdHX2txTlJVcS1Fb3A1a1ZuaFZTOVl1N2JqbmNLdThQZDh6cmQ3VEpVVlUxZGV3NnQ4SldNR1Rvc09xN0QwZTRmaUg5dkNrUVZvQkU4ZUhGWGw5czRrTThtM1pBNjlLNEJLdmVodFVSbVJzY3E1OUdqTGhTdUZISGNJVVdhUmV6Ym5Yd29JaXY0cGtXazZ5X3Q0SlQ5Qi1DaVU4di1PNVl30gGSAkFVX3lxTFAzeUNqYzdEN3hYY2hnY0Q4QlBPcWVIa1lUblJraWRfWjNyX1NrVGZuaWFPLUZDYUZJMVJqSF8yWkVRelNHVkRtbnA1Y1VhOGViS1ZfVzYwVW5xZERlNFZKVTF6N2NHVGs4Q09tNVZfazFORVB0aWFGT0czUHFyenpsMjJjSUpVSklaQWdxcnVpTmtsRmRNeElYbjJzUzhGWWNlRXRmUm5PZk1tRDM4Y3k4OXpqVlFUYlpsZG5pT2NOUTJtOGFieTFaRG5jU0s0NXZUUGlyOGl4RjBPZWlSU0xLNlNqMXJnMjFwVERUamRfOUQtVXJESWthbm5sbGNEZ3pjUWNVZjBZM0lHN0NZRmxLSFE?oc=5",
+  "clave": "atender colombia crisis intentos proyecto radicaron suicidio",
+  "capturado": "2026-12-10",
+  "puntos": 6,
+  "prioridad": "A",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental",
+   "suicid"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "4d383dc061e7",
+  "fecha": "2026-12-10",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "Dos expertas en longevidad alertan del sobrediagnóstico: “No podemos cargar al paciente con una mochila con la que no puede trabajar”",
+  "resumen": "lucia costafreda y debora nuevo, de hm hospitales y quironsalud respectivamente, han participado en el iv foro silver economy, organizado por el espanol. marta villanueva, directora general de la fundacion idis, ha recordado el informe soledad y salud en personas mayores. y ademas: el manejo de expectativas terapeuticas ante la longevidad: “hay que identificar las innovaciones que aportan verdader",
+  "url": "https://www.redaccionmedica.com/longevidad/20261210/dos-expertas-en-longevidad-alertan-del-sobrediagnostico-no-podemos-cargar-al-paciente-con-una-mochila-la-que-no-puede-trabajar/368103_0.html",
+  "clave": "alertan cargar expertas longevidad mochila paciente podemos puede",
+  "capturado": "2026-12-10",
+  "puntos": 5,
+  "prioridad": "B",
+  "categoria_auto": "research",
+  "topic": [
+   "terapeut"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "b4d920e6477d",
+  "fecha": "2026-12-10",
+  "carpeta": "01 ESPAÑA",
+  "feed": "infosalus.com",
+  "medio": "infosalus.com",
+  "titulo": "Casi la mitad de las adicciones digitales en adolescentes coexisten con dos o más conductas adictivas",
+  "resumen": "el instituto de psiquiatria y salud mental del hospital general universitario gregorio maranon, en colaboracion con la fundacion de patologia dual, ha llevado a cabo una investigacion que revela que casi la mitad de los adolescentes con adicciones digitales presenta dos o mas adicciones comportamentales.",
+  "url": "https://www.infosalus.com/salud-investigacion/noticia-casi-mitad-adicciones-digitales-adolescentes-coexisten-dos-mas-conductas-adictivas-20261210132534.html",
+  "clave": "adicciones adictivas adolescentes casi coexisten conductas digitales mitad",
+  "capturado": "2026-12-10",
+  "puntos": 5,
+  "prioridad": "B",
+  "categoria_auto": "research",
+  "topic": [
+   "salud mental",
+   "psiquiatr",
+   "adicci"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "4f1a47d87499",
+  "fecha": "2026-12-10",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Heraldo de Aragón",
+  "titulo": "Crecen los problemas de salud mental, que ya afectan a más del 40 % de los mayores de 50",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSnFqZThMOUpnUlhXdmlkblRmMXk1b1htSUdLTUxCbFNwQlBHbzgzeXdmWU5TeEQtMEFUNmZGYkRhU3JfbW1lX3QydHd3YUxaS09TT2g3Y2lsalpDdWF5MmtaXzNMeHdUNUVQenhIRVg3MDNSU2FIS2ZObk9kOTA2SUVtazZ6WkFYLU1uemRFRHg3THNXZURwdzRVc2ZHZDRXYUY0Vlg2M0lqWGdRUWRtdkpjbEVtajExRDI1SGNjNDdoZWF1N0loVG56TnlKd9IB0wFBVV95cUxQWmMyS2FLS0FlbEhncWlOQThWUmxpTklLY1ozNWRSa3BSUkRvYy0xdTU3dFlQajhJenptTnhsRzBaZldhajV3c05NQ0dVcW5CSlYxY3JsY3g4UGpWYldFLVlWSEM1N3U4aTlpV3hDdXFlNnJiVkM0ZndhVnBRdW9HUTlobVhVdHZDRmJaRktQaWRlWU5OQXRhWkJGQ2p3cVN6cWUwUnVQczFNc2dKQXJ6VTlNb3NvWUg0MnV6OGh1QTMzV3Q5VWxINUsyLUkxZDJESzQ0?oc=5",
+  "clave": "afectan crecen mayores problemas",
+  "capturado": "2026-12-10",
+  "puntos": 5,
+  "prioridad": "B",
+  "categoria_auto": "research",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "06bc0741ee61",
+  "fecha": "2026-12-10",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "La Voz de Asturias",
+  "titulo": "Saavedra confía en aprobar la ley de salud mental con el «máximo consenso»",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQY3U3TGg0S25BdW0zSXdSNnBEc09wN2F2LTBNMVZkbFBUVTI0MkhXOWJyRmZ5MlBtSFd4VlM3ZnZSRlNnM1hEcVA5eUtteExlcEhqNERuWng4eVFEVlVjZDFuUmVjeXRoZXp5S0twSkxQZ1p4dndGZ2RDSmxpdUV0WDFsOUI5b3lxYXNRSTZldVl2U2pTT1lVTjIxeTJudlVUeGRaRjl6S2lnVWZjN3cyQ1VFN0dWQWtnYjRGWVZWTDFCRVRGcGN6WWk4NE5JeXBFNVQ1aEhlRDk5U3fSAfcBQVVfeXFMTUZieW8zbUtoLXpvZDdocDRMNTJOWmRiMWsyNXhIbm5hbGphWU51WDllR01jMUpoMlVmWXFvSXJUa1hTbG5IWXNGMkV5YWtSMWpHVXV2bGR0ek5IMmhEcTZkV2hxMUJXQ3Z3eW5RaUVMazNFS3BPMUNMVVdqVHA3VjRFUGpDQXc4XzgxTG8xSlNxWFJGRTZJQjZRV0dCTk13SjZjenA4bkdndl9aLWluMXh3M00tcGk4STNUNko0Z3FpYnJZVU9WTVp1Vk5tOUstRThIQlVRMTVGWGxPa0NSMklDd2QyeV95bmFSVXFYR1Y5enFuTFV5cw?oc=5",
+  "clave": "aprobar confia consenso maximo saavedra",
+  "capturado": "2026-12-10",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "9fbca4520045",
+  "fecha": "2026-12-10",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Europa Press",
+  "titulo": "Saavedra confía en aprobar el anteproyecto de ley de salud mental antes de finalizar la legislatura para blindar derecho",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORzAwSHJxWkJUdmliU3pmZml6dUVXVUxsTExkY2U1TjRZVGhJN0N4X3lpcEFQNFluMmtmMUU3LTdPWUJyWWlSZzE2QWFIeFp1b3E2UnJPWHViWWZGYnB5YWdMeHAtQXhMNlB1VkR2eC1jSEVPQWRXaElsZVZBZWJvYUliZ0V4WHJXR2JPdWEwei1BTXdTdTBjTXBZUTRIWTJXdk5WM2d0M3hnZnZqRnMxNDB5ZUNlZE1yVVl2eDhUMEJQeFlkUl8td1NEak4ySTF6TW1vbHUtRHMxNWxNLUx4eVdfaUUzbVBlZ0xSQmVra1d5TEk?oc=5",
+  "clave": "anteproyecto antes aprobar blindar confia derecho finalizar legislatura",
+  "capturado": "2026-12-10",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "6167f10be47d",
+  "fecha": "2026-12-10",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Gaceta Médica",
+  "medio": "Gaceta Médica",
+  "titulo": "Las medidas sanitarias del acuerdo ‘midterm’ entre PPE, socialdemócratas y liberales en Bruselas",
+  "resumen": "las tres formaciones fijan sus prioridades para el periodo 2027-2029, entre las que figuran una historia clinica personal europea, una estrategia de salud mental juvenil y una iniciativa contra las resistencias antimicrobianas the post las medidas sanitarias del acuerdo ‘midterm’ entre ppe, socialdemocratas y liberales en bruselas appeared first on gaceta medica .",
+  "url": "https://gacetamedica.com/politica/medidas-sanitarias-acuerdo-mitad-legislatura-parlamento-europeo/",
+  "clave": "acuerdo bruselas liberales medidas midterm sanitarias socialdemocratas",
+  "capturado": "2026-12-10",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental",
+   "estrategia de salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "23f86a45037c",
+  "fecha": "2026-12-10",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "ba.gov.br",
+  "titulo": "ÁUDIO: Estado constrói novo Caps 24 horas em Feira de Santana e transfere atendimento do Lopes Rodrigues para a rede de saúde mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY0pPODdDUW1uNjJVM3JVSDY4akZyRUZEdEFKaWwwOEFzM1lfaVhXMGRBcFEyNTYwUXdmQkNsLW8yUWNnQlVTX0lCRWhqemVEQ196OFllcVVkNm9LalRzOG9DcDRtMkp6SnBDQUdFcmEtLVVmZkZaMXZYVWdPdVotWWdNUVVmWXl2ZnRMLWtWRGtDNkJCMFFJSmJ5U20zd3kzRVdMeTVpRXVsYU5KNk90cVpPU3NIOVpqZjRXS04tNEtOR0pKY1l5Q3h3?oc=5",
+  "clave": "atendimento audio caps constroi estado feira horas lopes",
+  "capturado": "2026-12-10",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental",
+   "caps "
+  ],
+  "ruido": []
+ },
+ {
+  "id": "4d862183f526",
+  "fecha": "2026-12-10",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "ba.gov.br",
+  "titulo": "Governo do Estado constrói novo CAPS 24 horas em Feira de Santana | SECOM - Secretaria de Comunicação Social",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQTJ3ZWFnMklGY1RHX3IySjRPSFh5OVB4c2dNLVZSU3VNMk9ZQjF2Qm9vZXZjSjduSmdsNXdKcUpjdk9EOFJxa0N5dHl6WVA2UXYwTS1HS0lWa3JiQS1KOTZyMDhETXhmdUxGejFPcFRXcXBBYTJBd3RZQl8yWVNqYjl5Z3p1aWp4OTJUM0ZEQnJtajRQNjNnRDBQdE5ETEtWMEtWdmtNVTR2WXFYeVp4V3N3RXBxNklfdjdpN3Z1d1Radw?oc=5",
+  "clave": "caps constroi estado feira governo horas novo santana",
+  "capturado": "2026-12-10",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "caps "
+  ],
+  "ruido": []
+ },
+ {
+  "id": "6108ec6734e5",
+  "fecha": "2026-12-10",
+  "carpeta": "03 BRASIL",
+  "feed": "Conselho Federal de Psicologia",
+  "medio": "Conselho Federal de Psicologia",
+  "titulo": "Comissão de Direitos Humanos do CFP lança segunda edição do boletim Universais e Interdependentes",
+  "resumen": "o conselho federal de psicologia (cfp), por meio da comissao de direitos humanos (cdh), lancou ontem, a segunda edicao do boletim universais e interdependentes. com 71 paginas, a publicacao reune cinco artigos, um editorial e uma entrevista, produzidos por integrantes …",
+  "url": "https://site.cfp.org.br/comissao-de-direitos-humanos-do-cfp-lanca-segunda-edicao-do-boletim-universais-e-interdependentes/",
+  "clave": "boletim comissao direitos edicao humanos interdependentes lanca segunda",
+  "capturado": "2026-12-10",
+  "puntos": 1,
+  "prioridad": "C",
+  "categoria_auto": "producto",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": [
+   "editorial",
+   "entrevista"
+  ]
+ },
+ {
+  "id": "06c9ad1f5313",
+  "fecha": "2026-12-10",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · MX / LATAM",
+  "medio": "Diario El Tiempo de Azul",
+  "titulo": "Salud mental y telemedicina: el modelo que busca achicar la brecha en Argentina",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUHNPMjJQLXMyVDQtQWJobDFlNGxUU2w3bGl3VFc0bTFpVm0tN0x4OXRZdDVOYnYweEZPRGZKYlg2NThSNElyOWl5ZUFDX2ZlV2JrazJ1TTlXZ0RqRWlrNURPQUhmWG9McnpoWjlFRVBQeFp4U1NicUpBNXZLVnpKZ3ZhcmFGaXFuVWlsNW1MZjZVazRlTDlYMmVOZ0k4N0xPeC1pclBIakFPRV9aWUdMdlRrcVZQVG1JUkZyUDE1dUhvdw?oc=5",
+  "clave": "achicar argentina brecha busca modelo telemedicina",
+  "capturado": "2026-12-10",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "8bda269e7c4a",
+  "fecha": "2026-12-10",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "MS",
+  "titulo": "CAPS I de Brasilândia promove confraternização de fim de ano no Balneário de Panorama. - Prefeitura Municipal de Brasilândia",
+  "resumen": "caps i de brasilandia promove confraternizacao de fim de ano no balneario de panorama. prefeitura municipal de brasilandia - ms",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS3JjSG94MEhnMDVHWmNZN2NFMkozR1RRMmY2QXh2WWQwa0loRU04TzRTdlpORXZxS2tUT3pBZ0VzR3BGRkRST0ZzdkR3aEFHbzA0RW5IRVFvakFpV3dOY1JQUHo2TjVLTWZKaWFjTy1pUXlpOHRiT0tQY09vVEk4eklJbkl4Sk5WUERJU3YtYTJ2VnFmaVQzbDBIT1l4S0NTS2ZtWWxmWGR4NzhoY05hTkJkT25jZkY1QWxhVGZzc3RVeEk4R3FJUFB5bndsMlBrbGVIaTY5eHhCZ3M5?oc=5",
+  "clave": "balneario brasilandia caps confraternizacao panorama promove",
+  "capturado": "2026-12-10",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "caps "
+  ],
+  "ruido": []
+ },
+ {
+  "id": "3b8801f70b5a",
+  "fecha": "2026-12-09",
+  "carpeta": "03 BRASIL",
+  "feed": "Conselho Federal de Psicologia",
+  "medio": "Conselho Federal de Psicologia",
+  "titulo": "CFP se reúne com a Polícia Federal para propor ajustes e elucidar dúvidas da categoria sobre a portaria DG/PF n° 19.109/2026",
+  "resumen": "o conselho federal de psicologia (cfp) se reuniu na tarde desta quarta-feira (9) com o coordenador-geral de controle de armas de fogo da policia federal (pf), delegado wellington clay porcino silva, e com o delegado antonio carlos moriel sanchez, da …",
+  "url": "https://site.cfp.org.br/cfp-se-reune-com-a-policia-federal-para-propor-ajustes-e-elucidar-duvidas-da-categoria-sobre-a-portaria-dg-pf-n-19-109-2026/",
+  "clave": "2026 ajustes categoria duvidas elucidar federal policia portaria",
+  "capturado": "2026-12-10",
+  "puntos": 6,
+  "prioridad": "A",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": []
+ },
+ {
   "id": "c29e45b325fb",
   "fecha": "2026-12-09",
   "carpeta": "01 ESPAÑA",
@@ -96,6 +370,25 @@
   "ruido": []
  },
  {
+  "id": "00dc9e117717",
+  "fecha": "2026-12-09",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Revista Semana",
+  "titulo": "Radican proyecto para atender casos de salud mental en zonas rurales y barrios del país",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdEpqUzZzYU56ZUtTUlA3bVY3ck5RSmNGVmZLVnlZZVU2SUFtN2NreEM2aVVrSzM4Y2UzZE1BY2RTQ2QwS2pERTJPY3NYTGw3VFpKeUtsY3hEYWtKX0VXMXJWUHpYaHF3WXhUR2VNX3libXlMNmdDRjJFWEpUWHc2azMwUG5PWHl4OVJrNVBBTkIzY3d5ZV9HeVVrQ0xNdGpnWVV6akJ4Q1ZKMjdjNGNtLS1iR0JjNWFyQ1B2Tm56Q1JkLXpGTkJlb2tDWXdxb1ZHUFHSAdcBQVVfeXFMTVBBWUtHTG1UNTh4YzRhakFpZktVSmdTNi15WHkxQURyeFFZMkpVMldZSUJhb1ZxWG05U3lQamZFWXB2bzQ1cUZEeVFSV01XOVlmLTUtOGJUT2Ftc1FpWGh1U3Q4YVZxa19TR3FDaEwzcFNJbjl1TkxMQURZSE1weUxlYi14cksyc1pBSWZucDVoUXFHZm1ERjhEWU9NejI4Vy1jQmp2bE1DalEzUlVaRER2M19uaGNCTTdDN252WFhEcnQtNWppRmp3QnpPMUNNY2Z3V3duOFE?oc=5",
+  "clave": "atender barrios casos pais proyecto radican rurales zonas",
+  "capturado": "2026-12-10",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "research",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "89f890a865f1",
   "fecha": "2026-12-09",
   "carpeta": "05 GOOGLE NEWS",
@@ -128,6 +421,25 @@
   "puntos": 2,
   "prioridad": "C",
   "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "588b02a839d8",
+  "fecha": "2026-12-09",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES deals",
+  "medio": "Andalucía Información",
+  "titulo": "La Junta introduce un nuevo programa para abordar la salud mental en las aulas",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNkpRT09RdnhFTE1nV25CSVM3U0EyV3c2OW0zMVl6NXRwdllISm9QeUdhOXQwNGxJcFY0OUZRSTFSYnFqWTJpR2h6Qmt1QVdrNDIxNEhHa1ZlYU1sMnJ2Zk5zRTJvRllrUVE3SE5nZEJ6cDkyYTJGS251SmJmYWJiUF95cXdHWndUcmlkM0xrR1VGU3E4N1RnVE1JZi1uWVB4MVlVUzgtaWUxbTNGOGxNZlpXTmtSVTY0ZDFCZHR3YU9EYjBl0gHKAUFVX3lxTE1VOXQwVjhHYy1sOE1mTTMxRzZkeHJKel9weUNsekgyY0dJMkxrekJVWHVxdDh1NEViS3JuSUppYll2QzNtSmhDSVZmeW1TWjRxOW9LRThGdnNjUlEyendDODkzTHJxNDZ5NEFLc20tcXZOek5odThDQTgwUllUQVFVbGV1WmNCNlJoYWhkR2NBTVdHRDhLOVVmN2pLMHk5eUpIby1ybTVHajNJSkFVMjZnTzRlWXRxOWI2Zzd5NG5faVlUWTVOS210TlE?oc=5",
+  "clave": "abordar aulas introduce junta nuevo programa",
+  "capturado": "2026-12-10",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
   "topic": [
    "salud mental"
   ],
@@ -209,6 +521,49 @@
   ],
   "ruido": [
    "mostra"
+  ]
+ },
+ {
+  "id": "632ba2d8b6f9",
+  "fecha": "2026-12-09",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "RTVE.es",
+  "titulo": "Radio 5 organiza las IV Jornadas de Salud Mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWEFaYmJjVlJid3p1R2NPMmt1N1NFX2k4c2pkdDk5RG1TTWpST0lGbV8xQ09lMnN5V3lyR2lPajctekZ6Uzg2LWx3bDZkVTJ2THlUdXZGT2N5a191SWp0NVhHT2VES0dEbDQxN3F3NW5wMzh5ZG00Nk9iMTJGamF6dDVTYnRHa1o3MDMyZFVtbG4zbTVFeWRqdlQwV0xJOUJjQmhBUEdnTkstSHpkNGRaajVIZTNlaHROUXVhMTBwQXV1d0MydGdKaW9ybkJWQlVHa1ZpZ1ZDSjRIS1A2Z1NoOTR3?oc=5",
+  "clave": "jornadas organiza radio",
+  "capturado": "2026-12-10",
+  "puntos": -1,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": [
+   "jornada"
+  ]
+ },
+ {
+  "id": "36dc9d761e78",
+  "fecha": "2026-12-09",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "www.gov.br",
+  "titulo": "MinC participa de webinário sobre arte, cultura e saúde mental nesta segunda-feira (14) — Ministério da Cultura",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLUNRQWVtdHN6c3R1bTJMdXBCcEFGTnRJS254YUZIVUxUWDB6ZTA0SnIzR3lOemVqeGtBV3RnV1dWVzBGSTE3ZlZ4WU1KX21QUW9Ia1ItUTIzclgwSFY0S0hpOVZTTEE4T2lQQXZicGVzVjg3MGU5UVlfWEc4a01mR1RINnYyaldFaG5NQkNINFJqY2tpN0lRZlYtOEx3MzVXVnlEeTBydFFHaERiRkZVVlp0VkdNcndzaUQzcU9SVi1TMlJKNXNJR1BvODByc1VH?oc=5",
+  "clave": "arte cultura feira minc ministerio nesta participa segunda",
+  "capturado": "2026-12-10",
+  "puntos": -2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": [
+   "webinar",
+   "webinario"
   ]
  },
  {
@@ -11811,6 +12166,25 @@
   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc0NfSGlqX3NQVHhqVy1RYXY5aW1QX3B0RkF4MUlWcXpaODdPMzJWdHFoSF93VXFHSHYzN2k4SWlFOUo0WHVjSDVtUmVXeWt3SXR5eVJITklXZjIxSV9ZOFBZUTJHNUdPTFFYS1BwMVcwR0lsMUJsOVlsVVppM0p0Y3pTbGlQSWp6d1RVSldaOWtWc2dqMjdTd2poMko4R3RVLUNmazFESGp6eENaRWxjazhoLVZ0SHAyNXNUa1J2OE8tdHl2a2RkaHpadFAydw?oc=5",
   "clave": "abad concretas coordinacion estado inversion necesita niveles respuestas",
   "capturado": "2026-12-05",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "15895d4c7e12",
+  "fecha": "2026-11-03",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES deals",
+  "medio": "NoticiasMDQ",
+  "titulo": "Abad: “La salud mental necesita respuestas concretas, inversión y coordinación entre todos los niveles del Estado”",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOWZFbjNCRVV0NmFUa1M5bUVSYUd5cFViY0lxV0g4OTVlVjZvcXczNjFaMFVxcXBhVms2d3AyZ3VSbnpsQ1hjcjNBVnJ6Ry1RdTJpNnI0d2Z6TS1WTlYyakE0YmR0ZlFPMHMyT09IeHVrOWk2TnhZX2dQYzlSa3h0OHdRQUxDeE1vSUhhcUlsNW40RVJxejU2OWdFYm53TDRNV1hMUk5nZHNyejdoTmd5dk1WenV5Mi13blZnYlJyZm55cnRELTVKU2J5a25rMERO?oc=5",
+  "clave": "abad concretas coordinacion estado inversion necesita niveles respuestas",
+  "capturado": "2026-12-10",
   "puntos": 0,
   "prioridad": "C",
   "categoria_auto": "otro",
@@ -25755,6 +26129,25 @@
   "ruido": []
  },
  {
+  "id": "c5ca9029a8de",
+  "fecha": "2026-10-10",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Cofen",
+  "titulo": "Toda voz tem valor: saúde mental exige escuta, cuidado e condições dignas de vida",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xUm1MbEo0VV9CemRPdW9OYVVfM3FON25KYmlOeG14eHVTVjlSNHB1T3BfY3JMWmQ1SjZHenkzVHpFYzZxZTAtMVRNckxDWF9TU3FCa1BQZGpOOTdYZi14bExfOU05WURTclJYbkE4SHNZYmpLRTZ2ZGZ3?oc=5",
+  "clave": "condicoes cuidado dignas escuta exige toda valor vida",
+  "capturado": "2026-12-10",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "7e0124a465a4",
   "fecha": "2026-10-10",
   "carpeta": "05 GOOGLE NEWS",
@@ -38420,1295 +38813,6 @@
   ],
   "ruido": [
    "dia mundial"
-  ]
- },
- {
-  "id": "4e2d4944fe12",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "regionalzao.com.br",
-  "titulo": "Atualização da Norma Regulamentadora nº1 do Ministério do Trabalho reforça prevenção dos riscos psicossociais e amplia debate sobre saúde mental nas empresas",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPTnhkNW80bi1zOHN3cWJRTkpQclhlcFppWHBMMnExblRQVzU2TmNCRFo1VTMtbWxjZFhTZXhDZjZGV3l6MlNyLTh4Rms0TlIxMlJmSnpZMFFTZkpYWnJrY0xvTDA4VVF5bGM2Z3o3Yk5PWmtyYlZXWG5PWnR3UVFYdk5lUWJpMjdEbTdiYUdRNFpkXzktRzJtOTE2dHZnTGxGai1kOTVGYnpQY2liZGVfWm9rcHhFcF9HT1NtanUwXzBUTUlabHNHYTdBcHBROUUzM1Zjb0xPLXBHQ3BtcFpjQjlDVW9OR09wQ0ZCT3otdmlHazZBRVlSUXdTTHQ4enAxMFlPNnNZd1h6N1F6QV9QdmtqVDltTFR3QTk5Ylh4SXVibDd2eHFv?oc=5",
-  "clave": "amplia atualizacao debate empresas ministerio norma prevencao psicossociais",
-  "capturado": "2026-09-11",
-  "puntos": 11,
-  "prioridad": "A",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "saude mental",
-   "riscos psicossociais"
-  ],
-  "ruido": []
- },
- {
-  "id": "7eacf4fe1415",
-  "fecha": "2026-09-10",
-  "carpeta": "01 ESPAÑA",
-  "feed": "infosalus.com",
-  "medio": "infosalus.com",
-  "titulo": "Las muertes por suicidio se situaron en 3.808 en 2025, 145 menos que en 2024 y el tercer descenso anual consecutivo",
-  "resumen": "la ministra de sanidad, monica garcia, ha informado este jueves de que el ano pasado se produjeron 3.808 muertes por suicidio, segun las cifras provisionales, lo que supone el tercer descenso anual consecutivo de fallecimientos por esta causa, con una disminucion de 145 respecto a 2024 y de 419 en comparacion con 2022, asi como una reduccion acumulada superior al 10 por ciento.",
-  "url": "https://www.infosalus.com/actualidad/noticia-muertes-suicidio-situaron-3808-2025-145-menos-2024-tercer-descenso-anual-consecutivo-20260910114726.html",
-  "clave": "2024 2025 anual consecutivo descenso menos muertes situaron",
-  "capturado": "2026-09-10",
-  "puntos": 7,
-  "prioridad": "A",
-  "categoria_auto": "research",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "ae7ef91f19f2",
-  "fecha": "2026-09-10",
-  "carpeta": "03 BRASIL",
-  "feed": "Futuro da Saúde",
-  "medio": "Futuro da Saúde",
-  "titulo": "Sem diretriz, saúde suplementar busca saídas para regular e qualificar atendimento a pessoas com autismo",
-  "resumen": "autismo segue como desafio das operadoras, que buscam se mobilizar para que ans crie diretriz de utilizacao the post sem diretriz, saude suplementar busca saidas para regular e qualificar atendimento a pessoas com autismo appeared first on futuro da saude .",
-  "url": "https://futurodasaude.com.br/autismo-sem-diretriz-saude-suplementar/",
-  "clave": "atendimento autismo busca diretriz pessoas qualificar regular saidas",
-  "capturado": "2026-09-10",
-  "puntos": 7,
-  "prioridad": "A",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "autis"
-  ],
-  "ruido": []
- },
- {
-  "id": "9ff505db7fb4",
-  "fecha": "2026-09-10",
-  "carpeta": "03 BRASIL",
-  "feed": "Conselho Federal de Psicologia",
-  "medio": "Conselho Federal de Psicologia",
-  "titulo": "ALERTA NA SAÚDE E NA EDUCAÇÃO: Entenda os riscos do PL 1.675/2023 para a Psicologia e a Fonoaudiologia",
-  "resumen": "no dia 02 de setembro de 2026, foi encaminhado para sancao presidencial o projeto de lei nº 1.675/2023, que versa sobre a regulamentacao da psicopedagogia no brasil. nao obstante o trabalho interdisciplinar no ambiente escolar seja bem-vindo, a redacao atual … o post alerta na saude e na educacao: entenda os riscos do pl 1.675/2023 para a psicologia e a fonoaudiologia apareceu primeiro em conselho",
-  "url": "https://site.cfp.org.br/alerta-na-saude-e-na-educacao-entenda-os-riscos-do-pl-1-675-2023-para-a-psicologia-e-a-fonoaudiologia/",
-  "clave": "2023 alerta educacao entenda fonoaudiologia psicologia riscos",
-  "capturado": "2026-09-11",
-  "puntos": 6,
-  "prioridad": "A",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "2c0d1d8473ec",
-  "fecha": "2026-09-10",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "Sanidad creará un nuevo sistema de vigilancia de salud mental con un Registro Estatal del Suicidio",
-  "resumen": "el proyecto busca unificar datos de casos y seguimientos para prevenir y mejorar la respuesta",
-  "url": "https://www.redaccionmedica.com/politica/20260910/sanidad-creara-un-nuevo-sistema-de-vigilancia-salud-mental-con-registro-estatal-del-suicidio/350503_0.html",
-  "clave": "creara estatal nuevo registro sanidad sistema suicidio vigilancia",
-  "capturado": "2026-09-10",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "research",
-  "topic": [
-   "salud mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "0673d64891a4",
-  "fecha": "2026-09-10",
-  "carpeta": "01 ESPAÑA",
-  "feed": "https://www.consalud.es/rss",
-  "medio": "https://www.consalud.es/rss",
-  "titulo": "pacientes | La salud mental en la infancia y su impacto: el 70 % de los trastornos en edad adulta tienen un origen anterior",
-  "resumen": "pacientes: la salud mental en la infancia y su impacto: el 70 % de los trastornos en edad adulta tienen un origen anterior",
-  "url": "https://www.consalud.es/pacientes/alertas-ante-el-aumento-de-los-problemas-de-salud-mental-en-ninos-y-adolescentes.html",
-  "clave": "adulta anterior edad impacto infancia origen pacientes tienen",
-  "capturado": "2026-09-10",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "research",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "284f3935c85b",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Infobae",
-  "titulo": "Corte ordena protocolo para hospitalización involuntaria en casos de salud mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNjNzWlFTN21Za1lIUWpscVdId2J4M2NqQnBTUGZrWThsS3JFc3hYdV81VjI5Y0xFVXNGZ29jdmE3MGl6SnJoWnA1MkxnWGJZYklIR2dhekpXUmNGNVVkaE1oY1JpcmJsTlVXRTF2ZDIyM3NFMGNKLTlScmNvYW9OVE45b1Vxa3V6a1hjWXpKRndLU0VBeHpnVnI2N1VXT3ZoTnVkeTRTVTJGX1g5ZVN3cURoQmlTTTI4WVRtZTY4cmdWNEND0gHfAUFVX3lxTE9sZGFpNG1rTDNaTU52dDUzcm5oSDNEV3A2R29VY2xac0lpQ2U1b1NsaUhkVmRHaXQxVWtPcUl4Q0J2US0zUDNsZklVTDRHV3ZjMk15QndKU0x4WFVFeWgtYXZJRXEzRVM2cVhqZ21NNlVRS1ZVbjB3c0JTa3o4YlhCOEZpdVcyMUdiUl9ya3lTcXVHdWlFRlFCaHBycHdRSVJBN2dTMUdlSWhpcEpma0NzUVdsdG1haEZENE5JZjA4Ukt2Xy01RnFyeGh2TXRfZkloNEkwUlhjVnhrTktBQTg?oc=5",
-  "clave": "casos corte hospitalizacion involuntaria ordena protocolo",
-  "capturado": "2026-09-10",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "research",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "86888b054d59",
-  "fecha": "2026-09-10",
-  "carpeta": "01 ESPAÑA",
-  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "titulo": "Sanidad prepara un nuevo sistema de vigilancia de salud mental y un Registro Estatal del Suicidio",
-  "resumen": "psiquiatria cristinaff@uni… balance la ministra de sanidad, monica garcia, y la comisionada de salud mental, belen gonzalez , han presentados los ultimos datos de mortalidad por suicidio correspondientes al ano pasado. segun las cifras que han trasladado, aun provisionales, en 2025 se han registrado 3.808 fallecimientos, 145 menos que el ano anterior , cuando se produjeron 3.953 muertes por esta c",
-  "url": "https://www.diariomedico.com/medicina/psiquiatria/sanidad-prepara-nuevo-sistema-vigilancia-salud-mental-registro-estatal-suicidio.html",
-  "clave": "estatal nuevo prepara registro sanidad sistema suicidio vigilancia",
-  "capturado": "2026-09-11",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "research",
-  "topic": [
-   "salud mental",
-   "psiquiatr",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "26127238c93f",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "marchenasecreta.com",
-  "titulo": "Sanidad anuncia la cobertura de los 11 médicos de familia de Marchena y mejoras en pediatría y salud mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM3o3akpwcXBYZmtheVlrVnhVOGxXc05MZm9MVFk4NU1TMnN3NVZYZTd0ajdZZHZGUGJaTlR2R3ZxZmwtcWNPWTZyTjRzT3lFVXBCOG1rNU14M2ZTcHJ0WExkek1aZ25EcGt1WnZMdmNKMm5MV0h5UVdrdDJiRU53alJrT1pIcEhIUDJtZ05QeDZ6SE5BejVQd09wYVNEdzZlck94YnBqNXlPV2kzdjM4WlZmUUhMelRvbTVwdnljWlpuOW96Skd4UktBVDFrMS1ELXfSAdcBQVVfeXFMUGthTXlDVWVOekRBNW5mb2YzajZoUUhEZTJvak1nOGZOQThrMnNTWUR1YlExdDF4WHFsN2Z5Tkx5d2p6eTVsdWh3OHdHQVBySDJYZTRGdFpsa3QzbUI3LXNnRUxLNVdRS01XZmJwNjQxNV9EQXB0Q0h0NHhjdlMtdXBGZkdVdVVkcFVxSExfdnljTmdSc1dJOHUzVGRFN1RONWtwNExhaWp4M19leWNlN2V2c21kY1c2ZEhVLUZnckJiVXF5VW9LWlBRWjI5TGlnSHpqYmFzbnM?oc=5",
-  "clave": "anuncia cobertura familia marchena medicos mejoras pediatria sanidad",
-  "capturado": "2026-09-11",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "034d98963ea1",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "La Gaceta",
-  "titulo": "Elías de Pérez exige reglamentar la Ley de Salud Mental y Prevención del Suicidio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMWNKXzZtZFhfWnNydjN4WVE0Ni1rZ3R0bmtZeDJqUm1rbXNqYTBKeDJIal9rU1JNbEl4MFhfb0RUTWhPNFhTQkhDMGdYcTdoTjNtbHlybV8wem11dE45X3B6Szc1QTlpU0c0SDdxeEc0a2wtTGp0LXhrYnNYcWMtRjBJMUcwb0hlVU1sUGR5b1NOaXJVOTE4VzJfUEttSDRWdHJXS1MwbkhXd2lvYzB4TVY1dEpYSnFzUjV5dmx30gHDAUFVX3lxTE43Z0t1Um5mS2Y2VGFOdS1GWDVtRHpnRzktZ3JpUnBid2g2M3ZTUm1YU005RXBLVnlyLUJ0Uy1sZUxWWkpacVNfckxmRmpZUWpodFF3aFN0Q0lVQ0xZa2hNWVlSUllMZ0xKY01EWC1iODgwRW5ZY0ZYOE44NGhmNjVWOVp2UmxiaEE1a3IwemZNYTF2NVlLaXI0emJSVEcyY1EyV0NGN3NWd0sxQ01jeXFxTXcxLWxfOXVzeWNOZ29Ddmg5VQ?oc=5",
-  "clave": "elias exige perez prevencion reglamentar suicidio",
-  "capturado": "2026-09-11",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "7c20f5ca9e62",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "9 Digital",
-  "titulo": "Reforma a la Ley de Salud Mental: “Solo interesa que sigan los manicomios”",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVU9mLTRnMEFPaGZQNzBIZ3VfQ3RaQ3d0bXZDVUJaVFk5dE1LUjBNWVNOVkhQRElsRldndS1zN0sya2NPdDlqMHBkT0EzZFEwalBKc21DRTFLeWJGMWdUQTdqUWJnd0FXR0d4TUF5UjV3T2MyTDJ0LWNwOW9qdE02ZWM4Z0o4bVozZEdLdkt3Nk9uVXI2eGkxUElyZFI?oc=5",
-  "clave": "interesa manicomios reforma sigan solo",
-  "capturado": "2026-09-11",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "bd5da4c2c7ef",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Comentario",
-  "titulo": "Nueva Ley de Salud Mental sigue pendiente en el Congreso",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xZ05pTUJjRkthdElSU2FPUnNENUFWc2p4QnBNdWdyUWFpZWV1dllINnFFZXdDRmUwYlg5VUtUREU1WW41N1ZpT21ScDU0Mlk?oc=5",
-  "clave": "congreso nueva pendiente sigue",
-  "capturado": "2026-09-11",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "6fd31dc839a9",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "nortedigital.mx",
-  "titulo": "Propone Congreso impartir clases de salud mental en escuelas",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUENtOGpqUlZPanFwUlV3MllHaFFFckd2YWk3cjh0emhDXzJPOThwbDNXZ3dfbU9vM0FoVmtfYy0yTEFGTFFTRTJsZHYwZ3B2SEI4TkJFNVNfX3ZGbEJiVTc3bWFYZW1oQ0R1TUlkMzN4bHFWa3R2SF96dXBkdl9PX1NqVS1MM1dhSHplbTRR?oc=5",
-  "clave": "clases congreso escuelas impartir propone",
-  "capturado": "2026-09-11",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "f58adba2908f",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "O Estado Online",
-  "titulo": "Setembro Amarelo: Dr. Victor Rocha destaca importância da Lei de Saúde Mental em Campo Grande",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUJqUDRSRkhsRzg1S1E0UlFyanFtZElhcDFCVk9qM1pqWTNReWxXb0R4SVlkQlhtUktkeFBBSV80a2JLb0tzcHNrRWFTcEF5R2RCWmltZW1DTGFDZTNmQ1ZDVThrQnd1T1I2X2FubHM4ZmliZXR4dXJBTVh6X3lwTUxxbTlkU1QxQ0EtelB3NzhoSl9zSFRCS2JGaDhYZ3dTV0ZwemF3TlJLMTdvNlFWWFdBd2xPZVUtS2xhX2NtTlBhQ0R2aTR0MWtB?oc=5",
-  "clave": "amarelo campo destaca grande importancia rocha setembro victor",
-  "capturado": "2026-09-11",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "c6f1d6745d8b",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "piauihoje.com",
-  "titulo": "Lei torna ipê-amarelo símbolo da prevenção ao suicídio no Piauí",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZXV6VG9DRmJUdnJQbnB0Mk1faGtySVN4Mkxfd1FHQnFTNUJtcUtvWkJGSVo4bUpRdU5oT3BXQzFfWHNxTk9KNFZmRmNPaVhqM1ZpYVdnRHNtLU5QT1JpT3pVM0d4MWNoc1FMaDk2Z0wzLXl1RUJDWXVWaFZIdi1WeGJZanRfODR0dFhVN1B1eWZaeGFzcV9zbHd3cTBiYUlDMDJTemVhUU5WbDY2UDljd01Qekw4UdIBuwFBVV95cUxOTGhybmZoWEpDdEtXbU5KamthNkxBVXlubjFkNENYWkxfVllkLUpSV0VRZFdzUmVLSmpacXNTNURieVNTSjU0N1BFRUxOamFPLWVhVGpMRDN1Q1BYa0VXMzhKRlRYSndxcERTQjFKcFNKaGJOckZSekQ3YmdxOUtUQktGdDlMSFpXVlFJTzJpcHhoV2dUSjdKbWlqZEZUTGt4WlJudGhuV0xkams5UVd2Uk80cGpzNmgxMElZ?oc=5",
-  "clave": "amarelo piaui prevencao simbolo suicidio torna",
-  "capturado": "2026-09-11",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "8a9db7359e93",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "parlamentopiaui.com.br",
-  "titulo": "Lei fez do ipê-amarelo símbolo da prevenção ao suicídio no Piauí",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcnlURklQR0gwcUE2R0pyRm1Ub3VJTEYxQjBQVEREbnhIOXVwS2pkakVIR21uTXFYenJOanZWUFVtY2pZc3IwSU1ockZKS05FYklsanJudGZBd0RtUjFJbHQtcGt0a0o2RmNzNHFkQWJhaGk1YTltb3hOUEVMRFdCaHJqTEpiMlJYR2xjRVRuNExiV1N1UUxXUVI5dTg1YzhURnI2a0FlU2FCMXc?oc=5",
-  "clave": "amarelo piaui prevencao simbolo suicidio",
-  "capturado": "2026-09-11",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "1629e073c12c",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Câmara Municipal de Campo Grande",
-  "titulo": "Setembro Amarelo: Dr. Victor Rocha destaca importância da Lei de Saúde Mental em Campo Grande",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JZ1Q1cGQ5WGVMQ01PMS1fajUxNHQ1emJaS1RTZ3ZXN0tpVnB3LUxPNElCSnA0NXV3ZXh6MmhqS0JOck1PR2dGZ0cwUXBJYm15amFjZURRSDBhS0w5SGF2ZDROaGFuU1BrQ0E?oc=5",
-  "clave": "amarelo campo destaca grande importancia rocha setembro victor",
-  "capturado": "2026-09-21",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "d8f3123dfa96",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Câmara Municipal de Campo Grande",
-  "titulo": "Setembro Amarelo: Dr. Victor Rocha destaca importância da Lei de Saúde Mental em Campo Grande",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1S2NRSmtfd3lSLUlPYXJlX3REUTNZWW9ZNWVZckhPM3ZqbVd5R1JGMkhSUnZXT0QzdlRXNm5tdzliMVFfZDRWcF9XZThGOHI2Q0xoM2dDZUNWc0MtVWZ5VkdURlZqUV9ld3NsdHBEaW8za0E?oc=5",
-  "clave": "amarelo campo destaca grande importancia rocha setembro victor",
-  "capturado": "2026-11-20",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "4028c0b97a8f",
-  "fecha": "2026-09-10",
-  "carpeta": "04 GLOBAL (solo con ángulo local)",
-  "feed": "Fierce Healthcare",
-  "medio": "Fierce Healthcare",
-  "titulo": "<a href=\"https://www.fiercehealthcare.com/providers/obbbas-state-directed-payment-caps-will-trim-some-states-medicaid-spend-quarter-study\" hreflang=\"en\">OBBBA's state-directed payment caps will trim some states' Medicaid spend by a quarter: study</a>",
-  "resumen": "upcoming statutory limits on providers’ state-directed payments (sdps) are expected to trim tens of billions of dollars from states’ medicaid spending, and for 17 hard-hit states could range from 10% to 25% of their total annual medicaid spending.",
-  "url": "https://www.fiercehealthcare.com/providers/obbbas-state-directed-payment-caps-will-trim-some-states-medicaid-spend-quarter-study",
-  "clave": "caps directed medicaid obbba payment quarter some spend",
-  "capturado": "2026-09-10",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "research",
-  "topic": [
-   "caps "
-  ],
-  "ruido": []
- },
- {
-  "id": "9dfaf7f92b6a",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR deals",
-  "medio": "O Imparcial",
-  "titulo": "Startup maranhense aposta em educação socioemocional para fortalecer saúde mental nas escolas",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeVVPY1RrX2piZGZTSnhjSEtQUkNwWlNfd2VDb1h0SHRDR1FORVBmOGJOTUxzWVZlcWpYWFdQZUgzSHh4SzRFTkx3aE0xNk9QY01jNXNCeHJON3J0OVBRR2FiQWx5eDVxZWdXNjNjSHJaQlhVWTNQM1IxY2N3TDVNZmpCbGNPcDVaay1FcEh0WjBCdGZpMjF3VjY3aUw3ZXM5MUhMbzRwd3hNRTdfaGQyYkJmYmtOeTM0Y3lJWUowalEtUExVcUtMdDJPUFpqTkhFNGRB?oc=5",
-  "clave": "aposta educacao escolas fortalecer maranhense socioemocional startup",
-  "capturado": "2026-09-11",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "producto",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "f77bfdc7db38",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · PT Portugal",
-  "medio": "ASN Maranhão",
-  "titulo": "Startup maranhense aposta em educação socioemocional para fortalecer saúde mental nas escolas",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOX29Wa1UxYWx0TDdzRUltNGpqMjkwd1cwcHcycjBQamZSM3JORUs1bjc0Q1N1RVhtdEc2ckhQaklqeWhOSlNIaGxicFJmdEtXNjNVZUN2ZmltUV92Um92a2ZYdnp1NHp6M3NJOGlBSHc4c0JqOEVIc18tOTZlUXlTSGZZd29ERFZYSlU0LWF2MWhERW13OG5aYzk4c1VEZDdpMVNrR3J1WERJVUJCcmktSjRwb1Q0dDlmYzlHbE9UQ2ZZWU5Iaml6eDUwQ0R6bnJPRU12enctcjB3NXdpUUFYeml3?oc=5",
-  "clave": "aposta educacao escolas fortalecer maranhense socioemocional startup",
-  "capturado": "2026-09-11",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "producto",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "ec6711cf1e4c",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "GOV.BR",
-  "titulo": "Valorização da Vida: INSS oferece benefício em casos de incapacidade relacionada à saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNWtBbnRVVU51WXJkbkhrLV9icVIwUmRuS0J5XzlGQ2M4bEtzNXRSWW95QUMtblBBeFJ1TWE5b3lHbkUzYUJ3alZiaTRXa3F5ZFlwSmZLUmF5SW5iUzdRTGpfMFR4YmNrVGhQQkZuSUR0WXQzd2FzbzFXVFJEZGxzMWpBMDBQUzMyMnpFaW05QWFYbzh3UzdWMkNONlFwQ1R3bUFURHJEREE4ZVBkZzJZM2NMV0xfZmN2ZG1JOGdrUkZiY3dMZTg2ZlRFbFFOYWo3OWNoMFZNSEJTUQ?oc=5",
-  "clave": "beneficio casos incapacidade inss oferece relacionada valorizacao vida",
-  "capturado": "2026-10-28",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "research",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "f0fac80a0df9",
-  "fecha": "2026-09-10",
-  "carpeta": "01 ESPAÑA",
-  "feed": "https://www.consalud.es/rss",
-  "medio": "https://www.consalud.es/rss",
-  "titulo": "ministerio sanidad | España registra el tercer año consecutivo de descenso en suicidios y prepara el primer Registro Estatal para anticipar alertas",
-  "resumen": "ministerio sanidad: espana registra el tercer ano consecutivo de descenso en suicidios y prepara el primer registro estatal para anticipar alertas",
-  "url": "https://www.consalud.es/politica/ministerio-sanidad/espana-registra-el-tercer-ano-consecutivo-de-descenso-en-suicidios-y-prepara-el-primer-registro-estatal-para-anticipar-alertas.html",
-  "clave": "alertas anticipar consecutivo descenso espana estatal ministerio prepara",
-  "capturado": "2026-09-10",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "f62518bd3791",
-  "fecha": "2026-09-10",
-  "carpeta": "01 ESPAÑA",
-  "feed": "https://www.consalud.es/rss",
-  "medio": "https://www.consalud.es/rss",
-  "titulo": "autonomías | El puzle autonómico de la salud mental: así actúa cada comunidad en la prevención del suicidio",
-  "resumen": "autonomias: el puzle autonomico de la salud mental: asi actua cada comunidad en la prevencion del suicidio",
-  "url": "https://www.consalud.es/autonomias/el-puzle-autonomico-de-la-salud-mental-asi-afronta-cada-comunidad-la-prevencion-del-suicidio.html",
-  "clave": "actua autonomias autonomico cada comunidad prevencion puzle suicidio",
-  "capturado": "2026-09-10",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "c87436f1ffe2",
-  "fecha": "2026-09-10",
-  "carpeta": "04 GLOBAL (solo con ángulo local)",
-  "feed": "Fierce Healthcare",
-  "medio": "Fierce Healthcare",
-  "titulo": "<a href=\"https://www.fiercehealthcare.com/regulatory/hhs-announces-3834m-behavioral-health-crisis-response-services-grants\" hreflang=\"en\">HHS announces $383.4M in behavioral health, crisis response services grants</a>",
-  "resumen": "of the awards, $252 million will support the 988 suicide and crisis lifeline, suicide prevention and mobile crisis services.",
-  "url": "https://www.fiercehealthcare.com/regulatory/hhs-announces-3834m-behavioral-health-crisis-response-services-grants",
-  "clave": "announces behavioral crisis grants response services",
-  "capturado": "2026-09-10",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "behavioral health",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "45ecae5a9841",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Confidencial",
-  "titulo": "Sanidad prepara un nuevo sistema de vigilancia de salud mental que contará con un Registro Estatal del Suicidio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOElCQXNkVkFCTi1zRGpIaWdBQ0FobmxmOWs1SzRoaVBndDhDLUItN2k2aHVHWE5aZ0VRbDlwOWVRbW9WcmY5YUU0NFJzNDdrT0NXbmM0MTF3ZUhrV3NHVVBPd0FrNS02b2F2dDVFbXVLM19jd3BKckJRSnc4TnhzUUhqQVZRYlNUTlFWenlwc1hSQ01WRjZSV0ZOeGtKUnltam1yNjFPbG0?oc=5",
-  "clave": "contara estatal nuevo prepara registro sanidad sistema suicidio",
-  "capturado": "2026-09-10",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "e31a56535644",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Cadena SER",
-  "titulo": "Sanidad prepara un Registro Estatal del Suicidio y confirma el descenso de la mortalidad por tercer año consecutivo",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQX1Rydy1NWm1RN1FfVGkyZW1fQ3BjZGUxbUExUkJZX29paVpTdDQxRGJFQWRvbmJkSkY5ZXBISEx4UEh4X2ZzQy1EN2pNTV9DaS1PNWJrMkduUkI2dHp0NFY0UGZjVHpzeXV4VU5NNGpOZm05bVlPVGg2Y3hpYWk1SklKNnFRZW9ldURkclpfUG40ZVAzanNiRnRxemRVV01FTE9yeFBIV0lVZmhpclpzcmM5QzJsTHo5UllwcWZuRWQ3MXBJWmpsNjF2VlNGc3RleFFEOU9TV2J2X3lnWTl0Nmt3VzBlMnJmSklKYi1QRTRZX3h3V3p5VTd6amZzd9IBkgJBVV95cUxOMVB1REFHbXcteXl1V1FNQzRsVzRZdmdXUXVVR1VDMV9qSGl3RXhLRk8xRkMwWURDOUdieV94dHptMEk5Mm1KdFZsUi1KZVo1MS0xLThaRFhhVGJZSEdFQ1BLNjN0R1BXZE9mSUxwZkVQVjA2aTAtc1J5ZlI2bi1mUmlmN3BGOFdzZ1JHNEdPUnNId3JBMGFXUEdfQVgxSmloNS0yaGN2LUtsTURrS0RxaG5IVXZHb3UzaTJSSDF1UmRKTVF3dTdCaEY1clFzNkFnLW9tZFNGZ1h6Rk1DZW9fWExVSkZBTDJYOUdlQXB3SGNjQU1fdjRWUzRfMkpBQThYVkZaUGVSdzB2NTBaVnVpRUhR?oc=5",
-  "clave": "confirma consecutivo descenso estatal mortalidad prepara registro sanidad",
-  "capturado": "2026-09-10",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "c6d7ce9867b4",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Periódico",
-  "titulo": "Las muertes por suicidio, 3.808 en 2025, suman el tercer descenso anual consecutivo",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcFg3cm5kbzdQa3ZGZHFWY2hKSmxZUjNXNnhpTXY4TFNxZDhMYnBVaDExMHEwbmhha2Q2RHJEOWF4ZUgyRUJaN1d3cldzb2NXUkhOMTV6YXBZVnJ1QXRiS1BRNG9JQ3lXM09iWU96a0E4TEJycXNnc253T2Q2UWwwaDdXdE1SYVEwbUJjQmZxV1B2Qm9FdEJqYkk2bTN6UGY3VlNDSnNlMEZkTEhKU1k4WjBrVGTSAbQBQVVfeXFMUG9RaEZ0Wnpwcm9fdlVYVnBSV283V0ZPYkJoYXRIbUlhTFJFN3dpTHU5djM2Qjl4anJYRUEybE9qX0RHaUk2dllTRGtqNHJQRUN2bWV3aldOQjlBUWM1WUhSM25OdWxYXzVUMnBsdG1KQjJmM1V1VTBSZnJueUNKOUxoSGZuOVMwYXpyLS1Tdzg5djJxZVpzU3huY2tBRHhmdlNhQlRqSDZ5ZUdzTVFQaXQ3TTVq?oc=5",
-  "clave": "2025 anual consecutivo descenso muertes suicidio suman tercer",
-  "capturado": "2026-09-10",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "31c62744c2b2",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Diario de León",
-  "titulo": "Las muertes por suicidio se situaron en 3.808 en 2025, 145 menos que en 2024 y el tercer descenso anual consecutivo",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOS3ZWaU13VnFNSU5ibFNUTnhOWFFsSWY3bnVVT25YdWVLWklkc1NJM3VVY2g1ekpOTzMyeG9CNmYwaVM4T194UlJzRC1EYWFHOFJTWS1ZSGg3ajNZandJUHNYZjQwSU9iSm1FNWoteVZSWG9PWUVFeFRud2ZRNnpZWWU3UzI0RFdVeFNNV2MzZWw5VHJOMUlmSWFKTE0yMFJXOEswUmNkUTVSSURvX3d6d2l2anBYSi1XZXI2SFBnT2FDTlExNl84YUNCVllQa2xrRkVORXljVmZFZ9IB3wFBVV95cUxPUmt1YldnMEZsMTJwMHllMWktU0Nmb1Q4NkdZYkdGZVh6SVJXamRBN1NxVWtZZ2lHSDFTTDVpeFZmUDByVk8tQnRZSTZxeHZyR29rN2cyNUU4SWpMZGZ4MGIwYTh2UGZpTWRGa25BNmVzaWJtU3JKNFY2TXJpUG1PY3ktRHlqQjBNQTQxbXZYYkJZem5Qc1o2MTdKZE5yNnNVQmpNUWU2dFlId1JXQWRnQ2ZFdWNieHpHajNyMWhJSEgxaGNXZEJXdnpRY1dNOXJwN3E0YXp4bnpwRzZEMmxF?oc=5",
-  "clave": "2024 2025 anual consecutivo descenso menos muertes situaron",
-  "capturado": "2026-09-10",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "3f036eccf3f1",
-  "fecha": "2026-09-10",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "En el corazón de las Urgencias del Hospital de Ceuta: \"No nos gusta que otros compañeros hablen por nosotros\"",
-  "resumen": "redaccion medica se traslada a ceuta para conocer de primera mano la situacion sanitaria que vive la ciudad autonoma mas informacion: sanidad ofrecera apoyo psicologico a los profesionales sanitarios de ceuta",
-  "url": "https://www.redaccionmedica.com/politica/sanidad-hoy/20260910/en-el-corazon-de-las-urgencias-del-hospital-ceuta-no-nos-gustan-que-otros-companeros-hablen-por-nosotros/350473_0.html",
-  "clave": "ceuta companeros corazon gusta hablen hospital nosotros otros",
-  "capturado": "2026-09-11",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "8ff9dbb49dfa",
-  "fecha": "2026-09-10",
-  "carpeta": "03 BRASIL",
-  "feed": "Conselho Federal de Psicologia",
-  "medio": "Conselho Federal de Psicologia",
-  "titulo": "CREPOP 20 anos: Centro de Referência Técnica em Psicologia e Políticas Públicas celebra trajetória com nova identidade visual e diversas atividades",
-  "resumen": "o centro de referencia tecnica em psicologia e politicas publicas (crepop) celebra, em 2026, 20 anos de atuacao e compromisso com a categoria. para marcar sua trajetoria ao longo dessas duas decadas, serao desenvolvidas diversas atividades no ambito do conselho … o post crepop 20 anos: centro de referencia tecnica em psicologia e politicas publicas celebra trajetoria com nova identidade visual e d",
-  "url": "https://site.cfp.org.br/crepop-20-anos-centro-de-referencia-tecnica-em-psicologia-e-politicas-publicas-celebra-trajetoria-com-nova-identidade-visual-e-diversas-atividades/",
-  "clave": "anos atividades celebra centro crepop diversas identidade nova",
-  "capturado": "2026-09-11",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "73a6403161d4",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Diariofarma",
-  "titulo": "Sanidad prepara un sistema de vigilancia de salud mental que contará con un Registro Estatal del Suicidio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcXJJaEMtWkdzYWlZWmZZUTNtWFJJbW52VEhtLUliWmVFcF9ETlJub3ZrbllTZVZIU2RGSzctOXRLMFplNnRTS09iMG5YQnRlbmVMUVVqOXEzdzEzNkhrbEgwYmpPS3BGeFdaejdkT3ZhWFhHcm1ncHl2Z201MC1TSnFTVWw4TjhPLUpOR0pMc3VEWDhzaXlWSVlYQklkeGcxcDZxZUVmdXpEazBXZUcyaEtOZ0lYLXlBYXE4WnBRdDhFZnZ6WXowaWFKMWFiZHZXbURORnpkejhfZmZ0R2hF?oc=5",
-  "clave": "contara estatal prepara registro sanidad sistema suicidio vigilancia",
-  "capturado": "2026-09-11",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "53e3d4e59460",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Correo",
-  "titulo": "Sanidad prepara un nuevo sistema de vigilancia de salud mental que contará con un Registro Estatal del Suicidio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcmJsbE5QYnBNYUlJUGtiNFVFNy0xMkRTRDBleFNJUzVmZFc2Z0dXd0s0XzJzM1IxdTRqZ21qQWpSTDVxcFRjNlhwWWFnbEVHeFJlQVhUZUVpZTlmT1Jrd05iekh0dWNBakk1RkRkYlduVWJrdlBLSnNNb0VXSDBDVUhPSDV5QnMybjE4MUlhMERCLVh3dUtzNnA4S0V3S2Fma0tMbnBEdEQ0WEVEYU5NTVh4X0h2djhqWHQyRF9Dc9IBvwFBVV95cUxQcmJsbE5QYnBNYUlJUGtiNFVFNy0xMkRTRDBleFNJUzVmZFc2Z0dXd0s0XzJzM1IxdTRqZ21qQWpSTDVxcFRjNlhwWWFnbEVHeFJlQVhUZUVpZTlmT1Jrd05iekh0dWNBakk1RkRkYlduVWJrdlBLSnNNb0VXSDBDVUhPSDV5QnMybjE4MUlhMERCLVh3dUtzNnA4S0V3S2Fma0tMbnBEdEQ0WEVEYU5NTVh4X0h2djhqWHQyRF9Dcw?oc=5",
-  "clave": "contara estatal nuevo prepara registro sanidad sistema suicidio",
-  "capturado": "2026-09-11",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "c5bd00a43278",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Redacción médica",
-  "titulo": "Sanidad creará un nuevo sistema de vigilancia de salud mental con un Registro Estatal del Suicidio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbmJ6ZEJkOGgxRjRiUW1TLVZnNmNiZUtkMVJSSUlITi1CcEpMRXNkM294NEFUejVSOEd6MExtQ2RPa2xBV0tDZ2pUMUNvaVdkX1VPSUd1ZE5hVHh5cG13NWtPc016Vmk1akhwczlEbEdHQkNQbV83bHNhUENZTXZDbm5ZbUk4bG9CeDM2OFoxeWMtd1FFNzFMdnZTaUNlRHB3dTNnUHNaYzYzcmlBemk3VzhBSlJaZVRkV2ozMXozVnB3WFoxNHNWUmFuWUhSLWZrU1lpdE0zemM0dnVaZ1l3NVE3UE5ibWppM3EyR9IB8gFBVV95cUxOUDB6Qi1QT3FGNXY2SVNsUmlKcGZ1aXlraFhVX3A5anFqTmJZSi03RFRwZUdGRXFNVHlKejJwZ0c1bnVfY2Eza2xaTWxXSzNyRnM4V2pVX3lka1VBZDdlNXJzN2J2NkpTRzA4aV9aRi14VXAxTU1qYnJjMTJTanJRWGZSVDNfazUwRTM1aFNxYzFpMWxVdW93d0xSR2lFV3lBVjFvcTFtRV9GWHE3N0dJRUFmd3JER1hON3VtQzM0MjlfR3AxVDNKXzFWc0Z6bHZFTjNpVS1sa0ExdnBKaDhVSWYxSkx5cGVLd0FtXzU1WVVXdw?oc=5",
-  "clave": "creara estatal nuevo registro sanidad sistema suicidio vigilancia",
-  "capturado": "2026-09-11",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "943351b8722a",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Economista",
-  "titulo": "El plan de Sanidad para prevenir el suicidio: un registro estatal y un sistema de vigilancia de salud mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPcVJCdXJVRmtSNWpGMzRCRUF6WWtJeEJIRXBSLWdnSnRUODZhbzdEbDdUMk1vdExCcHVIS3lldlBGMXowRmdNaUJ0bXpCdnotUG9ncl9YeThmbmlmcF92Q21laVNQeVhLNHF0SEdBZ0hoUWJ6S21sclNZSzhyVV9nYUprc0ZFeVVxa1VaQmhiYThkdjdsMFQ4cUlfUlVVU3g2YlZid3AweEdJbnI1ZnNVS0tVaEpGNURLUjhNQXFwZHFvVU9wN21fOFN2OHJQYU1uWHpOWlRCU0JXaHNOakY0dGJuallVckwzUXZIdU9VVS1Ed2ZwdUhrblVyNkVONkRFekdBX1NXVVpuZ0Y20gH3AUFVX3lxTE9iQ2lNUDFtUzVoY1Q1eUZaV1FjT1QxcVdOUVNDblhoQlZEaVc5YmsxbHcyeE55MGthQUtFMzYtcTlyVE51Mlg3NmF5VmpyUmFKbFZfOWs3TUliY2wyNVEtTmJUTUpQWmJFVzRtTGV1QjlXVGl3MEZFNUNVR1hXeW5DbTJXRnhHcnhKV1V0TnF2NFRWdy1CV3dvR3p0ZE5pR1lldHVDcEo0cE1sM2FCWG9ncUVLSDM1dV9mRGFJdWtQUkxEc1k3QnUyU3g2YnNOUzlUaHJMUllUM0M4ZGdBbGpWRFdsUDRsU0RPaG9TNFROYzBzNzAxWFE?oc=5",
-  "clave": "estatal plan prevenir registro sanidad sistema suicidio vigilancia",
-  "capturado": "2026-09-11",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "1c1f6349018e",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Diario Público",
-  "titulo": "Sanidad creará un Sistema de Vigilancia de Salud Mental y el primer registro estatal del suicidio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMElQbGdxQ2Q4VHN2bDZUY3k3VGNWMTBPenhCdEdaZU9QU0oxT0RoVVkyblVqVURpV05iQUZYd2c0aTZlb1JLbDNXcXBPOUQwWXRlSHVaVmNHOHJJeHVhVzRfMDFUWTF1VUdKOURZQlhzd2pRNUh0OWp3cmZZLWtmWjJtUlVJekRwVFQzaG10YUxFRzRRcXFpWG9TN19EMkhCV1c4UGQxcVBPcmlmT0VKdGpyWHM5eXFmLTgwODRSTUZRUdIBxwFBVV95cUxNdFhSVGtxaXdxZHRMWEhsZmtjMWJ2VDNFZGtmbnhoNnktM1lGN2FUTFlkUG5CZ3VUTm5FdVg5X3BDTkdTamZCVXdwOGp6cG9RNEJZWERsTk1fUEE4MWk0T3RIaEtaM3pFRFpNRTB2Unc5YWY4N3I0dlhHWEhnOXJMSmlCTVhwTnNfSVFiaUJCWFlJTlZjcUFuem1hLXhaRHcyNXI2THhrTzUxcDc0bEs3OFd2azNuemd4UVZFY1NqakpVTTA0ZGNJ?oc=5",
-  "clave": "creara estatal primer registro sanidad sistema suicidio vigilancia",
-  "capturado": "2026-09-11",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "1949871ce095",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "EL PAÍS",
-  "titulo": "Sanidad ultima la creación del primer registro estatal del suicidio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUVBmU2VrbUpQZExDZk5CTkFvVnNUcHJsWWNjZ3Ryb2tvRXdKVFhVMnVpa2VfNWFIYndJdkJDdV9yYWp1djF1OHNNdVI2VndrU0lUazFNNTRmSWVwUXpNTDd3NGY3ckVtN21pTFJPV2VzejRwek5rOGtYbksxNE9MX05wdngzNHJrTEktS0pxRVpXckwtQTh2SHBqUDJhR2I0cjltcHc2VVBKTnloS29wZm84bUx2dUFHM1N6RGR2Zm9uSFHSAdcBQVVfeXFMUDJnczdScDBia3R0VUM3NThtTThkM1puSnVmNFZzSElGa3kxYTB3QmlYMUdiQzFLUFlBVHlzYlh3TjE0dmpEeWctWVE4SjlJZnpBX3dudzVrNjJRMlJWVnhvNS1jS1ZEcHdDaDJPVThvSnBhd2F2bFZjak5qa3kxZ1dBQy10V2VNZ1c0RENJdnVCVmhQeUZVdkxlVUhqblhXTlpLWFB6cGVmc2hpVl8zN2ViQW5OdjNmYlcwU0ZZN1JybXRhQnhUNlFKRnI2dDlSZkVkNnF0LWM?oc=5",
-  "clave": "creacion estatal primer registro sanidad suicidio ultima",
-  "capturado": "2026-09-11",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "5b1468d363fc",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "diariodeavila.es",
-  "titulo": "Las muertes por suicidio bajaron a 3.808 en 2025",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbndRRmdnLU5sSlFmTWtCX2xUN0czU1AtREFLOXVtbGVVRnlBRHNGWjNUM2hUcHB4QWVkU0g4ZDdjOHBHNDNWODFkQjltX1RRWjRaZlg5c3lTanhUb3VadzJadmxyYXIxdzVLQXg3SzBiN1pIbFQydFE4eVh0T0I5bWRoNDRVSDJPa0h1LXJBZEQyRnlHS0l1OFhyd05BUlFtdDRIdlBZUUw1QnctRVhwVFBVRUJwM1ZpLVZYQlhQRndNeWRURW9pTw?oc=5",
-  "clave": "2025 bajaron muertes suicidio",
-  "capturado": "2026-09-11",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "17a9dedc524d",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "La Razón",
-  "titulo": "Sanidad prepara un sistema estatal para vigilar la mortalidad por suicidio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbDZvcWhaOG5HUUtheFU1VjZCWkFPSU9neFBDZnc3bUVDT1hnS1RxelFoeUF5WEJWN01BRDhVR1hORU9JQnRJVnJNMEJhNDNpSUZDS05LM3JKTjMxeERSMHpNbGpzNzZJd01mMHA2V0pPLUNxYm41b2haX3JiMEZmTlhDYUN6a3B1Q1Z6VlpsUjkyV2tUelZQeEZwelhmYnRXb29DY3NwU2xJaGx4NU11M042QlV4VFZIdXJya0U3T0ZmQ29GejlURtIB3AFBVV95cUxORU4yV2xTdkVfTjVXc3hpbmdLcmpTRzl4N2JKUGVBeW9lSlR1Ymt6SlV0VXpkcjB5MDN2RkQwNU80elRrVEh2R2pmaC1TWU85dkNFZGpWeTUtUER1aDctR1JwUTZ6SkNYSmpGU0dwelNpdGs1b0FjTDVtX01MUWk4TE40a2JEeXFaNXZBaUlXWHduUG0zUk54anN3Y2lXRi1PWXh5bHNKSUdiZnZMMU0tbTBIWjNwY0RxTHoxcjNJMzVTUElYNWk1eHROM0xDZHFlSmdVVUNwbDJoaXZ4?oc=5",
-  "clave": "estatal mortalidad prepara sanidad sistema suicidio vigilar",
-  "capturado": "2026-09-11",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "cd4b5d5534be",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Estrella Digital",
-  "titulo": "Sanidad prepara un Registro Estatal del Suicidio mientras bajan las muertes por tercer año consecutivo",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSnhSak52OF8ySFMtT05JSThRQ2JvWVlPTU1mVHBzRTBrNW5HdmtmUDVnN3ZDVUg0cVlwa2RBQVRyMFRuVjQ2Wm52RFlaSER1RDU1eFFsbWNHY1VxcXI2VnpWY2ZsN2VjdzRRVzFNWFpiUUo1VFh6MFhta0duODlhTElXWkxxWkRXZVRYLVM1c3RSeG50V2JfT21mX0FTSXFYMHVxU1lMTEVQZXpxOGExVFNPZ0kySENtVmNuaHZ0VUhCcHNvY2lQS0VaZk9qakU2M1VrTHBJajN1Y2FKSlRrdnFDcGw2RV9QeGlDVjBuS1dFS0Fh0gH6AUFVX3lxTFAwbFZoR2w2R0M5Z2RyUDZ0TUFKWDRiVG9pYmg2Z3NybWYtdHRYSWNRYTNyd2NsWDBITXphRU5TMHkwT1ZqbkpFalJJaWdWWXg0UmM0X2ZmODRwLUNhdmxWWWdMZTh2b2VUVDBIRmJjMTZlU1FpeE5lZmZPakRkTWloOTFoZmpBSndGb3RjM0JXOURKVkQ3U3lrRlFOcDhlWGlKbW1KemNnN0tpOTVEZmFXb2ktX0lCX2w1WUIzNFlNWjd1VGl5VExpX2RRTGxYWjk3cC02ZEdhV1VEUEdPZndiV2RUcW95TFg3ZmVhMmZwWjNCNmtnemR0OHc?oc=5",
-  "clave": "bajan consecutivo estatal mientras muertes prepara registro sanidad",
-  "capturado": "2026-09-11",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "4067c5cc4c3c",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Ejército Nacional de Colombia",
-  "titulo": "Cuidar la salud mental también es salvar vidas: el compromiso de Sanidad del Ejército Nacional con los soldados",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQXJpaE1wTUpmYWRVRVJYcHhRWTk2TTdraFFQclgwNHoyVjYwa2lSdkFSMGFHbkUwY1gwSGFJTExYNVFGbUxScjBzTVduZTFyMzVDeHhRenJUM29sOEtXYzllcVYtalBLZHlJOERWWWZZMmZYSWNwbkNsdWlMbnQtMWxtQzI3bnluNDhFeXRXeFZXVXFiUTdabEJmYTZVbnYwaUlKS3BpOERUMVAtQU8zSTZNUk91MTJyUGkzWUl4eXh0MHlVam94MjlJbi1HdDdpZ3J2bw?oc=5",
-  "clave": "compromiso cuidar ejercito nacional salvar sanidad soldados tambien",
-  "capturado": "2026-09-11",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "bbe352e5ea31",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "La Moncloa",
-  "titulo": "Sanidad prepara un nuevo sistema de vigilancia de salud mental que contará con un Registro Estatal del Suicidio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbGttbGRUcGhPM1NaV3hKZUVHdUc2Y1ZITTdIWXFCVTVBRUFaeUdFZ3R0RnlWSXBfTzU2Q08wNjVSNGFoY3djUmhvV1N3dFFkWnVJVmJCZzVyemdmc2hNV1RWS00xTUduYzA3TUlXOVJ4bnNpU19UYWd1TEtzVFY3ZzVtcTYta2FFTzZ1UXlZMjZMRmVEaVp6YzVYUDZXUHZsc2UzaUtmcloybVZ0UTV6VUVnaEswbU9UdlIxeE9WRVE2c0U?oc=5",
-  "clave": "contara estatal nuevo prepara registro sanidad sistema suicidio",
-  "capturado": "2026-09-12",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "c5ccb4742f82",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Correo Gallego",
-  "titulo": "Las muertes por suicidio, 3.808 en 2025, suman el tercer descenso anual consecutivo",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX29samkzbEQ1TGpXZnB0ZXE0VGNDLV9pNE54MTY2cWFPRVB4WTl4SU9HX1VzaGVFODBoZERQeWZGdlhINEVfYm1nQ2loRmczck5RZk5iYlpvRGJ6aWV3NUdUNU10QkFoVTNjQ1Bobm50cHRHNUwxQUJwaFRiMjZDczB3bW9sWGYtQ1lnaFphTzVvdXZUMkpaTjVOYzVtSTl6cHQtVF9BTW9nR21PT1YyaDlWdzhZY2hzZUUyMXhqVdIBxAFBVV95cUxPTUJOQUUyVG9hbVNseVZsUVczV29senlOZDc0QllDYnhiRFZmeE45d21qdXBBRERXaWt4dXFKalRNZGRqY0MwSUxBV05VVFBRNFlqaG42Ul80ZzBVUTZrLUF4X3N6WUEyWDdoRlZLNExEOXVTOWh2bkxwYVRQanJjVzRMa1BkZUxhSmhpcGJWTFdNek5jdnRLLWY4WDAxdDdoS1ZZOEVkTFAwRUdXdnFWdWw3WmoyMWQ0SWRiUk8yWTl0OXI5?oc=5",
-  "clave": "2025 anual consecutivo descenso muertes suicidio suman tercer",
-  "capturado": "2026-09-12",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "bcb63051e664",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "elperiodico.com",
-  "titulo": "Sanidad creará el primer Registro Estatal del Suicidio para conocer mejor los factores de riesgo",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNXzBrc0JzX2VmQ2hDcGVNMUZ5bzFYb1czWjRJeUhZOUY3RnNwaTdRMXpOYTZCMklDQTJGbnl0MjZYaWNJbVVRQzhXMGI1V3AtR3lSUC00Vmp5YVVaQXlzSlRnOVp4eHJHMW1HZkhTaE1DN2FjMkE0SlE3U3c1VE43TmI4cmhoOXVXM3MtTjN1U0hKMG9uMU5OWkhPVVdYV3hHenMwa2xBdGZfdFNvZXBYR0pFbnB4a1czdE9QanpOekNkV3NW0gHEAUFVX3lxTFBGUTY4SU9XUkU2ajdka0l1VmdqOW54N3YzandHYnV0UXgzcm5zQjJXZXNBRnZtTjVYdUpqYThmRmlUdTlmOW1ueV9Cd3JpamFISEF6YVN2eVg4NU94SXF6R21sbkZ6MEZFNmsweXdMRDlNOEN0N3V4cVVXWWREN2ttbXFaTkVVNTI3NGthZlFxcWt6ajBzbm9rUk14SXB5RFI0cG9BR2ZuZE9TWVRPdUVQMmVNU2ZlN0MzWmF6Mzhpa3NEN0g?oc=5",
-  "clave": "conocer creara estatal factores mejor primer registro riesgo",
-  "capturado": "2026-09-13",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "a9a8cb85e58c",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Diario Médico",
-  "titulo": "Sanidad prepara un nuevo sistema de vigilancia de salud mental y un Registro Estatal del Suicidio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdVZWOW5kRGFaMF9GN3ZGcC1JbFhPRDhnMVlkTlg2TlhkeW55N3dhQnRkTEg2d0VSMUdvUi1pOWxXV0MtaHlwcUNZRHRhOEh1bEVGNGRtRFdCOEViYVlDM2JudGFsWldXS09kUnRfU3o1QlNDYmtTb0owdWR4Ni1rMTBmV3B4R29jLXR0TzNVYk1jWkgtQW90QzVNT1VaR0ZaeE5nTUtVUkJBUmFuUjAtVVM3d3BhbTJMU2JucWV1NTRXamdJclp3THRPZnFPdDA?oc=5",
-  "clave": "estatal nuevo prepara registro sanidad sistema suicidio vigilancia",
-  "capturado": "2026-09-14",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "d4fd65825661",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Ministerio de Sanidad",
-  "titulo": "Sanidad prepara un nuevo sistema de vigilancia de salud mental que contará con un Registro Estatal del Suicidio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54MUFGMllaNTV3SzlTOHJDQkZHWmNyallHVDRRS0I0bmU2TEh0U2M2WUlheFVXQkEwdWxoTjVIcTBaLW03UFFFTUZMYkhULVJVQkloNDZQYkdjZXlMMjhJM3FqVllwMHpEUFE?oc=5",
-  "clave": "contara estatal nuevo prepara registro sanidad sistema suicidio",
-  "capturado": "2026-10-10",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "8b74019fad39",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Ministerio de Sanidad",
-  "titulo": "Sanidad prepara un nuevo sistema de vigilancia de salud mental que contará con un Registro Estatal del Suicidio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wd1FzR3owRjdhajZTZG1EQ09INnFNOERTZnUzaWNWTDN3bDNUQWZmUWVtOTVwZXdOZTVIYXI2UDB6RXR3QWx0SnE1X29PMjdULXRNdVdRVkM2cW96clZfUjdscmFmR0Z0NzZkYmpR?oc=5",
-  "clave": "contara estatal nuevo prepara registro sanidad sistema suicidio",
-  "capturado": "2026-10-14",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "f2cccc1a629c",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura de Rio Branco",
-  "titulo": "Prefeitura de Rio Branco prepara inauguração de CAPS 24 horas para ampliar assistência em saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNElYb09KaEZOLW1JcWhnWXJ0R1h1S0d5SUpROVRZOUhmUWtQbGJVSXdXNnhNTUNOWElLTlc5X0UydVA3QWlhbWh4OVVzX185a3U2MGNGaW5LTkM5QmdLOGczX082RXJ3WnBKQ1BmLWRqczRFOEpzNHVERlRMaVNqd0hjTFZWUXA0YTBOMEoxcDAxZjFCNGtuMWNCUkJHaDVKeTVOWWVLUUFIeW9iNkFOUDJRNENMU01pTE9qQmNKV3FiUlZqTW14QklSNzZodGFVQVYwbGxxcnU?oc=5",
-  "clave": "ampliar assistencia branco caps horas inauguracao prefeitura prepara",
-  "capturado": "2026-11-20",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental",
-   "caps "
-  ],
-  "ruido": []
- },
- {
-  "id": "671c55cb379a",
-  "fecha": "2026-09-10",
-  "carpeta": "01 ESPAÑA",
-  "feed": "https://www.consalud.es/rss",
-  "medio": "https://www.consalud.es/rss",
-  "titulo": "pacientes | La importancia de detectar a tiempo la conducta suicida: “Puede ser difícil incluso para los propios profesionales”",
-  "resumen": "pacientes: la importancia de detectar a tiempo la conducta suicida: “puede ser dificil incluso para los propios profesionales”",
-  "url": "https://www.consalud.es/pacientes/identificar-a-tiempo-la-conducta-suicida-puede-ser-dificil-de-detectar-incluso-para-los-propios-profesionales.html",
-  "clave": "conducta detectar dificil importancia incluso pacientes profesionales propios",
-  "capturado": "2026-09-10",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "7611123d08f8",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "elancasti.com.ar",
-  "titulo": "El peligroso mercado informal de la salud mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMzJQQ2YwVktzeUx1bUthUmhNR3FsY2N1WlBMMlFGb2pEaDNIcjVLLVdoUHRlanhzTlBmaENueHlfajIxWXFvaldJYmhWQ0VCVHJOSXBTdlN5QXpmSndWenA2dTVrbjhnOUl6ckM3SkFSd1o1Nl9pMGJoOVBXWFE0QkFyUmE5aTNmam9nekJQOU1uaEdF0gGaAUFVX3lxTE1TUHVPQ1RuelFqa2FPZDRBM0NYdU9CREpDMUpEcjVzZ3VHMWlxVWxIRnB4TXFwcFE5a19iaU50WmlCQ2pFRmZPSkRhQ0c1TzJNX1Q1eVRmQlJHNDZOTU14TjJOLUsyY1FaRk1jdURUT2s0T21JQUg2ajVDbzVDVThzSDlnSEJSZG1xVi0xZ292Vjk3MGJzUkpocnc?oc=5",
-  "clave": "informal mercado peligroso",
-  "capturado": "2026-09-10",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "8fbd064db4be",
-  "fecha": "2026-09-10",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "\"Lo que está ocurriendo en Ceuta está repercutiendo muy gravemente en la salud mental de los médicos\"",
-  "resumen": "la coordinadora medica del centro de salud de otero, mercedes laserna, alerta sobre el impacto psicologico de una ciudad fracturada mas informacion: la solucion a la falta de descanso de los sanitarios ceuties tiene firma enfermera y valenciana: \"la solidaridad se acompana de hechos\"",
-  "url": "https://www.redaccionmedica.com/politica/sanidad-hoy/20260910/lo-que-esta-ocurriendo-en-ceuta-repercutiendo-muy-gravemente-la-salud-mental-de-los-medicos/350513_0.html",
-  "clave": "ceuta esta gravemente medicos ocurriendo repercutiendo",
-  "capturado": "2026-09-11",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental",
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "75e9e6ff6fc5",
-  "fecha": "2026-09-10",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "La OMC brinda su apoyo a Ceuta y exige una respuesta coordinada: \"Hay que buscar una solución lo antes posible\"",
-  "resumen": "la comision permanente de la entidad visita la ciudad autonoma para conocer la realidad del gremio medico en las ultimas semanas y ofrecer soluciones que protejan la salud mental de los facultativos ceuties. los medicos de ceuta temen una fuga de mir: \"las condiciones laborales son las peores de espana\"",
-  "url": "https://www.redaccionmedica.com/profesionales/medicina/20260910/la-omc-brinda-su-apoyo-ceuta-exige-una-respuesta-coordinada-no-se-puede-sostener-con-el-esfuerzo-de-los-profesionales/350560_0.html",
-  "clave": "antes apoyo brinda buscar ceuta coordinada exige posible",
-  "capturado": "2026-09-11",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "67480157dee3",
-  "fecha": "2026-09-10",
-  "carpeta": "01 ESPAÑA",
-  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "titulo": "Daraxonrasib lleva la ofensiva contra RAS más allá del cáncer de páncreas",
-  "resumen": "oncologia mariasanchezmonge avances preclinicos y clinicos daraxonrasib, comercializado en estados unidos con el nombre de rasonque y conocido como como rmc-6236 durante su desarrollo clinico, posee un gran potencial terapeutico para el tratamiento de canceres impulsados por mutaciones en la via ras , que representan hasta el 30% de todos los canceres humanos y han sido historicamente muy dificile",
-  "url": "https://www.diariomedico.com/medicina/oncologia/daraxonrasib-lleva-ofensiva-ras-mas-alla-cancer-pancreas.html",
-  "clave": "alla cancer daraxonrasib lleva ofensiva pancreas",
-  "capturado": "2026-09-11",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "terapeut"
-  ],
-  "ruido": []
- },
- {
-  "id": "89dc14e338b8",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Izquierda Web",
-  "titulo": "Día Internacional de Prevención del Suicidio: leé nuestros artículos",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTU1GcTM3dlA2U1dxMy1VYi1NUk5mQThCSnVMOHRxV2FSVFY5WDBNLWQzTEZtTWtKUGxObVVzdTdSN0l3UFpKcXI1b1pCLUJlazhEY2Y1bEpOOWYzSHRNLUFRbXZfeXNGbXRGMlRnWHZoX3lOSE9oUm1XWE5jZ2FaMXU1WXFBSWdyWWo1S0paUF9MREtmZUpNSA?oc=5",
-  "clave": "articulos internacional nuestros prevencion suicidio",
-  "capturado": "2026-09-11",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "ab3558123ef1",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Gobernación del Magdalena",
-  "titulo": "Magdalena fortalece su respuesta institucional en salud mental y avanza en la implementación del Código Dorado",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYXNmbG9vRG1EMUdSamhVRHlYclJHYXZlZ19TVFF6UFptekI0WjNSak9GY05PMkY2Y2VQQmo2M2RoeDZ1cEduSS11WVh6TF9ZTDNmbktleVNKVlByS2dFUi10bVNCNi1RaDk1azRIWm1pWlcwOFJiWnEzRFAta1JzQ1RZQ1dXMmtKeDlZQVBKYVl3UXZqZ3U3MUFVbGZ3SzBiWmRwbUF6bzlYYnlhZFBZM2hEUkl3RllIUFZRQWRvck16OTM4U1JOMGZZT2J5TVFPSTJJczN1TGk2ZHFVX0EyM05VT1hPQUJja2c?oc=5",
-  "clave": "avanza codigo dorado fortalece implementacion institucional magdalena respuesta",
-  "capturado": "2026-09-11",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "e415ac5b6eb3",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Vivir Ediciones",
-  "titulo": "Registro Estatal Suicidio vigilancia salud mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVndqQWktRGZHdHJDU3Q3VTVNUHV6LVVVSW4xZnJ1VWVzMDAxbm96dGtLdllkSno3RGFWZHdQSkdFaHEtSGt6UU4yb056NkxQaTU4WTRKZlZjN1I1VHhfaURhVzh4amRXNjF2V0pCdFZUNDRucVlnTnFnQVFsQ19nbnR4N1BHTlhRMFhGZFFVdkJEd2NCS2tScERpQnEzcVdjWkZWUg?oc=5",
-  "clave": "estatal registro suicidio vigilancia",
-  "capturado": "2026-09-11",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "f91f8e228ede",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Eduardo German",
-  "titulo": "Lugones destacó la prevención en salud mental y una estrategia de detección temprana en escuelas",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMzU3N1RrZlo5aTVEa0NRdEdIVHRZWjZ4dDhVaXB6Q2pGb1Y1S25YV2dWTUVmSUgtWDRKT0psMmdDdTBGa2JKNnh1aXhFbVB5bHh6Vk5yN2xoRlA0SzFGOVBDUC1jMXFGbV9qMmF5OFoyWThWcTZodUFKVEJ1MDMyX1FlaTNIeEMxU3p6XzlzOUtIamdHRnhzVFZIQWFNclNPTmtobHVzUGVRY0lMTWNRQWlDeS1yR0duZXAzU2U5MHJNV1J0YjlOSXlQWGxobHM?oc=5",
-  "clave": "destaco deteccion escuelas estrategia lugones prevencion temprana",
-  "capturado": "2026-09-11",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "df2e9a151886",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "FOLHAMAX",
-  "titulo": "Leis ampliam cuidados com a saúde mental das mães",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONkFMWGFfTFdIYjFaMXF5QXRheTZVRUlzUjZJRF9ITTdkS3g5YzlCd3k5S0RHM09kZXA5Zm1vTk1PZ3k3XzBtcVZBMkFUZmQtenlMRVB5eVhiM3hKVktaWUI1M3g4N0N5LUJvUF85Mi1Yb0xXSVYyaXpuclRuSEFWdmNYa25yQVY5NVhHSEI1Wm1FeU84?oc=5",
-  "clave": "ampliam cuidados leis maes",
-  "capturado": "2026-09-11",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "1f014573dd9d",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "ES Hoje",
-  "titulo": "Projeto quer limitar rolagem infinita nas redes sociais e reduzir danos à saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMk5idUs1bktaVG1MSHc2YkVhUWNVT0EzSEN2RjFPd0poZjA1LVBja3c0dVpzS0w3c0VOTHZmTXgzMFlNQ01LSEtMdzNxWWZnSUE5d0otTzI3Y1pzQjBjQVZfSUNMZ2NncnJHNmJtX3NEWGVULVNyLWJQNVdQRW1NaHViUmZZa1VOTWVvLS0wUDBDY3N3OThhNWxMbUJFa1lqby1wdlN0NUVfdG1od0szV3ZhUThhSXJkRjdxLW5lU01FcnJy?oc=5",
-  "clave": "danos infinita limitar projeto quer redes reduzir rolagem",
-  "capturado": "2026-09-11",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "95c6948b13e0",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Plantão TGA",
-  "titulo": "Depressão pós-parto e burnout: leis de Dr. João ampliam cuidados com a saúde mental das mães em MT",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRE5oMHl2QzItOUhiYXFrX0RraTRMSnNnN3dPZmRkUGVWU3RJSndiU0ZoZGp5MDAyY29kWHd1N25BR2hYd05OaGtHQXAzWEw1R1hXVTZlaFJ3Slh2NlNxTm9xbGp6NmNORUp4Y0UzNnl6U240bXE0ang3Q3EzMHdTV0NsQkpXYjZ5LVpuTEZycTVWXzNqZ0d1SXJQajFqNEtyWmw1Zkdkck5XbzR6Y2F4ekRwcDE0YWc5OEZpUjJ2ZUhjb1JFbFlJb2hpTmlHYlUwVThxQVBzdEQ1X3Y0YzUxVDZyMHQwTDRT?oc=5",
-  "clave": "ampliam burnout cuidados depressao joao leis maes parto",
-  "capturado": "2026-09-11",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental",
-   "depres",
-   "burnout"
-  ],
-  "ruido": []
- },
- {
-  "id": "fbad2d8dd307",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "CRP-03",
-  "titulo": "Dia Nacional de Prevenção do Suicídio reforça importância do cuidado em saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVnlkdHVVQjdxZi13SEc2WGZXb3hWWDNaWWc2OXZKdEpuLUdnc3NWU1E3ek9hZjVabHpYd0hfdERMc2dreFc3eFFMeEZJUU9DU3RzaTRFWndwRjFmNWx5ZTNRR1hWWTV5RXNpVlRMYzRYNThkY3JrZDh4aVVIQzFqU0Z6LVhtZlIxcXZqQzgyRFFVZjhMR2x6dHJPRXdCbEZwbmJsYUhJZHBmNXQyRzJj?oc=5",
-  "clave": "cuidado importancia nacional prevencao reforca suicidio",
-  "capturado": "2026-10-22",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "15bbaa2ebcce",
-  "fecha": "2026-09-10",
-  "carpeta": "03 BRASIL",
-  "feed": "Conselho Federal de Psicologia",
-  "medio": "Conselho Federal de Psicologia",
-  "titulo": "4ª Mostra SUAS: Santarém/PA sedia Etapa Norte e coloca em diálogo o papel da Psicologia nas políticas de Assistência Social",
-  "resumen": "o conselho federal de psicologia (cfp), por meio da comissao nacional de psicologia na assistencia social (conpas), realizou nos dias 4 e 5 de setembro a etapa norte da 4ª mostra nacional de praticas em psicologia no sistema unico de … o post 4ª mostra suas: santarem/pa sedia etapa norte e coloca em dialogo o papel da psicologia nas politicas de assistencia social apareceu primeiro em conselho fed",
-  "url": "https://site.cfp.org.br/4a-mostra-suas-santarem-pa-sedia-etapa-norte-e-coloca-em-dialogo-o-papel-da-psicologia-nas-politicas-de-assistencia-social/",
-  "clave": "assistencia coloca dialogo etapa mostra norte papel politicas",
-  "capturado": "2026-09-11",
-  "puntos": -1,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": [
-   "mostra"
-  ]
- },
- {
-  "id": "11ad6bcca5a0",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "elblogoferoz.com",
-  "titulo": "SALUD MENTAL | Sanidad impulsa una campaña de sensibilización con motivo del Día Mundial de la Prevención del Suicidio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPb0Zyc1VXOGJHaTFCaDB3dURTR21qdzJxaFRMTEp2SlloMUFoVUNnQi1fcFNEUmRoLVZKSGZPR2ozYm5TMlFaTGhwaUg5c3U4V3lnaUdPRlRqaVVNcXlnWHBvQXFuTC1IcnBLVnRNTVJlUkM4Y0xHQUh2RVhXU21pN1EzV3l5ZE5tTTFObG1KN2w3RzVkY1M3V0ZfcHRKbWsxeGVnbXdZNVNQMzFfdnNlcFFhcmc4ckR2a2FxYTlHS2QwZTEyeHFIUHc1M1hYLU5oZnlURVVOZkxuZHNZNzg5eHZRQ0dQTF8xN1JCLTBn?oc=5",
-  "clave": "campana impulsa motivo mundial prevencion sanidad sensibilizacion suicidio",
-  "capturado": "2026-09-11",
-  "puntos": -1,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental",
-   "suicid"
-  ],
-  "ruido": [
-   "dia mundial"
-  ]
- },
- {
-  "id": "cca51594e2d5",
-  "fecha": "2026-09-10",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "Vithas Aula Salud Colegios 'vuelve a clase' para formar a niños y adolescentes en hábitos saludables",
-  "resumen": "las charlas abordan desde nutricion y obesidad hasta abuso de pantallas, sexualidad, salud mental y emocional o tecnicas de rcp",
-  "url": "https://www.redaccionmedica.com/empresas/20260910/vithas-aula-salud-colegios-vuelve-clase-para-formar-ninos-adolescentes-en-habitos-saludables/350591_0.html",
-  "clave": "adolescentes aula clase colegios formar habitos ninos saludables",
-  "capturado": "2026-09-11",
-  "puntos": -3,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": [
-   "habitos"
-  ]
- },
- {
-  "id": "11363aed492e",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura de Campina Grande",
-  "titulo": "Setembro Amarelo: Prefeitura de Campina Grande promove seminário sobre impactos das apostas na saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUV9TOFY5UTRDaGJoV0RhbmFpczExUEFLWlpuS3RpZnhsNHVnbnpVVEFuUEJBbjFxWWwxSElFSHBNSzB6ZE9NWEk5ZHZKdEFDcjJWRW42Z1RPeUplQnEyT09CWTZnSmJxSzNaWU10Rk5nb0YwWXU5YlhqVkpEQ29xYjc4RGg4a28zQXBXYjR3LV93TDA0R3dPcGYwczdwMm1zMmpCa3d0TXA0a2xJanZqeTFBSE1wQ2k3c2NScXRPcDFCVjZiSFRuUERlVm5ObURCRnBpblZn?oc=5",
-  "clave": "amarelo apostas campina grande impactos prefeitura promove seminario",
-  "capturado": "2026-10-28",
-  "puntos": -3,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": [
-   "seminario"
-  ]
- },
- {
-  "id": "99cacc06bdba",
-  "fecha": "2026-09-10",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura de Campina Grande",
-  "titulo": "abre oficialmente campanha Setembro Amarelo com seminário sobre apostas e saúde mental | Prefeitura de Campina Grande - PB",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNjRaVEVBcEpJTUgycHNPY2ZqTVRzSDFNeGFPQ2l5V1ZpSm5EX1REaWQ1V1FQakx6dGNqOGs4dnNFYWJvVGJIV2hLTUY0eVNPS0FGU0xVUHFVVGVtZC0yOXpCcEtzbkFNV3I5dmxRcmhnRXJGS0I0VXozLUg3c1piNTBBNUxySEJqTV83RExxaUpTOWR4UkstejBNaGxrWERWa2tVaU5USVNNTTdNSGVlc2tPQUYwak1Yc1p0OV9EQzRFVUYwNFJXN3pRLWtvamw4cTRRYTRtWDFUSWRHOHBFUHBR?oc=5",
-  "clave": "abre amarelo apostas campanha campina grande oficialmente prefeitura",
-  "capturado": "2026-10-28",
-  "puntos": -6,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": [
-   "seminario",
-   "campanha"
   ]
  }
 ]
