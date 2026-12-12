@@ -1,5 +1,102 @@
 [
  {
+  "id": "789e15810e02",
+  "fecha": "2026-12-12",
+  "carpeta": "01 ESPAÑA",
+  "feed": "infosalus.com",
+  "medio": "infosalus.com",
+  "titulo": "¿Puede influir lo que comes en tu salud mental? Una revisión asocia el pescado con menos riesgo de depresión",
+  "resumen": "un nuevo estudio realizado por un equipo de investigacion interdisciplinario de la facultad de salud publica de la universidad george mason (estados unidos) ha analizado la evidencia existente sobre la relacion entre el consumo de carne, la ansiedad y la depresion y ha comprobado que el consumo de pescado se asocio de forma mas consistente con un menor riesgo de depresion.",
+  "url": "https://www.infosalus.com/salud-investigacion/noticia-puede-influir-comes-salud-mental-revision-asocia-pescado-menos-riesgo-depresion-20261212081451.html",
+  "clave": "asocia comes depresion influir menos pescado puede revision",
+  "capturado": "2026-12-12",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "research",
+  "topic": [
+   "salud mental",
+   "ansiedad",
+   "depres"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "4c06a6b6df96",
+  "fecha": "2026-12-12",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "Juan, el MIR de Cardiología que combina residencia y atletismo: \"Es uno de los pilares de mi vida\"",
+  "resumen": "tras la pandemia del covid-19, sufrio una lesion que le obligo a parar durante meses, lo que supuso uno de los grandes retos para el recomienda la practica deportiva no solo por sus beneficios en la salud mental, sino por su impacto en la salud fisica y ademas : examen mir 2027: sorpaso definitivo de los medicos extranjeros admitidos sobre los espanoles",
+  "url": "https://www.redaccionmedica.com/formacion/mir/20261212/juan-el-mir-de-cardiologia-que-combina-residencia-atletismo-es-uno-los-pilares-mi-vida/366348_0.html",
+  "clave": "atletismo cardiologia combina juan pilares residencia vida",
+  "capturado": "2026-12-12",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "6aa75528adab",
+  "fecha": "2026-12-12",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Periodismo de Izquierda",
+  "titulo": "Salud mental en Entre Ríos. Frente a la crisis, organización y lucha colectiva",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLU1pQ3dLbnk5M1Z4S0d4YVhXZXNRTXBBZkNXZEpVUkFUd2dsZkpVUVpVRWZsVUw1X3ZISFdMb1hfdTBLc2c4NlVwR19VSXRUbGRpR2d6eTRmZUV4ZHpBY2ZtSmEtN2p4SVdTNjRVSHFEYXBVZUxnSUFwMGNzT1QyRjF6cERtTXEtNHppUGk2OFRsX2p2NW9mTUtHT0JWRzdQbzd6eVJVU3JmWTdwa3dTRg?oc=5",
+  "clave": "colectiva crisis frente lucha organizacion rios",
+  "capturado": "2026-12-12",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "5f91f4ba33b2",
+  "fecha": "2026-12-12",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Prefeitura Municipal do Natal",
+  "titulo": "Arte e inclusão: “Loucurarte” promove integração entre usuários dos serviços de saúde mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BOElzYmFCVGFpdG1aX3FfbVg3cy1TdG9sOGJ2SkhWdTdSVmtxRzRsUExaU3V2Ul9tMk1JNzIwaDAtSHFzM0dKeGN0NzlFNlVnX0E?oc=5",
+  "clave": "arte inclusao integracao loucurarte promove servicos usuarios",
+  "capturado": "2026-12-12",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "f44a9ca308ec",
+  "fecha": "2026-12-12",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · EN sobre nuestros mercados",
+  "medio": "Bioengineer.org",
+  "titulo": "Seven-Country Review Finds Gaps Between Adolescent Mental Health Policy and Action",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWHVNXzRVRUdZYWtrNjQwYjk3TEdGLUk5cmhsa1JNWld0bVVMUmthRUJDQW8tenNQNDk2eGNzcTVVcGJ0MmZTeWxOdDRFMHZUWlZ0U0gtWW40N01zRWxiY3JNUzVrTTByYU82T09NSC1acXhka3RuQlNucDFYcXd1ZnQ3MTlqMGJlQWY5dUJmcWNxX1JXNmsycDY1MHNOa1RtOEk0TEFvcXd2aTA?oc=5",
+  "clave": "action adolescent between country finds gaps policy review",
+  "capturado": "2026-12-12",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "mental health"
+  ],
+  "ruido": []
+ },
+ {
   "id": "5b7e57d118ef",
   "fecha": "2026-12-11",
   "carpeta": "05 GOOGLE NEWS",
@@ -340,6 +437,26 @@
   "categoria_auto": "otro",
   "topic": [
    "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "bee845de4293",
+  "fecha": "2026-12-11",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Mogi Mirim/SP",
+  "titulo": "Servidores participam de palestra sobre síndrome de Burnout e saúde mental no trabalho",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM1pJdDdaaXBpZXV4azVWd0NYc21US091b1gwUHVGVHRGc2xWLVdvWGxVVDBxMkR4bFhIQlloOUJMWi1oRmtzQmRuQk90djh0YkluZnN3WGhwMzI2WVM4Y1haLXBzNDhKSklPbWJ1X2VtVC1DMktRbXBnZnhxQ3hSMEJPd2M2RnNubnpGVG1TY28xNElSM3l2VUJhZ1ZrM2VVUTBkU21zNExoM0phbGVJS0dPcXR5X0xiMGpTcjY1SDE3cjBlY3hvamNYeXJhdW1icVE?oc=5",
+  "clave": "burnout palestra participam servidores sindrome trabalho",
+  "capturado": "2026-12-12",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental",
+   "burnout"
   ],
   "ruido": []
  },
@@ -31169,6 +31286,25 @@
   "ruido": []
  },
  {
+  "id": "5bf04122ad48",
+  "fecha": "2026-09-30",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR ANVISA (sustituye al feed de gov.br, que rechaza conexiones)",
+  "medio": "G1",
+  "titulo": "Setembro Amarelo reforça cuidado com a saúde mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY1VBdmk4S0lwYWJuNm5UeHpVci1INGlXOC1TNUw0WlRJRUdMaDFCX0lJWjlDSGI5WFQ2c0VNdE5MejB6N0phNTlRSkJRTFlPS1pKVWt2WUJUeVNEVXB4cFpNbG94VGpsOXpFNEhlWkY3NFJ3WnJ4c0pMelQtSENfUHBFLUUzNmV6QTF2VDJZa0hPal9lNmFzNkNtQllyMDY1bG9VS0ViME1QaWZMX21JWUxRbXdtZl9tZFdUSGJNZG5aWGPSAdIBQVVfeXFMT1UwMXVBTkZIWGk5NlBGNk5HcTYzbUlKWVhlR292emduNDV5ckdYUWpYakhfVW5Vd1YzZ05sdU9Td3d0dkp2d0liRDhTRHEyaWNXUlc4eDM3SmVmSzJnREdESEc1QXkxemRmNTRidC04a2k5eVFFMXZsYkIwRU0zTy1vMWE0Y29Od2FzaU9EelM3Z19XVGtfdHRGdjVJbUpmZGpyZzBwWjBmNGtuR19nWkl1dGZzVW9kT29tejNsZmduRmRfS3V6RUhPNXBTVzdIYUdn?oc=5",
+  "clave": "amarelo cuidado reforca setembro",
+  "capturado": "2026-12-12",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "333eefd1671d",
   "fecha": "2026-09-29",
   "carpeta": "03 BRASIL",
@@ -38432,139 +38568,5 @@
   "ruido": [
    "libro"
   ]
- },
- {
-  "id": "ca92e368f4fa",
-  "fecha": "2026-09-12",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "AQUÍ Diario",
-  "titulo": "La Ley asturiana de Salud Mental, \"parcialmente favorable\" para el PP, que anuncia enmiendas",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTnROU3NjNkxCNldZT1BfYlJ2ZjFjTkdHRFJhZllGWnNJQVh6QWRtVl9qeEtfMFM4TDUxRnJBb1hlOGo1U0lybkhaUlRCQkNMeFpvUFl2XzRIMXBCZFZlNmUwUkRtN3F0UGc2OVdEN1hQeEswX28yYkE1ZjdxaEs3N0l3OWZ1Z2FzdFlzTzJxYi1RM3hILXpPYXotai1lNDNVN2F0OHkyWVlNNDQ5N2Z3bGZqbWNFRlA5TDdFaDRkT3R0OG55cW93bVh5LVNrVmF2U0FqMlc3ZzVyQzM1MzNj0gHkAUFVX3lxTE5acWRRa2IxTnB3OTBiZVlsN3pZaEZlN0Vxcy0tS2MteTZYWHFzV1Q5TENaWnNPUlhnQ3FvMTlGYjBxb1dIdkk5aU14Wnk5MmEyWVNaS2pBVGZUdWh6ZWltclRvaGR0QUduZ04walk1YV9RcDhRTlZRclVWNDl5dlNEcmZXblVxdHVlTU85MC1ia3N5RGtoTWNSalpEU1V3ODdfZGJMQTh3XzZNTEswdUdpTXZMTmpXTjkwd0t5RzZsNGtkR1FpOFpLLWZGdWotNUNJVnIydzkwaVVpRnZFRDVCZTZJZw?oc=5",
-  "clave": "anuncia asturiana enmiendas favorable parcialmente",
-  "capturado": "2026-09-12",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "2ea1bd75ecf5",
-  "fecha": "2026-09-12",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "Los médicos urgen una reforma formativa para proteger su salud mental: \"La prevención debe comenzar en el grado y el MIR\"",
-  "resumen": "la evaluacion de las estructuras del grado y el establecimiento de sesiones de apoyo a los estudiantes universitarios puede desembocar en una generacion de medicos mas 'saludables' a nivel emocional. cuando el mir pasa factura: \"el estres tambien dejo huella en mi piel\"",
-  "url": "https://www.redaccionmedica.com/formacion/estudiantes/20260912/los-medicos-urgen-una-reforma-formativa-para-proteger-su-salud-mental-la-prevencion-debe-comenzar-en-el-grado-mir/350601_0.html",
-  "clave": "comenzar debe formativa grado medicos prevencion proteger reforma",
-  "capturado": "2026-09-13",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "0618d5b88ae7",
-  "fecha": "2026-09-12",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Enterate Noticias",
-  "titulo": "Elías de Pérez exige reglamentar la Ley de Salud Mental y Prevención del Suicidio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVGFZYUp4NkhSMDU2ak9iejdXOGpfZVgzZXNsc0tNdW5XTDhQQ0xfNEJkbG8wRzZrTnB1UjZfdk9BLTd2RHFpTFVPdmVoZzNWblpwYkE5X19wS183NkxUckxvT1ZvekdveFNzTG1RM0JkeFl2VllWbm10M3NBM1hFTkhNc1NTZ3otZEMxSTU0b09yTkdOZ2huZUFJWDNzRmVicXdNM2NVaUZOanF5THkzSzZQRUlERGh5QWFOVGxQQVc1cXNVTFE?oc=5",
-  "clave": "elias exige perez prevencion reglamentar suicidio",
-  "capturado": "2026-09-13",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "d2a4d3bef4d6",
-  "fecha": "2026-09-12",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Desconcierto",
-  "titulo": "Los desafíos de la primavera gris encuentran a Chile sin ley integral de Salud Mental y con el Estado en deuda",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT2V1UFlvNV9fa2hZYWtPSHdzUWFXaWpBRTItV3ppTkdoNnNROElucU4tbWhOdjNTdFEyaTJSQ18yYVBvdVFnTzRxbXJTTFRVczJuNmVtNm1waVdHblROSlVLNTFsQ1c0M25Na3hiLWlhVjhTZGV5Y0VXZ2RZY0YxVEpCd3pMTFFON0tUSncyMEVEMFUxZnVTZGlwbnZUanhXZWpvbzhObFgyWmdvQTd1dE9FV2dESnpUZlpaTmdHZl9KcGxvU08wLXRrbmt3dnBadlQw?oc=5",
-  "clave": "chile desafios deuda encuentran estado gris integral primavera",
-  "capturado": "2026-09-13",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "80254c813c52",
-  "fecha": "2026-09-12",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "Irene Montero (Podemos) presenta su candidatura a las elecciones generales: \"Los sanitarios tienen que estar bien remunerados\"",
-  "resumen": "la candidata apuesta por un programa politico centrado en la vivienda y anuncia la convocatoria de primarias \"abiertas\" en el partido la psicologa ione belarra se postula como candidata de podemos en madrid",
-  "url": "https://www.redaccionmedica.com/politica/sanidad-hoy/20260912/irene-montero-podemos-presenta-su-candidatura-las-elecciones-generales-los-sanitarios-tienen-que-estar-bien-remunerados/350674_0.html",
-  "clave": "bien candidatura elecciones estar generales irene montero podemos",
-  "capturado": "2026-09-13",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "producto",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "00499a90a5b8",
-  "fecha": "2026-09-12",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · MX / LATAM",
-  "medio": "Cadena SER",
-  "titulo": "Galicia avanza en el cuidado de la salud mental: \"Es una prioridad, todos estamos concienciados\"",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeFgyeGc2Uk1FOF9hUUJSNEZDckx1LTVoS18tVTJ0Z0ZTRDZnRW9kd2E2Qk1BdHk4YjBwa2xSVWx2WEQzSWVmWWJ6YURIa2FlajZqQWNYZ1R4WlpFd3dWWU1YWV9iSnRZbDdBZTUxSk5XN0V0Y0hLUmpIVlBLNDhyTHRjSHdfY204Qk1zMDRNbzFPMUFsU1ZZN3AwM3VTbVlyZUZtMWJ6Zm9zTGxjc3BnM1FZY09xZEo3bjFOaVZEWlZZbW5qWWowZzVWOTRpUDBjcjVrLW1BSWNZUkNVOENmaGxR0gH2AUFVX3lxTE5tQ0RmbjdQQkxwcmpfblZEVG5WTzFkVF9JWkd6VlpvYWNXWWNNNWF3cGd0YlYyYTZsYWIxNXFMbVpkYTNiQzlfNVBSUlE4aUFWQ0VueHFvQUxTWThsV1ljb3BCSzBDaWZRcV9JN21jdlJjckROT2kzU0kzSlotNFQzaGRoRV9fUUlUNUNibDdPLVNGWVlydi1pcTdCWEh0Snk1b1RrVHotd1hEM0dHc1RBc3BfOEF2MVZNUDBBb0FWRFh5MXp1NlNkZUt4WmxBR1N5a2hURmFqNi14NnA2bDNlZTlYYUdxR0JOd3BENTRrWWh1ai1vdw?oc=5",
-  "clave": "avanza concienciados cuidado estamos galicia prioridad todos",
-  "capturado": "2026-10-26",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "da732d8151e7",
-  "fecha": "2026-09-12",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura de Maricá",
-  "titulo": "Maricá promove encontro sobre saúde mental e envelhecimento saudável em Inoã",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFFUSFBOa3YxLTNpbFMxUXk0NVZ3MFVqZFIzdVlTVVFaQ3NrbVIxXzZ2b3VyLUgwRVlqUmVYelJKQ0VkSnNIdHFoOG0xdFdFeTk3RmQ5cGxZSk5wZWY3NmV4Z1J6U3pZZ3NFc2FGdGs5S1IxVEpKdW1sSkxjZl80S1VSSU1lSXgySXlRZFpqdmJ0RmdGNkh0dElvUjFKN3QtSV91MWw3SG9mdW9TeWxSRFhaR3Y?oc=5",
-  "clave": "encontro envelhecimento inoa marica promove saudavel",
-  "capturado": "2026-11-03",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
  }
 ]

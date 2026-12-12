@@ -1,5 +1,5 @@
-# Hemisferio — señales 2026-12-03 → 2026-12-11
-126 ítems con tema salud mental de 1211 leídos · 124 historias únicas · A=17 B=42 C=65
+# Hemisferio — señales 2026-12-04 → 2026-12-12
+111 ítems con tema salud mental de 1206 leídos · 109 historias únicas · A=16 B=37 C=56
 
 ## PRIORIDAD A — hechos con datos (leer artículo completo)
 - [2026-12-04] [03] **Mobilização abre caminho no Senado Federal para projeto de lei que regulamenta atendimentos psicológicos em planos de saúde e aplicativos** — Conselho Federal de Psicologia · cat≈regulacion · 10 pts
@@ -18,9 +18,6 @@
   https://news.google.com/rss/articles/CBMieEFVX3lxTE5rUUg4M0QwLXM2ZENNY2pCOWhHdWlkUkdnNDR4TmxyNEI4NlVTT3c0bHFOSWtESlE4bUtRYnJtMThrS2lNSDBEelRLVmR4Q1FqX3hhOE56azAtMjYtRnFOWkxrZTJaVWg5WG9GNXhVckc2ek9lc1hRedIBeEFVX3lxTE95NDlWMmhSUmRzS05JSmItaC1QbHA5M2dKUXJqejhNX1F3aEJuXzRieHRVOWQ1RUVLOEpZTHo5NDN5UkF3bDZFMFFTYTVuN25PbnZOalZXOU12bEgzS1BwOHZva2pScTVpRVZSUTVyVTZyc01mZVlQZg?oc=5
 - [2026-12-10] [05] **Notícias - Câmara JF aprova - SAMU para atendimentos em saúde mental** — Câmara Municipal de Juiz de Fora · cat≈regulacion · 7 pts
   https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYUhEMTdQWlFlaXplcGxYM3dqenc0RWZsUGQwXzBwT3ZVT25MQlpqNnNsQk91cU9HcnNxWXVha3BJb2ZmTjI0YmhuTHg2YTJmSVRzWXgwVkt3bXNVT3U4OVNOUFM4WTVNMEtmNXg4QjVaUWR2NmNxVTRldkZUaER4dC1heV9KMXYxeEdtekdkMzN0d3BGUlVfQlFvbk1UVWstX3lBekdqS2cxbXBaZjdOdVlJLTU4SkxnV3JV?oc=5
-- [2026-12-03] [05] **Novo CAPS AD inaugurado no bairro São João em PA teve investimento de R$ 8,2 milhões - Portal da Cidade** — Pouso Alegre / MG · cat≈deal · 6 pts
-  novo caps ad inaugurado no bairro sao joao em pa teve investimento de r$ 8,2 milhoes portal da cidade - pouso alegre / mg
-  https://news.google.com/rss/articles/CBMi3AFBVV95cUxNelZpSTBDdVIzVVpTMmZIU3dicEVkZGlWaHE5MXlUTXQ1d2E4MXJpWDZvQUsyZ19oYVkxVDQ4MXRIekVFOGN3dHd4RXlaWloweUxzYTBqYWp3OFM1ZjhpenNKLXlXYzRYUjY4WHRMYmhMNXJaa3BZVWcybmQxTURXcloxQkg2SnMtMHNMa1NFLTk4eUJoVFJ4TUFyMTQtOHNheU4xNWt1cG5Gc1J0bG9va1pFNUhBNWtrNll0dHMyVGRGLXhVTWRrVV85TjcySEJJM1I1VTVseS1TSFRr?oc=5
 - [2026-12-04] [01] **Mil millones para la salud mental: la apuesta de Illa para "transformar" el sistema** — Redacción Médica - Home · cat≈regulacion · 6 pts
   el presidente presenta el nuevo observatorio como primer paso de la reforma del sistema defiende en la mesa del pacto nacional de salud mental que la salud mental es "un indicador" de como esta la sociedad catalana y ade
   https://www.redaccionmedica.com/autonomias/catalunya/20261204/mil-millones-para-la-salud-mental-apuesta-de-illa-transformar-el-sistema/367773_0.html
@@ -82,18 +79,6 @@
   https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb0lpLThaYkI2VTFUWG95M0ZPbk5JQTAtcjBpMVdpaUx2bTRBMUhEVjdNUmwyUXlGM1pXcFlacWlIRUltTFZTekNReDJYSkEyWDFFWHZBc1hCNjA2ejdBb1Etd2JRSFRnWmxQb2MwY1B6MnJvdWlIb0lMX2lHVVQzMEJ0VEttNk4wYk9ybzVwdWRqQ3hzUFZIdmliTjNNb3AyLUhUZVgwYXRwWlN5VmhIN2tLaHo0S0JlbnNzMXpEb25ZME1YYlNRSTVLWlVHSzBrcGc?oc=5
 - [2026-12-11] [05] **Grupo de Saúde Mental da UBS Paiol Grande encerra atividades de 2026 com reflexão sobre caminhos, escolhas e novos começos** — Prefeitura de Erechim · cat≈mercado · 5 pts
   https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdWFXRFI3OTYzQlVrb0hpOVZIYzVTekkzVDhZRjhxYzJDZ2RZQjFGbGtGN0RIbE1fRmlNNEViOFVoOHdNUk9YcFlwZkRqYVpPSk9OTjlhOENUcXNkUWNWRXN2NXRXRUUxNXRXeHVrU05GQWxLbklocUxYLTRRbllJaFBZc2tIVldSU0VobFpYaENwaDBQNmlYbVlkTWNKUi15VWxLZFhfUnNHeEkyUnNYZ29PVmR0SkNNMUhqQnNFM0JaS1FxNEZrVk1ZbWwxeXJUdEEzUTVEMGhhei1VT3pWeUVsaHpuOW1lTjVna1dFenctOXowM1NJMFBnOA?oc=5
-- [2026-12-03] [01] **"El tratamiento farmacológico junto con asesoramiento psicológico es el más eficaz contra el tabaquismo"** — Redacción Médica - Home · cat≈regulacion · 4 pts
-  maribel cristobal, psicologa y coordinadora del area de tabaquismo de separ, desgrana en redaccion medica los principales retos del sistema sanitario para avanzar en la lucha contra la adiccion al tabaco y ademas : catal
-  https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261203/el-tratamiento-farmacologico-junto-con-asesoramiento-psicologico-es-el-mas-eficaz-contra-tabaquismo/366438_0.html
-- [2026-12-03] [04] **<a href="https://www.fiercehealthcare.com/providers/spotlight-neurodivergent-adults" hreflang="en">A spotlight on neurodivergent adults</a>** — Fierce Healthcare · cat≈deal · 4 pts
-  fierce healthcare senior writer anastassia gliadkovskaya sits down with lexi henkel, an investor at maverick ventures, to understand the evolution of adult mental health solutions.
-  https://www.fiercehealthcare.com/providers/spotlight-neurodivergent-adults
-- [2026-12-03] [05] **Proponen reformar a la Ley de Salud Mental para proteger a profesores** — El Periódico de Tlaxcala · cat≈regulacion · 4 pts
-  https://news.google.com/rss/articles/CBMipwFBVV95cUxQOC1YSlNwcmZ3SVN6Njh5NUg2eUFqM0lKU0VnU0NJcWpiUTFFSTJXSGlzWW5RSlVlUmN5Y0RaMTcxMjJCRnlOWnYwMEo3X0RnLWxLVDM5THR4T2VPLVJ4Y202dWpwcFIxVXpzcWR4UWpxVm5kSE82Wl9XajZzMl9XX2t4ZlBTV2Frb1EtWEt4ZzFqSG1rbjUzMHF5LXB1cXRzaHZmOWc3UQ?oc=5
-- [2026-12-03] [05] **Capital Mundial de la Salud Mental: Kicillof defendió la ley nacional** — El Argentino Diario · cat≈regulacion · 4 pts
-  https://news.google.com/rss/articles/CBMivwFBVV95cUxQcEFNVjF0ZTRsNGtraGc5Tm9vLXgzTkdDWWpYb3UxSFliVUZzYm9oN2NPSkZ5T1Q2RVM5VkZKeWE1ZHA3Q0U5Q0U2NFVQYTczX05tckg5ekRkR3NRYjJCMi1rWVdpV0NlMFBzajQ4enUyb3gyVnU5VGwxdEJyei1TUzRQMGozb1QxZXJnazBCckJ0NzBoZERxdWNjdjA4Tk9GTHhkdU1ITGtrN2FBRXlQMWdjcWVEMlR2WUIwR20xYw?oc=5
-- [2026-12-03] [05] **Kicillof: “Es falso que la Ley Nacional de Salud Mental sea imposible de cumplir”** — ANDigital · cat≈regulacion · 4 pts
-  https://news.google.com/rss/articles/CBMitwFBVV95cUxOMFJMeUJfRy1zYjRkODdVaDJkbnlwYnd2a3Y2c0FWbmhTWmdNR1YzZkpKVTFwSl9JVHlfOWU4Rk9HaW9sc09mT2duTjJzMHNDbGdQS3hmeWpZdHpTQlEyZ3BlSUxDMGpNa1Vndl9hamNsZ2VJMmFVeEVKaVlTSmExMlN1bGtMNDk5VDBWelVMUFcyVHpidEZkTUUwVFlmU0haR0tiRXE5eFJuYlB1WWpha0V4YmdGaFU?oc=5
 - [2026-12-04] [05] **Ley Denisse: proponen declarar la emergencia en salud mental estudiantil y transformar los gabinetes escolares en Chaco** — TN24.com.ar · cat≈regulacion · 4 pts
   https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVHBuX3BVWGdGczBrZ0ZmV0lMME80SlEwdjhKbTk3Z1NFZnBmWHpIS2o4ZWg4YVllNml6LVd2X25lTFBrZU9NbkZ3OWJvM25FQzN5UmtHQlAwdGVMcGswbnNSUEZ5NkkxemdtS04yWmdCdjFEWlFHNmlCU2RxUWxUWUszZjYzNWhjSzBnRUlBcVhqUl9FbVlUQXNDWF9mcVVpMmtWVURpQmtDRW44MUVhaEVfd1NzMmhfSzBrMVRxQzdqNzJLOGtEWEh1U2N3dHJEX3JTQ0I2X3JTSTZHQ2xMRg?oc=5
 - [2026-12-04] [05] **Câmara aprova política municipal de saúde mental e prevenção ao suicídio** — Câmara Municipal de Araraquara · cat≈regulacion · 4 pts
@@ -116,9 +101,6 @@
   https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFqYXVnelJpZEFkOW42bHFCN2tSUHFabnVjSklQQ0RieGxYNzlLLUJqa2d4SzZaa2lTblgzOHZHMnprYUhLbHY2Ul9oN2g0WVhrUExXZVU3WElzUVRSb0lCUXExbFY1OU5qaXJNdmZCeWVKdnR3akJrd18zMkhXYVNQSFBOZUwtdGdya0lhVEV3dW5waEVtVjBpT0I3Y21vcGNoZmZQaUxyREFHX1NETEhTVWxDY1FSWmkzNFdHdTcxVkNYZTFsaWNaM0VjWDZBYXpNZHBTUEp6dzFIVEcwTEx0bUfSAewBQVVfeXFMTVdHa1lMWGFqR1owcnprSk9FbXJfMXFfTmNBdHBldDEwd3hxaHJDNkNyT2I3aldUUldqbnZabVUwbDBqemdkOTdjSjF6YWtMeEJsSXB3ejA1OW80V1lveDJBb1BfbjhZbl9zdHhqU1E0VW40VVZac2x4cEtmVWR2SXQzaXNpX1dYcEhiRWlQdUhHUjI4NHBmOF9jallHdFlSN19FR2x0cnBPZFBHRE1tc1VSaTBfczJ0NE1VNUZPV2NOdk5WYTZjaFVFcFR2bGt1WmNoX0hEejRtc3VVY1BtUk5uZEI1REVFWFZtcHM?oc=5
 - [2026-12-11] [05] **El Senado bonaerense convirtió en ley el proyecto de prevención de la ludopatía** — el1.com.ar · cat≈regulacion · 4 pts
   https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkhqYXhOYXFvclowdTdCWktIdTR5Z21iNWZOTmtNYUtOX3RHLW95ajBhRnJTMFYzVnhxRlMzb212SUl3eXVaTERVdV9LNmFZY3JOel84SkpUZUlGXzl4VlZqTS1qejFoT3VBd054R3VQcVkyLS1YaTNsXzc0bFlEUkFnWk1MWm9abFg4UmhIWjBWWkNIZVVMemZOdkRsMnUyWDZCdjhaRnFsTFZORkMtZV9sbVNZTnF2cVZR?oc=5
-- [2026-12-03] [02] **Nuevas guías para tratar el lupus en Latinoamérica buscan mejorar el diagnóstico y acceso a terapias** — Saludiario · cat≈research · 3 pts
-  el tratamiento del lupus en america latina enfrenta desafios que van mas alla de los avances de la medicina. aunque durante los ultimos anos surgieron nuevas alternativas terapeuticas para controlar esta enfermedad autoi
-  https://www.saludiario.com/nuevas-guias-para-tratar-el-lupus-en-latinoamerica-buscan-mejorar-el-diagnostico-y-acceso-a-terapias/
 - [2026-12-06] [01] **¿Está la inteligencia artificial debilitando nuestro cerebro?** — DiarioMedico - Plataforma de profesionales sanitarios · cat≈producto · 3 pts
   psiquiatria raquelserrano memoria y juicio critico, lo mas afectado no hay marcha atras. la inteligencia artificial (ia) forma ya parte de nuestras vidas. y lo ha hecho un a un ritmo vertiginoso convirtiendose en un comp
   https://www.diariomedico.com/medicina/psiquiatria/inteligencia-artificial-debilitando-cerebro.html
@@ -149,12 +131,11 @@
   https://www.diariomedico.com/medicina/oncologia/vacuna-mutaciones-brca-resistencia-oportunidad-terapeutica.html
 - [2026-12-11] [05] **Destaca Jurisdicción demanda de consultas psicológicas y uso de servicios para atender la salud mental** — Super Channel 12 · cat≈research · 3 pts
   https://news.google.com/rss/articles/CBMixgFBVV95cUxPZERZSWcwRGpnQnREUk5pQ1RqU19Zb1NkbzBMUW05Z0tEQ1ZGMnVaRWpDYVBwc0VnVldzZzkyQWpMRndKZjJLUUtMOEdDcHRxVlhCLUtxQi0zSnFuSndPbEZzbTZIeFhjeUNWRWNpTk1LQXZOUWRIbFZhS3JUcDV4aDJsSjNPWUtZY0l4V1gxVlRQZVoyb0t0MVF2U3FDWXdCTVlQRm5JaUVtVThIcm9oR0pBWnhRWkVadk9OMWN3MkhiNWxPNUE?oc=5
+- [2026-12-12] [01] **¿Puede influir lo que comes en tu salud mental? Una revisión asocia el pescado con menos riesgo de depresión** — infosalus.com · cat≈research · 3 pts
+  un nuevo estudio realizado por un equipo de investigacion interdisciplinario de la facultad de salud publica de la universidad george mason (estados unidos) ha analizado la evidencia existente sobre la relacion entre el 
+  https://www.infosalus.com/salud-investigacion/noticia-puede-influir-comes-salud-mental-revision-asocia-pescado-menos-riesgo-depresion-20261212081451.html
 
 ## PRIORIDAD C — probable ruido (solo títulos)
-- [2026-12-03] <a href="https://www.fiercehealthcare.com/regulatory/ny-behavioral-health-provider-pay-71m-covid-19-era-medicare-fraud-scheme" hreflang="en">NY behavioral health provider to pay $7.1M in COVID-19-era Medicaid fraud scheme</a> — Fierce Healthcare
-- [2026-12-03] Salud mental y bienestar Cap. 4: El rol del Gobierno Regional en materia de salud mental — noticiaslosrios.cl
-- [2026-12-03] 2º Natal no Pace da Saúde Mental acontece neste sábado no Parque Jonas Ramos — Prefeitura de Lages
-- [2026-12-03] SNS inaugura Unidad de Salud Mental en el Hospital Infantil Dr. José Manuel Rodríguez Jimenes — Presidencia de la República Dominicana
 - [2026-12-04] Josep Antoni Ramos-Quiroga, catedrático de la UAB en Psiquiatría y Medicina Legal — Redacción Médica - Home
 - [2026-12-04] Optimizar el tratamiento desde las primeras fases, reto en leucemia mieloide crónica — infosalus.com
 - [2026-12-04] Los catalanes pierden bienestar emocional: su calidad de vida vinculada a la salud cae un 10% en seis años — El Periódico
@@ -174,18 +155,9 @@
 - [2026-12-11] Oficina nacional debate diretrizes de saúde mental para comunidades quilombolas — Ministério da Saúde — Governo Federal
 - [2026-12-11] Maricá recebe estudantes de enfermagem para visita técnica em unidade de saúde mental — Prefeitura de Maricá
 - [2026-12-11] Bets e saúde mental: o que o Direito deve ao apostador após a MP 1.394 — Migalhas
-- [2026-12-03] CFP abre inscrições para prêmio que divulga inovações na Psicologia — Conselho Federal de Psicologia
+- [2026-12-12] Juan, el MIR de Cardiología que combina residencia y atletismo: "Es uno de los pilares de mi vida" — Redacción Médica - Home
 - [2026-12-04] Saúde Mental: Lei de Thiago Silva institui a “Campanha da Desconexão de Telas” — A Tribuna MT
 - [2026-12-10] Comissão de Direitos Humanos do CFP lança segunda edição do boletim Universais e Interdependentes — Conselho Federal de Psicologia
-- [2026-12-03] Presenta Reyna Báez iniciativa para ampliar la protección de la salud mental en el sector educativo — La Jornada de Oriente
-- [2026-12-03] LA PROVINCIA DE BUENOS AIRES FUE DESIGNADA COMO CAPITAL MUNDIAL DE LA SALUD MENTAL — Radio Provincia
-- [2026-12-03] Legisladores presentan propuestas en materia de salud mental, discapacidad y grupos vulnerables — Expediente Político.Mx
-- [2026-12-03] Especialistas reclamaron mayor atención a la salud mental de los adolescentes en Tucumán — Tendencia de Noticias
-- [2026-12-03] Novo programa municipal vai mapear condições de trabalho e saúde mental em Vitória da Conquista - Prefeitura Municipal de Vitória da Conquista — PMVC
-- [2026-12-03] Prefeitura de Campina Grande recebe alunos do curso de Medicina para ação sobre saúde mental na Assistência Social – Prefeitura Municipal de Campina Grande — Prefeitura de Campina Grande
-- [2026-12-03] Prefeitura de Altamira entrega CAPS II revitalizado e amplia espaços de atendimento em saúde mental — Prefeitura Municipal de Altamira
-- [2026-12-03] Financial Health, Burnout Signal Turnover Risk in Mexico — Mexico Business News
-- [2026-12-03] Formação em Santos promove saúde mental e cultura de paz nas escolas municipais — Prefeitura de Santos |
 - [2026-12-04] La EMA avala la primera vacuna terapéutica veterinaria para toda la UE — Redacción Médica - Home
 - [2026-12-04] Iniciativa busca proteger salud mental de docentes — Acento 21
 - [2026-12-04] PMCE recebe Troféu Laços de Vida por ações de promoção da saúde mental e prevenção ao suicídio — Polícia Militar do Ceará
@@ -205,11 +177,15 @@
 - [2026-12-09] política | Las adicciones en España cambian de cara: menos alcohol, tabaco y cannabis, pero más psicofármacos — https://www.consalud.es/rss
 - [2026-12-09] <a href="https://www.fiercehealthcare.com/payers/aetna-rolling-out-new-programs-aimed-more-personalized-autism-care" hreflang="en">Aetna rolling out new programs aimed at more personalized autism care</a> — Fierce Healthcare
 - [2026-12-09] Salud Mental España impulsa una campaña para exigir la aplicación efectiva de la figura de la persona facilitadora judicial — Demócrata
-- [2026-12-10] Salud mental y telemedicina: el modelo que busca achicar la brecha en Argentina — Diario El Tiempo de Azul (+1 medios más)
 - [2026-12-10] CAPS I de Brasilândia promove confraternização de fim de ano no Balneário de Panorama. - Prefeitura Municipal de Brasilândia — MS
 - [2026-12-11] La polémica teoría que enciende a los MIR: "Los médicos son mansos gracias a la residencia" — Redacción Médica - Home
+- [2026-12-11] Salud mental y telemedicina: el modelo que busca achicar la brecha en Argentina — El Ancasti (+1 medios más)
 - [2026-12-11] Matriciamento em Saúde Mental qualifica profissionais da Saúde e amplia atendimento na rede municipal — Prefeitura de Araras
 - [2026-12-11] Ex-jogador Fredy Guarín relata alcoolismo e pede cuidado com a saúde mental — Diário de São Paulo
+- [2026-12-11] Servidores participam de palestra sobre síndrome de Burnout e saúde mental no trabalho — Mogi Mirim/SP
+- [2026-12-12] Salud mental en Entre Ríos. Frente a la crisis, organización y lucha colectiva — Periodismo de Izquierda
+- [2026-12-12] Arte e inclusão: “Loucurarte” promove integração entre usuários dos serviços de saúde mental — Prefeitura Municipal do Natal
+- [2026-12-12] Seven-Country Review Finds Gaps Between Adolescent Mental Health Policy and Action — Bioengineer.org
 - [2026-12-09] Saúde Mental de Barra Mansa promove a 1ª Mostra de Talentos e Afetos da Região Leste — barramansa.rj.gov.br
 - [2026-12-09] Radio 5 organiza las IV Jornadas de Salud Mental — RTVE.es
 - [2026-12-09] MinC participa de webinário sobre arte, cultura e saúde mental nesta segunda-feira (14) — Ministério da Cultura — www.gov.br
@@ -218,12 +194,12 @@
 - [2026-12-11] Amgen abre inscrições para apoio a projetos de associações de pacientes — Medicina S/A
 
 ## Estado de los feeds (hoy)
-- 01 ESPAÑA · Redacción Médica - Home · leídos 30 · nuevos 2 · ok
+- 01 ESPAÑA · Redacción Médica - Home · leídos 30 · nuevos 1 · ok
 - 01 ESPAÑA · https://www.consalud.es/rss · leídos 20 · nuevos 0 · ok
 - 01 ESPAÑA · Gaceta Médica · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · infosalus.com · leídos 10 · nuevos 1 · ok
-- 01 ESPAÑA · El Referente · leídos 10 · nuevos 1 · ok
-- 01 ESPAÑA · DiarioMedico - Plataforma de profesionales sanitarios · leídos 10 · nuevos 1 · ok
+- 01 ESPAÑA · El Referente · leídos 10 · nuevos 0 · ok
+- 01 ESPAÑA · DiarioMedico - Plataforma de profesionales sanitarios · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · Agencia Española de Medicamentos y Productos Sanitarios · leídos 30 · nuevos 0 · ok
 - 02 LATAM · https://www.contxto.com/en/feed/ · leídos 100 · nuevos 0 · ok
 - 02 LATAM · LatamList · leídos 10 · nuevos 0 · ok
@@ -232,20 +208,20 @@
 - 02 LATAM · iProUp.com - Últimas noticias sobre economía digital, c · leídos 6 · nuevos 0 · ok
 - 03 BRASIL · Saúde Business · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · https://futurodasaude.com.br/feed/ · leídos 0 · nuevos 0 · ERROR HTTPError
-- 03 BRASIL · Medicina S/A · leídos 10 · nuevos 1 · ok
+- 03 BRASIL · Medicina S/A · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Startups · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Startupi · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Brazil Journal - Latest news · leídos 15 · nuevos 0 · ok
-- 03 BRASIL · Conselho Federal de Psicologia · leídos 10 · nuevos 1 · ok
+- 03 BRASIL · Conselho Federal de Psicologia · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Portal Médico · leídos 1 · nuevos 0 · ok
 - 04 GLOBAL  · Fierce Healthcare · leídos 25 · nuevos 0 · ok
 - 05 GOOGLE  · Google News · ES deals · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES regulación · leídos 100 · nuevos 4 · ok
-- 05 GOOGLE  · Google News · MX / LATAM · leídos 100 · nuevos 2 · ok
+- 05 GOOGLE  · Google News · ES regulación · leídos 100 · nuevos 1 · ok
+- 05 GOOGLE  · Google News · MX / LATAM · leídos 100 · nuevos 0 · ok
 - 05 GOOGLE  · Google News · BR deals · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · BR regulación · leídos 100 · nuevos 7 · ok
+- 05 GOOGLE  · Google News · BR regulación · leídos 100 · nuevos 2 · ok
 - 05 GOOGLE  · Google News · PT Portugal · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES deals (edición US, hl=en) · leídos 35 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · ES deals (edición US, hl=en) · leídos 30 · nuevos 0 · ok
 - 05 GOOGLE  · Google News · ES regulación (edición US, hl=en) · leídos 50 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · EN sobre nuestros mercados · leídos 100 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · EN sobre nuestros mercados · leídos 100 · nuevos 1 · ok
 - 05 GOOGLE  · Google News · BR ANVISA (sustituye al feed de gov.br, q · leídos 79 · nuevos 1 · ok
