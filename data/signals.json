@@ -1,5 +1,128 @@
 [
  {
+  "id": "9f513b1f8e6d",
+  "fecha": "2026-12-13",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "Del sillón del dentista al móvil: la terapia digital contra el bruxismo es un complemento con un examen pendiente",
+  "resumen": "un odontologo y un cirujano maxilofacial cuentan a redaccion medica como la posibilidad de realizar tratamientos en casa contra el bruxismo y los trastornos temporomandibulares complementa la consulta y favorece el avance de los pacientes en febrero se realizara un estudio clinico para ver los resultados de esta nueva via y ademas: dos investigadoras de la universidad europea lideran la produccion",
+  "url": "https://www.redaccionmedica.com/profesionales/medicina/20261213/del-sillon-del-dentista-al-movil-la-terapia-digital-contra-el-bruxismo-es-un-complemento-con-examen-pendiente/368101_0.html",
+  "clave": "bruxismo complemento dentista digital examen movil pendiente sillon",
+  "capturado": "2026-12-13",
+  "puntos": 6,
+  "prioridad": "A",
+  "categoria_auto": "research",
+  "topic": [
+   "terapia digital"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "1e93139c0713",
+  "fecha": "2026-12-13",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "La salud mental tras estudiar Medicina: \"Te sientes perdido y no sabes por dónde tirar\"",
+  "resumen": "los estudiantes de la titulacion facultativa inciden en la necesidad de reforzar las lineas de ayuda para su proteccion de trastornos como la ansiedad o la depresion. el alumnado apuesta por la modificacion de los planes de estudios para favorecer su salud mental. y ademas: los estudiantes de medicina apoyan la delimitacion de la ia en el grado: \"perdemos capacidades cognitivas con estas herramien",
+  "url": "https://www.redaccionmedica.com/formacion/estudiantes/20261213/la-salud-mental-tras-estudiar-medicina-te-sientes-perdido-no-sabes-por-donde-tirar/364733_0.html",
+  "clave": "donde estudiar medicina perdido sabes sientes tirar tras",
+  "capturado": "2026-12-13",
+  "puntos": 6,
+  "prioridad": "A",
+  "categoria_auto": "producto",
+  "topic": [
+   "salud mental",
+   "ansiedad",
+   "depres"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "6ab198a98398",
+  "fecha": "2026-12-13",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "Preparar al sanitario para el daño emocional y físico de una misión humanitaria: \"No vuelve la misma persona\"",
+  "resumen": "rebeca justo, enfermera de emergencias extrahospitalarias, ha participado en misiones humanitarias en marruecos, nigeria, mozambique y jamaica. propone preparacion emocional, conocimiento del contexto de destino y seguimiento fisico y psicologico tras el regreso a espana. y ademas: la violencia contra profesionales sanitarios se agudiza en zonas de guerra: \"hay una impunidad rampante\"",
+  "url": "https://www.redaccionmedica.com/profesionales/enfermeria/20261213/preparar-al-sanitario-para-el-dano-emocional-fisico-de-una-mision-humanitaria-no-vuelve-la-misma-persona/367885_0.html",
+  "clave": "dano emocional fisico humanitaria mision misma persona preparar",
+  "capturado": "2026-12-13",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "0a9dde3ea875",
+  "fecha": "2026-12-13",
+  "carpeta": "01 ESPAÑA",
+  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "titulo": "'Pequeña gran revolución' en el tratamiento farmacológico de la esquizofrenia",
+  "resumen": "psiquiatria raquelserrano mantener eficacia sin complicaciones el tratamiento farmacologico de la esquizofrenia vive 'una pequena revolucion, segun daniel guinart , investigador de referencia y experto de la sociedad espanola de psiquiatria y salud mental (sepsm) . por primera vez en decadas, la administracion de alimentos y medicamentos de estados unidos (fda) ha aprobado un farmaco sin actividad",
+  "url": "https://www.diariomedico.com/medicina/psiquiatria/pequena-gran-revolucion-tratamiento-farmacologico-esquizofrenia.html",
+  "clave": "esquizofrenia farmacologico gran pequena revolucion tratamiento",
+  "capturado": "2026-12-13",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental",
+   "psiquiatr",
+   "esquizofren"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "525c412653f8",
+  "fecha": "2026-12-13",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Diario El Argentino",
+  "titulo": "Reclamaron políticas de salud mental tras el suicidio de una docente entrerriana",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd2lhcmY3dm1PY2pkQzFHano2V2lXZTdEX1dxb2F4Qmx0NHhfdzJRUFR4SS0yV0FWbWNlTzZrcG0wWWprd1RnTllOTWNEb1FMV2VxM0hjNU9saHFLUkhFbmlLbWVmN1YzcE1RMjJ1djEtZmVyVXIyaE16S3JMb0pFeG50X2JZNXFHUlVCQ3ZERklPVl9zcnZJUHBWMC1DNlhwUHJtdjFodUNTaUMx0gGkAUFVX3lxTE9VRG1QV1hxYU94SENvcC1XVG5OeG1RM2l3Y1RmVGNmZ3hxMkF1czJsNHFLMUtheWxmdlRzTEkyTTI0NnVUR0dMdEU0ZWdacVdUSkg2aWZOb1JSQ3ZqaFdXX29XSFgyaWJEUVZ1RGlPUlg5M0ZmX1VHUzE5ZnFiempZNUt2ZlViTFZGVW15MUtXS1FmNE1hM2ZCeTBUdlhRQUkzYjM3?oc=5",
+  "clave": "docente entrerriana politicas reclamaron suicidio tras",
+  "capturado": "2026-12-13",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental",
+   "suicid"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "2eedadef3b72",
+  "fecha": "2026-12-13",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "Quince minutos de mindfulness: la app con 'sello médico' que reduce un 30% la ansiedad entre los MIR",
+  "resumen": "siete sesiones de audio de 15 minutos consiguieron reducir el agotamiento emocional de los enfermeros un 28 % y el cinismo un 27 % tambien se registraron cambios en la ansiedad, la depresion o el agotamiento y ademas : andrea, la medica que deja su contrato en cardiologia por burnout: \"estaba perdiendo la ilusion\"",
+  "url": "https://www.redaccionmedica.com/innovacion/sanidad-digital/20261213/quince-minutos-de-mindfulness-la-app-con-sello-medico-que-reduce-un-ansiedad-entre-los-mir/368227_0.html",
+  "clave": "ansiedad medico mindfulness minutos quince reduce sello",
+  "capturado": "2026-12-13",
+  "puntos": -1,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "ansiedad",
+   "depres",
+   "burnout"
+  ],
+  "ruido": [
+   "mindfulness"
+  ]
+ },
+ {
   "id": "789e15810e02",
   "fecha": "2026-12-12",
   "carpeta": "01 ESPAÑA",
@@ -24165,6 +24288,25 @@
   "ruido": []
  },
  {
+  "id": "38cf9ed372ec",
+  "fecha": "2026-10-15",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES deals",
+  "medio": "Observatorio Inmobiliario",
+  "titulo": "Healthcare Activos compra dos clínicas de salud mental en Alemania",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVFFWbnllSHRfb2hNZHBBVWhoX21oT05LLVYxOVZPdW11cTBRQ0JPY0pLbXNyQzhDblQ5Vk1sb01YUWhXNkdCTERVYlAzZE5MMHhRSUZrSl9CTzBRRDlYN3Y5dV8xWmMtWEdTMmV1WWJEeWJOZy1SWDR1SnBjWWVBVHU0WWIwaTlUZVMwQWExVVdGUmhxNmhzOGdhT1ZId1liTG1EamwxRUtHejdVZ0VLZm9GMlhnaV82RUc1SEotbWliVEp1VTN5dHhMRmZXdHFJ?oc=5",
+  "clave": "activos alemania clinicas compra healthcare",
+  "capturado": "2026-12-13",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "996929451686",
   "fecha": "2026-10-14",
   "carpeta": "01 ESPAÑA",
@@ -38309,264 +38451,5 @@
    "ansiedade"
   ],
   "ruido": []
- },
- {
-  "id": "08f0223c6298",
-  "fecha": "2026-09-13",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "Ni presencial ni por teléfono: la vía más eficaz para tratar la salud mental es por videollamada",
-  "resumen": "un macroestudio en jama network open con 800.000 pacientes revela que las videoconsultas reducen los ingresos psiquiatricos frente a la atencion presencial la psicologia y la sanidad aterrizan en el anteproyecto de ley de accesibilidad universal de madrid",
-  "url": "https://www.redaccionmedica.com/innovacion/avances/20260913/ni-presencial-ni-por-telefono-la-via-mas-eficaz-para-tratar-salud-mental-es-videollamada/350456_0.html",
-  "clave": "eficaz presencial telefono tratar videollamada",
-  "capturado": "2026-09-14",
-  "puntos": 9,
-  "prioridad": "A",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental",
-   "psicolog",
-   "psiquiatr"
-  ],
-  "ruido": []
- },
- {
-  "id": "63a2b0332f4b",
-  "fecha": "2026-09-13",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Portal O Dia",
-  "titulo": "Lei quer promover saúde mental e prevenir suicídio entre profissionais da segurança no PI",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPM25Sb1ZlcEJPVVhrejVGQUpybUxHaTdrejFZNFc2MlBDbTZrR1EzLUNPMkhHNVNZdnIwLUxPNmJ3bkptWDJKemdwWUZQcWhWZ3Z5X1JXSUdGQkVsUUR4RWY4SzZXaDAtcEVueW1hZ1RmZG9oMk80WFI0aFFZRHFibGdpLXRoaGtQZ0ticzV5Q2tJM1hYNkU4X3p3YnNYQmdBUy1wN2Z0V2hVdXFFWG5kb0NmX0hJcEpwNFFwNFhxd3NDcjg2bzBFRHRYNk9aVXd6d2wyWnlhV2hiWnFMQUFVZy1HUEtTQmZy0gHoAUFVX3lxTE8zblJvVmVwQk9VWGt6NUZBSnJtTEdpN2t6MVk0VzYyUENtNmtHUTMtQ08ySEc1U1l2cjAtTE82YnduSm1YMkp6Z3BZRlBxaFZndnlfUldJR0ZCRWxRRHhFZjhLNldoMC1wRW55bWFnVGZkb2gyTzRYUjRoUVlEcWJsZ2ktdGhoa1BnS2JzNXlDa0kzWFg2RThfendic1hCZ0FTLXA3ZnRXaFV1cUVYbmRvQ2ZfSElwSnA0UXA0WHF3c0NyODZvMEVEdFg2T1pVd3p3bDJaeWFXaGJacUxBQVVnLUdQS1NCZnI?oc=5",
-  "clave": "prevenir profissionais promover quer seguranca suicidio",
-  "capturado": "2026-09-14",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "2b4cdc7b3b68",
-  "fecha": "2026-09-13",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Portal O Dia",
-  "titulo": "Lei quer promover saúde mental e prevenir suicídio entre profissionais da segurança no PI",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWGt6WlEtOE82eHRpZHAtR1FYTGE4RWttUDM4UjRTSDFJMW56M0QxU1NtY0hzWElmTU90Z3VDZ0U0MFJxUUVFMHRycnJvVlF5QkFSNkN5WFBsNGdGMTFBQlc0bDBwdXRvY1VuekFsbVZRblBBbkNWX2ViRnNwM1lacE1oSjRnWW56MW01SE90VHVIN2ZFNEtVRi01bVE4TDlfTUZCUEhjS0FHZ3JGZXotVlhrX2Z3dkJyS2ZxaS1haUZaY2dnNVM3TjA5aEdRVGlHeHc?oc=5",
-  "clave": "prevenir profissionais promover quer seguranca suicidio",
-  "capturado": "2026-09-15",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "e6c0a8ba2690",
-  "fecha": "2026-09-13",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Portal O Dia",
-  "titulo": "Lei quer promover saúde mental e prevenir suicídio entre profissionais da segurança no PI",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQejhqWm1CVDhQMmNoY0tIaXd2Ym9IOGNwQU5FS3NpZllKaVdSY0Y2cG80aEZ6VjZVYmR2VTI3M2VDaHZ4WlF3RjI5WlRjLU5LdlRBWGZFTGZMYjBCZk5CaGt3TGJfb090MHZzLUpPR2FQbnlLQTRUNE1SUkFXcGRRZkZxcUV2SWlYQWt3S0tSMm5UaHlvYUhDZlQwbHVMU09vOWZHMnhuYnU1UmQtb3Zja0VCOVMtWVlDZkJpaWtQcDg0R3BieUE1VlJJdUY5RVMzdXQyWWpB0gHbAUFVX3lxTFByaHhjSW1UM0tnWHFmNnExdkhEa3NtclFIbFpPZ2RKLVhTcmQ3RTkyZTZhQUs2V05ESldCQmdVUFVWX2lFV1F3d2JFTVFaNGptWUlnWGp1YkRCR2xaUEtWOGZkY1dWUEhhTmlzaG5xSVk1eE00ZThhLUR4cjNkc3NPNGljQTNRcFJJMGdaa2dIX2RpbHhfUUdMaExIQ0MyN2RBYjV6dW1JRGwwOFJxcTY1RnJtZUtNMjk1QjkyZGRrVkpMU1hXR0xaalZPXzlhNzRuU2lsc0RIQjRFZw?oc=5",
-  "clave": "prevenir profissionais promover quer seguranca suicidio",
-  "capturado": "2026-09-27",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "071db82e06ba",
-  "fecha": "2026-09-13",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Mirón de Soria",
-  "titulo": "Sanidad prepara nuevo sistema de vigilancia de salud mental con Registro Estatal del Suicidio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRXN1UmRpaVI3LVdHRjRfT0drbUE3UHBKekVtNzNHa0ZnU25qT0Q3TEwtcy1Qb3ZyQVNSYW1DRllseFNyWTVpZjByNkJTbHdIaU5xTGVRWnV6MGJIdEFCLTZsMEhLMWY0U29fMHpvNmo3bXdkWFpCYmcxVy1GM1FaaXZCZkQtYWtXcUZ4aVRMWW5CcU1xbzIzN0hrTUwzbEZLazZCVUNFNGgyaTdicFhoMU5mWG9NNHg0R0MtRTVRaFlwanp0QXNrcVYydmxOMnIyR0lQajdVemrSAdgBQVVfeXFMUEVzdVJkaWlSNy1XR0Y0X09Ha21BN1BwSnpFbTczR2tGZ1Nuak9EN0xMLXMtUG92ckFTUmFtQ0ZZbHhTclk1aWYwcjZCU2x3SGlOcUxlUVp1ejBiSHRBQi02bDBISzFmNFNvXzB6bzZqN213ZFhaQmJnMVctRjNRWml2QmZELWFrV3FGeGlUTFluQnFNcW8yMzdIa01MM2xGS2s2QlVDRTRoMmk3YnBYaDFOZlhvTTR4NEdDLUU1UWhZcGp6dEFza3FWMnZsTjJyMkdJUGo3VXpq?oc=5",
-  "clave": "estatal nuevo prepara registro sanidad sistema suicidio vigilancia",
-  "capturado": "2026-09-13",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "d85338d9940f",
-  "fecha": "2026-09-13",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Mirón de Soria",
-  "titulo": "Sanidad prepara nuevo sistema de vigilancia de salud mental con Registro Estatal del Suicidio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSXFnbmwya0lDRDZOMHJDdDdOblVYVWJ1clFLXzkwSS1HclNzeDk0REtTNEFyRzZLME8xbDVDajJDLThzdTRBMXNYUFByeGdxaFM5Z251XzF5ZV9XQ2QwaF9DYk90NThPLVVxNnRJSW5XOUtuX3ZWYk1CT2UwSzhQbllxRGpsUDNMRF81NHdNWko1andtNEtkeGIzQ2RkMUdoOWk0NnRRRk5wVXRNTUFTeFdPYmpKZV95RDZieXZQMjg0NDg5SnJwZDlIeS16enJEZjY40gHYAUFVX3lxTFBFc3VSZGlpUjctV0dGNF9PR2ttQTdQcEp6RW03M0drRmdTbmpPRDdMTC1zLVBvdnJBU1JhbUNGWWx4U3JZNWlmMHI2QlNsd0hpTnFMZVFadXowYkh0QUItNmwwSEsxZjRTb18wem82ajdtd2RYWkJiZzFXLUYzUVppdkJmRC1ha1dxRnhpVExZbkJxTXFvMjM3SGtNTDNsRktrNkJVQ0U0aDJpN2JwWGgxTmZYb000eDRHQy1FNVFoWXBqenRBc2txVjJ2bE4ycjJHSVBqN1V6ag?oc=5",
-  "clave": "estatal nuevo prepara registro sanidad sistema suicidio vigilancia",
-  "capturado": "2026-10-09",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "9f25c0449b96",
-  "fecha": "2026-09-13",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Mirón de Soria",
-  "titulo": "Sanidad prepara nuevo sistema de vigilancia de salud mental con Registro Estatal del Suicidio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSXFnbmwya0lDRDZOMHJDdDdOblVYVWJ1clFLXzkwSS1HclNzeDk0REtTNEFyRzZLME8xbDVDajJDLThzdTRBMXNYUFByeGdxaFM5Z251XzF5ZV9XQ2QwaF9DYk90NThPLVVxNnRJSW5XOUtuX3ZWYk1CT2UwSzhQbllxRGpsUDNMRF81NHdNWko1andtNEtkeGIzQ2RkMUdoOWk0NnRRRk5wVXRNTUFTeFdPYmpKZV95RDZieXZQMjg0NDg5SnJwZDlIeS16enJEZjY4?oc=5",
-  "clave": "estatal nuevo prepara registro sanidad sistema suicidio vigilancia",
-  "capturado": "2026-11-24",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "51960268dfc5",
-  "fecha": "2026-09-13",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "LA17",
-  "titulo": "La prevención del suicidio aguarda por la aplicación plena de la ley que es asignatura pendiente",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGZ4WTZjV01hNmlLMTFncENHR29NWDhBdjVidy1ubnJZM3NXZXFKbFBtdm93VkQ5SDF5cmRTa2lmSGhROGZjS3phajZqT2dfTHRRMDlpTDFRb2xfS3VhYUl4Y3RGSGc2ZkJrVkZvbFhUQlVIRGlLd0xTSzFRSEtINHUxYjU0czlFUkxhQVVRQ0FTYk5EbEg2NW1aeDNfZ3prQWFiSVZ3QXpDWGZoZlVqYzM2WHVFM1ZoeklwSjNHUWQ1NS1zQmVhUTZ3?oc=5",
-  "clave": "aguarda aplicacion asignatura pendiente plena prevencion suicidio",
-  "capturado": "2026-09-14",
-  "puntos": 1,
-  "prioridad": "C",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": [
-   "que es "
-  ]
- },
- {
-  "id": "3de9fa9f3215",
-  "fecha": "2026-09-13",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Las Provincias",
-  "titulo": "Los problemas de salud mental llegan a máximos desde la dana",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR2M4Z0ZIalRONEd5ZVp6RGVSWTBGcHlVM2ZMN0VtMDBRQ2k4ZEdjbnFuSHRNanRBTnI5YWE1ODZGZ0xzTzQyZEVqelZ0SjNWYV8wa1JPWEF3UjJSckNSbG9jV2J2cTY3M1B5bEh5aU5XZW5uMHZKOG4wYkR1ZVQ4bzZIX2JxTGtRYjRmUnRSelk1NWRGTGtjeV9hVURfSk4xQzhCcVBGY9IBrAFBVV95cUxOenZrdWpVanVRM3J5cE9WNXBVZDJobWZhSkJOZHVRaG1ucmlLV2pmb2lQM2U5eWpmdjRsZG1CbW5KYmxGckI2bHp2SUg0d2VETmNwN09PUEdnd1RueUs1UVNTU2VPWkdtYnRjem80aWl1ZnJKTVRoOWtFY2V0LUxIMWF6bEVxNkNfTEtUdmRXc1drOEY4T1VPdHNYcVBiaFR1RFk2Q1RGaWJvVW14?oc=5",
-  "clave": "dana llegan maximos problemas",
-  "capturado": "2026-09-14",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "a838effecbab",
-  "fecha": "2026-09-13",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR deals",
-  "medio": "facebook.com",
-  "titulo": "A saúde mental comunitária é uma mudança de paradigma que exige investimento, estabilidade das equipas, recursos materiais adequados e verdadeira interdisciplinaridade.",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdFpxOXprZzlzajVMR18tbkV5bGg5Y0Iwb25BWWZ6aFIzMXdhandQeHpDX25TSFZkVVpCRjdfdzhyRzdWNU5ibFB6TmxPV2NXTVpPUlV5NDBTZWRhSlM1LWIzTGltTGE3ZGhZeGQwblFUWHRpMkxIcGdQRlJLMTR0MW5NTV9tRmRVeGtFMUlraWgtcFNhODNjMlpMczZYU09LS3U2VG45cEdYNWw3ell1MXh6anFSMVRsOEhEblVpU3RRVzJoTkZPcDBHM0J3aWwwc2NvNUFXQkVLSEdoTVNId25hX2hrVW1IUk8zdVlxa1E4N25HZi13bTdB?oc=5",
-  "clave": "adequados comunitaria equipas estabilidade exige interdisciplinaridade investimento materiais",
-  "capturado": "2026-09-15",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "3eb621968a0c",
-  "fecha": "2026-09-13",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación (edición US, hl=en)",
-  "medio": "The Conversation",
-  "titulo": "¿Tienen base científica las recientes medidas impuestas a Meta para proteger la salud mental de los menores?",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT3h5OTRlazdtSUJhRElHaC0ydTRoZHVYMm9NRWZ4LTVhWENyOWp2VlJ0bXZVNTlYU2RkVzRtQ01xTDhLSm9KWUU5eXRDYzZUM0xHNFhWV3EzU1RFbWRKMVVsNVZFazFHN0hIbDlxU0Z0TXVOT0RMLTUzdmZIWGhSeGR4RGU3SG5nVXhNWTg3TGtYYmxNaV9XT0RKUzJOd3hNUGhiTjN5ZF9NS3g2WXZnTWtPX0JKa3lkT2lDSld1ZUZTT3NIcjFoTUFJbDVCMkhta0pVR2pRSTA?oc=5",
-  "clave": "base cientifica impuestas medidas menores meta proteger recientes",
-  "capturado": "2026-09-24",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "24b5b4b714c7",
-  "fecha": "2026-09-13",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · EN sobre nuestros mercados",
-  "medio": "Grants and Resources for Sustainability",
-  "titulo": "Call for Mental Health, Psychosocial Support and Child-Friendly Spaces Initiative (Mexico) - fundsforNGOs",
-  "resumen": "call for mental health, psychosocial support and child-friendly spaces initiative (mexico) fundsforngos - grants and resources for sustainability",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNzJMa05fcmZhLVlfRTZxMV9DRkJUdTRmWll1YzJTTHljN3FpZzdRd1c4QXdSb2VWOWRGQmQtaVkyT292UlpFcXpuU245QjFYN2k3WmxyMlBTNWhsdmJPc3JCYlFCTW9aekd5YjBQbl9nZlBJSzdOWi1IZ2RDbThFajB2Y0JBcVVpTTZuc05NY0ZTbzhhRTgzdHVuNzMwSGsxLTNrbGt0dkhRZlk4T0xWRGZaanYtTTlYQXZ1UEhfWDNKQlZwVTNYN3I2SkZEZ3MxcUd6eXlKTkVfcjQ00gHiAUFVX3lxTE1lbzJCdGVvYVpwNDVMdTlpTEJPcVB3NWhIcEdoV0xmSkFGYVd3WWw5WTFvYVNpSm5zenVab1h6M0hQb19nSHBTcmhfZGJOdnREQUZDd3pCeVBsVjZQLUtmdWgzZjFaN0JWUnlsOGpqc2xIc21odmxiNlZESW9JcVJMZlQ1MUUxYUE5UHp1RHJtV1ZWRXVtbkpITzF4TzBjMGszZWZyRHh5MXpIRDRDdkVLVDNyRjRuX2d4RklGcXU3UFQ1aHNIc2liemZMOF9GTDk0LTBTWmVkTlY2QkszOUNTRGc?oc=5",
-  "clave": "call child friendly initiative mexico psychosocial spaces support",
-  "capturado": "2026-11-27",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "mental health"
-  ],
-  "ruido": []
- },
- {
-  "id": "5de656c9f5ae",
-  "fecha": "2026-09-13",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "La Izquierda Diario",
-  "titulo": "Revista La Ventana en la Feria del Libro: arte, palabra y salud mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMEx2ejNPZWdZQURTcjdrejJFU2VRUENGZDVBOG80NmhJcHhrOG1raHZRajRzQ29lUWlKLURIdlpYV0UwSXE1dmllR0tKUklzczE4SllrRjdVTjJ0NGhaOFZOOTFUOUg4Z2Q1M3hpUURPTWlNNS1HeWllV0JzWU9KUFJwak1lRzhmZDc0YnJ2c0FRWjRNY21SZFlBN0Y1S19CaFhac9IBrAFBVV95cUxNN19ZRTAyejFmOTREanFrSGRGdEdKblptZmQ3bFhuTkhBMDF3VGFrSEhGSGlDbDgydzg5aE1wN2J3V2VWeXE2SVhsZUpVS3RSbFMybVZ1bHFja0hxcmpiWFZ0azhnNHNaYndLbHRRTFoySWduVXVPZXJrLVZWeHRyY1hISHRjVEVUME45ei1GNzQ5VmxQZlpGOGRYa2VCYnc4MDNaQm90amJ6WUhU?oc=5",
-  "clave": "arte feria libro palabra revista ventana",
-  "capturado": "2026-09-14",
-  "puntos": -3,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": [
-   "libro"
-  ]
  }
 ]
