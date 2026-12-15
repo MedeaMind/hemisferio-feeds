@@ -1,24 +1,23 @@
-# Hemisferio — señales 2026-12-05 → 2026-12-13
-103 ítems con tema salud mental de 1205 leídos · 101 historias únicas · A=15 B=34 C=52
+# Hemisferio — señales 2026-12-07 → 2026-12-15
+96 ítems con tema salud mental de 1207 leídos · 95 historias únicas · A=12 B=34 C=49
 
 ## PRIORIDAD A — hechos con datos (leer artículo completo)
-- [2026-12-05] [05] **Joelson Silva encerra 2026 com novas leis, pautas de saúde mental e balanço de parceria com Dudu Alfaia** — Portal Flagrante (+1 medios más) · cat≈partnership · 8 pts
-  https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUTFRVHRfLXlNWHZWdzctZlZENGg1SHVMdHRmc0xtdjB6TXJZWC1OcjFSdVRyWkdFdTIzTU5OOTBPeWdQNzJURndVSVR4ak85dmRWMHM5N29TUmxCM09YWUxPZHVqSWNMTENEWGFZcUJUUlVWU004Ql9qc1ZsNGhaZll3Slc5eWhNeEE3RVZ0Wl9fRld6X2pORUpHMW9pdzlXZmo2NjJTY0lCVVpfaGl3NUxhLW00c29sbDhrUFh1Ul9iclRkX2IxZzRKQkJjdW5BZEI0YVVBbnR1cS0yTXFGbnBYeERqRkdrQ0N6V253?oc=5
+- [2026-12-14] [05] **As pessoas estão adoecendo no trabalho — e o governo resolveu regulamentar. 
+
+No DeFrente com Decio Pompêo, o psicólogo Daniel Gil Gomes explicou a NR-1, a norma que trata das questões psicossociais nas empresas, depois que os afastamentos por adoecimento passaram a pesar no INSS. 
+
+Na sua empresa, alguém cuida da saúde mental da equipe? Comenta aqui 👇 
+
+#Guarulhos #SaúdeMental #NR1 #Trabalho #DeFrente G7News** — Facebook · cat≈empleador_aseguradora · 9 pts
+  as pessoas estao adoecendo no trabalho — e o governo resolveu regulamentar. no defrente com decio pompeo, o psicologo daniel gil gomes explicou a nr-1, a norma que trata das questoes psicossociais nas empresas, depois qu
+  https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMGgzcjB6RHpIdG40b3E3QzJMMTZ6dUpNZHZ5bzROSjZNQlpPX1ZkUkhIQVJkeS1uYzVaZzJhZUwzYWcxNFBHeTdkWFhKRDdydVEtR3k3S0dtWk9fUnZPX2ZuZzQ1MGpZR3lwb0piRTA1eEV3MnZpcVZYMUphSjRoMTJNQjgzZmdBOFA0MTZQRXlCN1hwSW4td09UeFBGc2JnVkRtcXRrUV8wSXJfMm5JYTdHcFBfNFpkNjlwdm16cnhqSHFTOVBsZDRTd1loUHlXZ2Jsb18zLTZlM01RX2c?oc=5
 - [2026-12-07] [02] **El farmaco que mejora la supervivencia en cáncer gástrico avanzado en un 30%** — Saludiario · cat≈research · 8 pts
   el tratamiento del cancer gastrico avanzado suma una nueva alternativa terapeutica con resultados favorables en supervivencia. se trata de trastuzumab deruxtecan, un medicamento desarrollado por daiichi sankyo y astrazen
   https://www.saludiario.com/el-farmaco-que-mejora-la-supervivencia-en-cancer-gastrico-avanzado-en-un-30/
 - [2026-12-08] [05] **El Hospital Universitario San Agustín mejora sus instalaciones de Salud Mental con una inversión de 70.400 euros** — El Búscolu · cat≈sistema_publico · 8 pts
   https://news.google.com/rss/articles/CBMi_wFBVV95cUxObFNIdFJxRVFIMGthODdndHNiV1Nqai1OZ2Z3cDRUZTRmbmQ2N1B1UmlIWXBsOGNwSkxMMkFBbjZrZXl2c3hraGhXRUtid016MXNzZmZwZ29wN3VVd2lRNXJ4THkzZkN1ekM4VjVDcHc0VXIyOXFuQ2hDSlk1RXRKZmdLR1J3bURJSFd2MEhoR24xVzNMNndpVkhQLUhKWUJCY3BDSjF1UUZYX2FtWmFyaU44YmdaM0lBM3VSS2RzQnZHczRSNVBpaDhzOC1wcU5UZlBFbWtkRFROQTdFUnRsaGJ3dzFYWWpmVnBPTHZNcGNSaHRYY21vNFExTzFkbWc?oc=5
-- [2026-12-05] [05] **La sanidad privada concentra el 86% de las consultas ambulatorias de psiquiatría en España** — El Mundo · cat≈research · 7 pts
-  https://news.google.com/rss/articles/CBMieEFVX3lxTE5rUUg4M0QwLXM2ZENNY2pCOWhHdWlkUkdnNDR4TmxyNEI4NlVTT3c0bHFOSWtESlE4bUtRYnJtMThrS2lNSDBEelRLVmR4Q1FqX3hhOE56azAtMjYtRnFOWkxrZTJaVWg5WG9GNXhVckc2ek9lc1hRedIBeEFVX3lxTE95NDlWMmhSUmRzS05JSmItaC1QbHA5M2dKUXJqejhNX1F3aEJuXzRieHRVOWQ1RUVLOEpZTHo5NDN5UkF3bDZFMFFTYTVuN25PbnZOalZXOU12bEgzS1BwOHZva2pScTVpRVZSUTVyVTZyc01mZVlQZg?oc=5
 - [2026-12-10] [05] **Notícias - Câmara JF aprova - SAMU para atendimentos em saúde mental** — Câmara Municipal de Juiz de Fora · cat≈regulacion · 7 pts
   https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYUhEMTdQWlFlaXplcGxYM3dqenc0RWZsUGQwXzBwT3ZVT25MQlpqNnNsQk91cU9HcnNxWXVha3BJb2ZmTjI0YmhuTHg2YTJmSVRzWXgwVkt3bXNVT3U4OVNOUFM4WTVNMEtmNXg4QjVaUWR2NmNxVTRldkZUaER4dC1heV9KMXYxeEdtekdkMzN0d3BGUlVfQlFvbk1UVWstX3lBekdqS2cxbXBaZjdOdVlJLTU4SkxnV3JV?oc=5
-- [2026-12-05] [01] **Primaria asume nuevas competencias en violencia digital: "Necesitamos protocolos específicos de derivación"** — Redacción Médica - Home · cat≈regulacion · 6 pts
-  los medicos de familia advierten de la falta de herramientas y reclaman mas tiempo y recursos para identificar y atender a las victimas ansiedad, depresion, cefaleas y problemas de concentracion pueden ser algunas de las
-  https://www.redaccionmedica.com/profesionales/medicina/20261205/primaria-asume-nuevas-competencias-en-violencia-digital-necesitamos-protocolos-especificos-de-derivacion/366765_0.html
-- [2026-12-05] [01] **Murcia aprueba 962 plazas para reforzar la plantilla de su servicio de salud** — Redacción Médica - Home · cat≈regulacion · 6 pts
-  la oferta de empleo publico del servicio murciano de salud contempla 772 plazas de acceso libre y 190 de promocion interna, con especial protagonismo de medicina de familia, enfermeria y salud mental la promocion interna
-  https://www.redaccionmedica.com/autonomias/20261205/murcia-aprueba-plazas-para-reforzar-la-plantilla-de-su-servicio-salud/367815_0.html
 - [2026-12-07] [01] **Frente común de Pediatría y Psicología contra el abuso en redes y 'lupa' a plataformas: "Deben retirar el contenido y bloquear a los agresores"** — Redacción Médica - Home · cat≈producto · 6 pts
   tras el escandalo de los abusos sexuales en tiktok, expertas en psicologia y pediatria analizan en redaccion medica como detectar y abordar esta amenaza desde las consultas
   https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261207/frente-comun-de-pediatria-psicologia-contra-el-abuso-en-redes-lupa-plataformas-deben-retirar-contenido-bloquear-los-agresores/366017_0.html
@@ -42,14 +41,6 @@
   https://www.redaccionmedica.com/formacion/estudiantes/20261213/la-salud-mental-tras-estudiar-medicina-te-sientes-perdido-no-sabes-por-donde-tirar/364733_0.html
 
 ## PRIORIDAD B — contexto útil
-- [2026-12-05] [04] **<a href="https://www.fiercehealthcare.com/regulatory/cbo-analyzes-potential-impact-savings-hospital-price-caps" hreflang="en">CBO analyzes potential impact, savings from hospital price caps</a>** — Fierce Healthcare · cat≈research · 5 pts
-  a recent report from the congressional budget office examines policy changes to lower costs in commercial plans—and payers are leaning in.
-  https://www.fiercehealthcare.com/regulatory/cbo-analyzes-potential-impact-savings-hospital-price-caps
-- [2026-12-06] [01] **¿El sueño limpia igual el cerebro a los 20 que a los 70? Una "vía de investigación prometedora" en busca de la respuesta** — Redacción Médica - Home · cat≈research · 5 pts
-  un trabajo del mit detecta oscilaciones de liquido cefalorraquideo mas debiles en mayores sanos y las liga a dos mecanismos en los jovenes el lcr sube al dormir, pero en los mayores el aumento no es significativo y adema
-  https://www.redaccionmedica.com/innovacion/avances/20261206/el-sueno-limpia-igual-el-cerebro-los-que-una-via-de-investigacion-prometedora-en-busca-la-respuesta/367360_0.html
-- [2026-12-06] [05] **NR-1 entra em vigor nesta terça-feira; entenda o que muda** — Migalhas · cat≈empleador_aseguradora · 5 pts
-  https://news.google.com/rss/articles/CBMioAFBVV95cUxQdW5ZVEhkZXBmYkFYamxFWk1IaHlody1SWlNpT0ZrVlUtYVZGZ0FyX3hTc2ZXcUl6VGFPNm5iRm5iU2hER1FzNm0wM2RwaDdKWW42TnA0OElodzJ4NXAxNG5DSlc3Q3d1eVl1WlMyUXJtYV9IbVFiSW91czlYTjFDbHI4TXYxNGJGeU9QajV0Q0JGdEc5bDJNdEM0UXRqbTJf?oc=5
 - [2026-12-07] [01] **Bellvitge avanza en el ensayo CAR-T para la miastenia gravis: buena tolerancia, a la espera de eficacia** — Redacción Médica - Home · cat≈mercado · 5 pts
   el hospital catalan es el unico representante espanol en este proyecto internacional en el que tambien participan polonia e italia el especialista carles casasnovas avanza que podria aplicarse a los pacientes mas graves,
   https://www.redaccionmedica.com/autonomias/catalunya/20261207/bellvitge-avanza-en-el-ensayo-car-t-para-la-miastenia-gravis-buena-tolerancia-espera-de-eficacia/367415_0.html
@@ -74,8 +65,6 @@
   https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb0lpLThaYkI2VTFUWG95M0ZPbk5JQTAtcjBpMVdpaUx2bTRBMUhEVjdNUmwyUXlGM1pXcFlacWlIRUltTFZTekNReDJYSkEyWDFFWHZBc1hCNjA2ejdBb1Etd2JRSFRnWmxQb2MwY1B6MnJvdWlIb0lMX2lHVVQzMEJ0VEttNk4wYk9ybzVwdWRqQ3hzUFZIdmliTjNNb3AyLUhUZVgwYXRwWlN5VmhIN2tLaHo0S0JlbnNzMXpEb25ZME1YYlNRSTVLWlVHSzBrcGc?oc=5
 - [2026-12-11] [05] **Grupo de Saúde Mental da UBS Paiol Grande encerra atividades de 2026 com reflexão sobre caminhos, escolhas e novos começos** — Prefeitura de Erechim · cat≈mercado · 5 pts
   https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdWFXRFI3OTYzQlVrb0hpOVZIYzVTekkzVDhZRjhxYzJDZ2RZQjFGbGtGN0RIbE1fRmlNNEViOFVoOHdNUk9YcFlwZkRqYVpPSk9OTjlhOENUcXNkUWNWRXN2NXRXRUUxNXRXeHVrU05GQWxLbklocUxYLTRRbllJaFBZc2tIVldSU0VobFpYaENwaDBQNmlYbVlkTWNKUi15VWxLZFhfUnNHeEkyUnNYZ29PVmR0SkNNMUhqQnNFM0JaS1FxNEZrVk1ZbWwxeXJUdEEzUTVEMGhhei1VT3pWeUVsaHpuOW1lTjVna1dFenctOXowM1NJMFBnOA?oc=5
-- [2026-12-05] [05] **Sanidad destinará cinco millones de euros anuales a ampliar la atención psicológica en la Comunitat Valenciana** — Marina Baixa Digital · cat≈sistema_publico · 4 pts
-  https://news.google.com/rss/articles/CBMikgFBVV95cUxPX3NIdTJHaVl5Q2hDcUxjU2RoRnZMSUhrR2Q2THhxelhuUWVDT3owdG5udndnc0x4VmlQRFlITDRETmFkLVctaWtyMnlUSUU4dzM3Vk45aUZJWjZlWlJtY3BvQlRxQU9yclZiOWJNUEdUN21jMFNYZVg5TVV2TzdFc3FJTjl5R2J4LUVqR0MwQUJ1QQ?oc=5
 - [2026-12-08] [05] **Salud mental docente será derecho por ley en Tlaxcala** — Periódico Síntesis · cat≈regulacion · 4 pts
   https://news.google.com/rss/articles/CBMifkFVX3lxTE5mN2YyelVzSzN5U21zVloyM3k4b0JTdER2c3JLd21fSks2dElxZDFabC16Q3c0N1ZzRkdHeDJjXy12a0lJS2VHUXAtdE43cHFfQy1YREc5ZDIzZm0zWlk1bDNXNFdZZ1hIc3l0TTR4ZkxsN2lBSy1WOVV5VnNvQQ?oc=5
 - [2026-12-09] [05] **Psiquiatras y pediatras piden más plazas MIR, PIR y EIR en el diseño de la ley de salud mental infantojuvenil catalana** — Redacción Médica · cat≈regulacion · 4 pts
@@ -92,11 +81,17 @@
   https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFqYXVnelJpZEFkOW42bHFCN2tSUHFabnVjSklQQ0RieGxYNzlLLUJqa2d4SzZaa2lTblgzOHZHMnprYUhLbHY2Ul9oN2g0WVhrUExXZVU3WElzUVRSb0lCUXExbFY1OU5qaXJNdmZCeWVKdnR3akJrd18zMkhXYVNQSFBOZUwtdGdya0lhVEV3dW5waEVtVjBpT0I3Y21vcGNoZmZQaUxyREFHX1NETEhTVWxDY1FSWmkzNFdHdTcxVkNYZTFsaWNaM0VjWDZBYXpNZHBTUEp6dzFIVEcwTEx0bUfSAewBQVVfeXFMTVdHa1lMWGFqR1owcnprSk9FbXJfMXFfTmNBdHBldDEwd3hxaHJDNkNyT2I3aldUUldqbnZabVUwbDBqemdkOTdjSjF6YWtMeEJsSXB3ejA1OW80V1lveDJBb1BfbjhZbl9zdHhqU1E0VW40VVZac2x4cEtmVWR2SXQzaXNpX1dYcEhiRWlQdUhHUjI4NHBmOF9jallHdFlSN19FR2x0cnBPZFBHRE1tc1VSaTBfczJ0NE1VNUZPV2NOdk5WYTZjaFVFcFR2bGt1WmNoX0hEejRtc3VVY1BtUk5uZEI1REVFWFZtcHM?oc=5
 - [2026-12-11] [05] **El Senado bonaerense convirtió en ley el proyecto de prevención de la ludopatía** — el1.com.ar · cat≈regulacion · 4 pts
   https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkhqYXhOYXFvclowdTdCWktIdTR5Z21iNWZOTmtNYUtOX3RHLW95ajBhRnJTMFYzVnhxRlMzb212SUl3eXVaTERVdV9LNmFZY3JOel84SkpUZUlGXzl4VlZqTS1qejFoT3VBd054R3VQcVkyLS1YaTNsXzc0bFlEUkFnWk1MWm9abFg4UmhIWjBWWkNIZVVMemZOdkRsMnUyWDZCdjhaRnFsTFZORkMtZV9sbVNZTnF2cVZR?oc=5
-- [2026-12-06] [01] **¿Está la inteligencia artificial debilitando nuestro cerebro?** — DiarioMedico - Plataforma de profesionales sanitarios · cat≈producto · 3 pts
-  psiquiatria raquelserrano memoria y juicio critico, lo mas afectado no hay marcha atras. la inteligencia artificial (ia) forma ya parte de nuestras vidas. y lo ha hecho un a un ritmo vertiginoso convirtiendose en un comp
-  https://www.diariomedico.com/medicina/psiquiatria/inteligencia-artificial-debilitando-cerebro.html
-- [2026-12-06] [05] **El IRJ lanza una app para los jóvenes riojanos con información sobre vivienda, empleo, educación, salud mental, transporte y cultura** — Cadena SER · cat≈producto · 3 pts
-  https://news.google.com/rss/articles/CBMijAJBVV95cUxPZDh3NGQ5UjBqNS00ZEFDS3dZZW55UGhPY2pUNWk4U1pTTy1DNE1ZbEFqNzdVOTlpYVM4a2ZQTThBSlRuYnc0dVM0MTRKREJvNnJBd0dUX2VrWEl4MlptTmZhdXFHMWdRMFB6eTUwRV82TlJpM29oZFRDWmlWNHk4Z2FlWGtKSkFZQS0wMlEwZXZtVXotYlFTa0FLN2ZCemlFb3ZIMjYtWkJXVm9CUVdGYXB0aVpQTXlESEZEcHYzaURoanMyRl95TW93cmV3em04Z1ZKQmtMUUNWMVZSZHp6alVjQUtqR0lTcUU2SGNramRTOWFpWmdaS2lPNVZCdG5fOVQ3OFotZ2pWZVA30gGgAkFVX3lxTE5Yay1zd1FBNEIxVEJaOUh2ejNxMTZOanFfSnpaRUdIVl9VNUhwMnhnSWNFVkM0Wl9JaXZJV2ozUm4yTjBOUHRjaEtGV0gwX2VKQkwtWmhkUHRGWTVCSHVBckQ3NFVpamhLN3E5WVNTXzFFZkRlOHRYaHUwQWV1TWZtcmlBWEE0dmNjY3lVV2tBY1BLUUhVWVFKT3ZoU3pjT2tvcm9YbG80elMwZW81Ml9RaFR3MzNhTU9rWU9iNWljSllwRXRyNzg0WkhZLUNaVVc3bXczSWswWVpUSTFFYUlQNThJVDdRLWY5QW9CaFFpMjNQYmlqdUNGWXpwZ0VfRnRKM0tkT295ZFRjZXFFUGFoWTFNUWQ0a283SWMyQ0tsaw?oc=5
+- [2026-12-14] [03] **CFP lamenta a morte do cacique Raoni Metuktire, referência mundial na defesa dos direitos indígenas** — Conselho Federal de Psicologia · cat≈regulacion · 4 pts
+  o conselho federal de psicologia (cfp), por meio da comissao de direitos humanos (cdh), manifesta pesar pelo falecimento do cacique raoni metuktire, ocorrido nesta segunda-feira (14), em mato grosso. reconhecido internac
+  https://site.cfp.org.br/cfp-lamenta-a-morte-do-cacique-raoni-metuktire-referencia-mundial-na-defesa-dos-direitos-indigenas/
+- [2026-12-14] [05] **La Ley de Salud Mental y Adicciones ya está publicada, y ahora ¿qué le corresponde a la sociedad civil?** — AFmedios Noticias · cat≈regulacion · 4 pts
+  https://news.google.com/rss/articles/CBMixAFBVV95cUxQSmhIa0ZNVVJIaWtvWUdKalNGN1NJU3NwMkRyQTR0amw5YjJiOFotaWQyN1NXa1JfS01XR19LVHJiRGd2STJaVzZJSmN6QWpoM3RDdUlSTGVYMi1BS2FiN1pxcTV6Rm9sSE5aVXFMeDhOVGYxSVdxZDJUSE9nUnZOb05ZeDB6S1h5RHNfVEdLWDV4NzgwZVR0Y21YTzd6ekZDXzl4MHJST1B1b2swTURySDlFc0otSXhVYVo0akVRczVNN3lm?oc=5
+- [2026-12-14] [05] **"La salud mental no puede esperar": Regidora Ana Paula Higuera impulsa ley en San Juan del Río** — Plaza de Armas | Querétaro · cat≈regulacion · 4 pts
+  https://news.google.com/rss/articles/CBMivAFBVV95cUxOcXdXamJ5S1JOMWpXakhfT0VvbS1EVXQ3RWVsTThubTI4RWdoZ0pqbS1ZSGRqUjVLNFZFM2tGUWRac2oyMUNSdDI4NVZ1MUhxUmZyWl92eE5wV0xkUWhfMmphcGk1bXdPOXJSVUFNZmRjY2pneWFIemM1aWFTSUxKN0lEQVdqR1ZJaWtkZTZueGg3dGlrU2V3aFROcVVTX2Q5ZVJmajloLVVKVnVLVHB5eFBMWFRLVmpBRFpLbw?oc=5
+- [2026-12-14] [05] **Casa de Saúde receberá R$ 5 milhões para construir unidade de saúde mental infantil** — Santa Maria – 24 horas · cat≈sistema_publico · 4 pts
+  https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ3REX1o0eExOcHFfSUZjdWRNcmQ0REhaYjdSelBkUFN6WEhjTzlXajlEMlBuTGNaT2plZXFOQ0JYN3pPUlZlREV4ZUtqMEJzQlBEeGNFcFR1LTVBNlg4WlpjVUFpaFQzd2daSnFqakxQdkQtMDZyOTJnc3djemFaXzBwSlpMQ3E2S0JuYm5CVTktT0F0Rld5MUVOOUNtQllVTzYxbzVoNEpFQmNieGNJQUZoNWE1aVhDNU1FNHpIcXR5eTRWVnBpVjBqUQ?oc=5
+- [2026-12-14] [05] **Estado anuncia R$ 28,3 milhões para atenção primária, obras em unidades da Rede Bem Cuidar RS e em ações de saúde mental** — Portal do Estado do Rio Grande do Sul · cat≈sistema_publico · 4 pts
+  https://news.google.com/rss/articles/CBMi2wFBVV95cUxOY2p3SFdMeHNjRy1JcmxqRFoyQWl3T05HVGRxaGdMTXRzYUdCVlBhUkhaUl85VDJqZEk3Z0lBQlZWRXlBMzBteXBYakk3YjdQWFJrcUhwdWlGd3hLdTRsb05KQWlrb28xYXNSalFXMndPZkUwMTJOc2R1R0l2UFdHd3FzMS1XN01yU1JaSkpiWHhjQW5WYnRHR29nZk1zQmY2MkpBWWQzT3VGNzNmZDQzWUxXdFByTlFkblZjSXp2eDBWUkZxb1pvS3lRMkc4a1AxSVFEM254WWxZaW8?oc=5
 - [2026-12-07] [01] **Llega un test pionero para detectar el 'burnout' en autónomos y empresarios** — DiarioMedico - Plataforma de profesionales sanitarios · cat≈empleador_aseguradora · 3 pts
   farmacia comunitaria carmentorrente impulsado por el psiquiatra benedikt amann muchos farmaceuticos titulares trabajan enfermos. lo sabe bien carme rigall, presidenta de la federacion de asociaciones de farmacias de cata
   https://www.diariomedico.com/farmacia/comunitaria/llega-test-pionero-detectar-burnout-autonomos-empresarios.html
@@ -125,11 +120,10 @@
 - [2026-12-12] [01] **¿Puede influir lo que comes en tu salud mental? Una revisión asocia el pescado con menos riesgo de depresión** — infosalus.com · cat≈research · 3 pts
   un nuevo estudio realizado por un equipo de investigacion interdisciplinario de la facultad de salud publica de la universidad george mason (estados unidos) ha analizado la evidencia existente sobre la relacion entre el 
   https://www.infosalus.com/salud-investigacion/noticia-puede-influir-comes-salud-mental-revision-asocia-pescado-menos-riesgo-depresion-20261212081451.html
+- [2026-12-14] [05] **Pesquisa alerta para o uso excessivo de videogames na saúde mental** — G1 · cat≈research · 3 pts
+  https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdWFpaFlsNnhleGowVk9QNEFoZHB3cXluYk4tSU9YSjJoVzRyMG9mN0N4enVFdXUwYjM5TGFDUjVKVkdSMlNPWWJxYmkyeHoyZTltUzZCRXFFSy1jdVAtYU1PWDFvd3Z5dlB2NzhyTlpiVGlDVkZmOXE3Y2JvOXVISFFPTy03V2Y0ZUJyLWVTdXF2NjNPcWk4UGlYTFExSlNqWVpGUGE2NjVSLXlwMC1SUzVQU2pmaVpoMlNISG5Ib1pvN0V2R0lHdXZZeGoyMUJRcGtYcC0yZ0QyUnJrNzZ1Z9IB7wFBVV95cUxNWHYwVWZMenl1WGJKc3AxalZGQzBxN0xZVHdaSDFISGt2RHFjUERqVk56TDZrUERKMUNQbmRJVWRzMDZha1VRNktBTDQ3M3RTV1pxWGdtQU01N3dmcFp2bjF0bXdWM24xMVZ2anFpVFpqNnZjR0h5NzIwaE44QjNTOU1jUXlnd3BOVkRpLVowUnJJRWZFbzAxRW96Tm5QQmZEUGpwd1VCRlJiVUhBeXVoVWFmd2JQNnlZMUxpS0drTjgyTUpwMnh6RXVmTHlpR09jWUpwUDhYN2gwTndfck9CQUpjQVRIemNqSFVvU01yUQ?oc=5
 
 ## PRIORIDAD C — probable ruido (solo títulos)
-- [2026-12-05] <a href="https://www.fiercehealthcare.com/finance/blackbird-health-secures-32m-series-b-expand-precision-pediatric-mental-health-services" hreflang="en">Blackbird Health secures $32M series B to expand precision pediatric mental health services</a> — Fierce Healthcare
-- [2026-12-05] La sanidad pública valenciana incorpora la Psicología de la Salud al tratamiento de las enfermedades físicas — Denia Digital
-- [2026-12-06] Enfermedad cardiovascular: compartir lo que ya existe, cocrear lo que falta por hacer — DiarioMedico - Plataforma de profesionales sanitarios
 - [2026-12-07] Corrida e caminhada marcaram o 2º Natal no Pace da Saúde Mental em Lages — Prefeitura de Lages
 - [2026-12-08] El San Agustín realizará mejoras en la unidad de hospitalización de Salud Mental — La Voz de Asturias
 - [2026-12-08] 1st Reference Center for Psychosocial Care-Mental Health Spain Conference: Consolidating Peer Support in Spain - UB — Universitat de Barcelona
@@ -144,11 +138,11 @@
 - [2026-12-11] Maricá recebe estudantes de enfermagem para visita técnica em unidade de saúde mental — Prefeitura de Maricá
 - [2026-12-11] Bets e saúde mental: o que o Direito deve ao apostador após a MP 1.394 — Migalhas
 - [2026-12-12] Juan, el MIR de Cardiología que combina residencia y atletismo: "Es uno de los pilares de mi vida" — Redacción Médica - Home
+- [2026-12-13] Salud mental de los médicos jóvenes: el MIR dispara la ansiedad y esta app la reduce un 30% — Qué.es
+- [2026-12-14] Educación y Sanidad presentan una guía de salud mental para ayudar a las familias a acompañar en el desarrollo emocional de sus hijos — Comunica GVA
+- [2026-12-14] Marquinhos anuncia R$ 2 mi em emendas para tratamento da obesidade e da saúde mental — Câmara Municipal de São Luís
+- [2026-12-14] Brazil Spends 63 Times More on Mental Health Disability Benefits Than on Prevention — Folha de S.Paulo
 - [2026-12-10] Comissão de Direitos Humanos do CFP lança segunda edição do boletim Universais e Interdependentes — Conselho Federal de Psicologia
-- [2026-12-05] Felipe García: “La salud mental no admite discursos vacíos ni excusas” — Siete Días Alhama
-- [2026-12-06] Cómo hacer de las bacterias intestinales aliadas frente a obesidad y depresión — DiarioMedico - Plataforma de profesionales sanitarios
-- [2026-12-06] Kahneman e os vieses da vida — Brazil Journal - Latest news
-- [2026-12-06] Corte exige a isapre ajustar plan de afiliado para equiparar coberturas psiquiátricas con las físicas — Diario Constitucional
 - [2026-12-07] La salud mental pendiente de los sanitarios tras una catástrofe: "Estar preparado para ciertas situaciones no te hace inmune" — Redacción Médica - Home
 - [2026-12-07] <a href="https://www.fiercehealthcare.com/sponsored/depression-care-has-moved-fine-hasnt" hreflang="en">Depression Care Has Moved On. “Fine” Hasn’t.</a> — Fierce Healthcare
 - [2026-12-07] Men’s Mental Health: What Keeps Men From Seeking Help? — Medscape
@@ -181,12 +175,12 @@
 - [2026-12-11] Amgen abre inscrições para apoio a projetos de associações de pacientes — Medicina S/A
 
 ## Estado de los feeds (hoy)
-- 01 ESPAÑA · Redacción Médica - Home · leídos 30 · nuevos 4 · ok
+- 01 ESPAÑA · Redacción Médica - Home · leídos 30 · nuevos 0 · ok
 - 01 ESPAÑA · https://www.consalud.es/rss · leídos 20 · nuevos 0 · ok
 - 01 ESPAÑA · Gaceta Médica · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · infosalus.com · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · El Referente · leídos 10 · nuevos 0 · ok
-- 01 ESPAÑA · DiarioMedico - Plataforma de profesionales sanitarios · leídos 10 · nuevos 1 · ok
+- 01 ESPAÑA · DiarioMedico - Plataforma de profesionales sanitarios · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · Agencia Española de Medicamentos y Productos Sanitarios · leídos 30 · nuevos 0 · ok
 - 02 LATAM · https://www.contxto.com/en/feed/ · leídos 100 · nuevos 0 · ok
 - 02 LATAM · LatamList · leídos 10 · nuevos 0 · ok
@@ -199,16 +193,16 @@
 - 03 BRASIL · Startups · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Startupi · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Brazil Journal - Latest news · leídos 15 · nuevos 0 · ok
-- 03 BRASIL · Conselho Federal de Psicologia · leídos 10 · nuevos 0 · ok
+- 03 BRASIL · Conselho Federal de Psicologia · leídos 10 · nuevos 1 · ok
 - 03 BRASIL · Portal Médico · leídos 1 · nuevos 0 · ok
 - 04 GLOBAL  · Fierce Healthcare · leídos 25 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES deals · leídos 100 · nuevos 1 · ok
-- 05 GOOGLE  · Google News · ES regulación · leídos 100 · nuevos 1 · ok
-- 05 GOOGLE  · Google News · MX / LATAM · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · BR deals · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · BR regulación · leídos 100 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · ES deals · leídos 100 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · ES regulación · leídos 100 · nuevos 3 · ok
+- 05 GOOGLE  · Google News · MX / LATAM · leídos 100 · nuevos 1 · ok
+- 05 GOOGLE  · Google News · BR deals · leídos 100 · nuevos 1 · ok
+- 05 GOOGLE  · Google News · BR regulación · leídos 100 · nuevos 3 · ok
 - 05 GOOGLE  · Google News · PT Portugal · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES deals (edición US, hl=en) · leídos 29 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES regulación (edición US, hl=en) · leídos 51 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · EN sobre nuestros mercados · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · BR ANVISA (sustituye al feed de gov.br, q · leídos 78 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · ES deals (edición US, hl=en) · leídos 31 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · ES regulación (edición US, hl=en) · leídos 50 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · EN sobre nuestros mercados · leídos 100 · nuevos 1 · ok
+- 05 GOOGLE  · Google News · BR ANVISA (sustituye al feed de gov.br, q · leídos 79 · nuevos 1 · ok
