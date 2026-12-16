@@ -1,5 +1,43 @@
 [
  {
+  "id": "b9c017c7f992",
+  "fecha": "2026-12-16",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Gaceta Médica",
+  "medio": "Gaceta Médica",
+  "titulo": "Así serán las seis nuevas categorías profesionales que creará Madrid para actualizar la estructura del SERMAS",
+  "resumen": "el anteproyecto de ley tramitado ante el consejo de gobierno contempla perfiles en investigacion clinica, salud mental infantojuvenil, laboratorio, ingenieria biomedica y cuidados paliativos the post asi seran las seis nuevas categorias profesionales que creara madrid para actualizar la estructura del sermas appeared first on gaceta medica .",
+  "url": "https://gacetamedica.com/profesion/madrid-seis-nuevas-categorias-actualizar-sermas/",
+  "clave": "actualizar categorias creara estructura madrid nuevas profesionales seis",
+  "capturado": "2026-12-16",
+  "puntos": 7,
+  "prioridad": "A",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "cbcbcae6b999",
+  "fecha": "2026-12-16",
+  "carpeta": "03 BRASIL",
+  "feed": "Conselho Federal de Psicologia",
+  "medio": "Conselho Federal de Psicologia",
+  "titulo": "CFP é reeleito para as coordenações Nacional e Executiva do FNTSUAS",
+  "resumen": "o conselho federal de psicologia (cfp) foi reeleito para a coordenacao nacional e a coordenacao executiva do forum nacional de trabalhadoras e trabalhadores do sistema unico de assistencia social (fntsuas) para o bienio 2026-2028. a eleicao ocorreu em 5 de …",
+  "url": "https://site.cfp.org.br/cfp-e-reeleito-para-as-coordenacoes-nacional-e-executiva-do-fntsuas/",
+  "clave": "coordenacoes executiva fntsuas nacional reeleito",
+  "capturado": "2026-12-16",
+  "puntos": 7,
+  "prioridad": "A",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": []
+ },
+ {
   "id": "610fda24c709",
   "fecha": "2026-12-16",
   "carpeta": "04 GLOBAL (solo con ángulo local)",
@@ -15,6 +53,25 @@
   "categoria_auto": "deal",
   "topic": [
    "behavioral health"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "fb80cb86b7ee",
+  "fecha": "2026-12-16",
+  "carpeta": "01 ESPAÑA",
+  "feed": "https://www.consalud.es/rss",
+  "medio": "https://www.consalud.es/rss",
+  "titulo": "Comunidad Madrid | Madrid incorporará seis nuevas categorías profesionales en investigación, salud mental y cuidados paliativos",
+  "resumen": "comunidad madrid: madrid incorporara seis nuevas categorias profesionales en investigacion, salud mental y cuidados paliativos",
+  "url": "https://www.consalud.es/autonomias/c-madrid/madrid-incorporara-seis-nuevas-categorias-profesionales-en-investigacion-salud-mental-y-cuidados-paliativos.html",
+  "clave": "categorias comunidad cuidados incorporara investigacion madrid nuevas paliativos",
+  "capturado": "2026-12-16",
+  "puntos": 5,
+  "prioridad": "B",
+  "categoria_auto": "research",
+  "topic": [
+   "salud mental"
   ],
   "ruido": []
  },
@@ -36,6 +93,202 @@
    "salud mental"
   ],
   "ruido": []
+ },
+ {
+  "id": "53723367076e",
+  "fecha": "2026-12-16",
+  "carpeta": "01 ESPAÑA",
+  "feed": "https://www.consalud.es/rss",
+  "medio": "https://www.consalud.es/rss",
+  "titulo": "baleares | El centro de atención integral a la salud mental de las Casas de Son Llàtzer abrirá sus puertas en 2027",
+  "resumen": "baleares: el centro de atencion integral a la salud mental de las casas de son llatzer abrira sus puertas en 2027",
+  "url": "https://www.consalud.es/autonomias/baleares/el-centro-de-atencion-integral-a-la-salud-mental-de-las-casas-de-son-llatzer-abrira-sus-puertas-en-2027.html",
+  "clave": "2027 abrira atencion baleares casas centro integral llatzer",
+  "capturado": "2026-12-16",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "638b02167a25",
+  "fecha": "2026-12-16",
+  "carpeta": "03 BRASIL",
+  "feed": "Conselho Federal de Psicologia",
+  "medio": "Conselho Federal de Psicologia",
+  "titulo": "CFP lança campanha inédita de Letramento Racial Indígena para combater o racismo na Psicologia",
+  "resumen": "o conselho federal de psicologia (cfp), por meio da comissao de direitos humanos (cdh), lancou, na manha desta quinta-feira (10), dia internacional dos direitos humanos, a campanha nacional de letramento racial indigena. inedita no sistema conselhos de psicologia, a iniciativa …",
+  "url": "https://site.cfp.org.br/cfp-lanca-campanha-inedita-de-letramento-racial-indigena-para-combater-o-racismo-na-psicologia/",
+  "clave": "campanha combater indigena inedita lanca letramento psicologia racial",
+  "capturado": "2026-12-16",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "producto",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": [
+   "campanha"
+  ]
+ },
+ {
+  "id": "64300a5b6986",
+  "fecha": "2026-12-16",
+  "carpeta": "03 BRASIL",
+  "feed": "Conselho Federal de Psicologia",
+  "medio": "Conselho Federal de Psicologia",
+  "titulo": "Comissão de Direitos Humanos do Senado Federal aprova sugestão legislativa e Psicologia tem novo Projeto de Lei",
+  "resumen": "a mobilizacao da psicologia brasileira conquistou uma vitoria historica no senado federal. nesta quarta-feira (9/12), a comissao de direitos humanos e legislacao participativa (cdh) aprovou o parecer favoravel da senadora ivete da silveira (mdb/sc) a sugestao legislativa nº 12/2025. com …",
+  "url": "https://site.cfp.org.br/comissao-de-direitos-humanos-do-senado-federal-aprova-sugestao-legislativa-e-psicologia-tem-novo-projeto-de-lei/",
+  "clave": "aprova comissao direitos federal humanos legislativa novo projeto",
+  "capturado": "2026-12-16",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "ae61942ae6c5",
+  "fecha": "2026-12-16",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "www.correiodamanha.com.br",
+  "titulo": "Lei promove acesso de idosos a tecnologias voltadas à saúde mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdE9rWDVxWWJ3emxvTU5FOVRGdkdlVWkwWTJtS0M0SmZKclpHLWIyUmtYQnNzTjZGbExBdjE4UzNwSF9UcHZKLVNkcUpkUVdqS0s0U0M2ODkyZGNOZUlOX1dkX0VuMjI4ZE91Wm16cnEtUlRJb0ZLSnFUUlA0ZHk0eUMzSmd5dXpxUW50Y0tPYVhWODFVbGF4LUY0TnpNTkREaHNQZkFMQ1Q4cWRhZTU2dm1DaUxoRnhqd3g0b0YxX2Y1TktZdWpZSA?oc=5",
+  "clave": "acesso idosos promove tecnologias voltadas",
+  "capturado": "2026-12-16",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "5295ee51e735",
+  "fecha": "2026-12-16",
+  "carpeta": "01 ESPAÑA",
+  "feed": "https://www.consalud.es/rss",
+  "medio": "https://www.consalud.es/rss",
+  "titulo": "c. valenciana | El consultorio Fuensanta estrena instalaciones y amplía su cartera asistencial con dos consultas de Salud Mental",
+  "resumen": "c. valenciana: el consultorio fuensanta estrena instalaciones y amplia su cartera asistencial con dos consultas de salud mental",
+  "url": "https://www.consalud.es/autonomias/c-valenciana/el-consultorio-fuensanta-estrena-instalaciones-y-amplia-su-cartera-asistencial-con-dos-consultas-de-salud-mental.html",
+  "clave": "amplia asistencial cartera consultas consultorio estrena fuensanta instalaciones",
+  "capturado": "2026-12-16",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "research",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "a881fc3e3f7c",
+  "fecha": "2026-12-16",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Gaceta Médica",
+  "medio": "Gaceta Médica",
+  "titulo": "Fundación A.M.A. convoca 137 becas dotadas con 264.000 euros para la formación de futuros profesionales sanitarios",
+  "resumen": "la xxi convocatoria abre su plazo de inscripcion para cubrir cursos de preparacion al examen de residencia y posgrados en medicina, enfermeria, farmacia, psicologia y otras disciplinas de la salud the post fundacion a.m.a. convoca 137 becas dotadas con 264.000 euros para la formacion de futuros profesionales sanitarios appeared first on gaceta medica .",
+  "url": "https://gacetamedica.com/profesion/fundacion-ama-137-becas-264000-euros-formacion-profesionales-sanitarios/",
+  "clave": "becas convoca dotadas euros formacion fundacion futuros profesionales",
+  "capturado": "2026-12-16",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "4b2f385389f3",
+  "fecha": "2026-12-16",
+  "carpeta": "03 BRASIL",
+  "feed": "Conselho Federal de Psicologia",
+  "medio": "Conselho Federal de Psicologia",
+  "titulo": "Troféu Afroclusão reconhece lideranças negras que contribuem para a transformação social e o fortalecimento da representatividade no estado da Paraíba.",
+  "resumen": "a conselheira do conselho federal de psicologia (cfp), maria do socorro pimentel da silva (crp 13/0615-pb), foi homenageada com o trofeu afroclusao 2026, em reconhecimento a trajetoria profissional na psicologia e na educacao. promovida pelo instituto afroclusao, a cerimonia de …",
+  "url": "https://site.cfp.org.br/trofeu-afroclusao-reconhece-liderancas-negras-que-contribuem-para-a-transformacao-social-e-o-fortalecimento-da-representatividade-no-estado-da-paraiba/",
+  "clave": "afroclusao contribuem estado fortalecimento liderancas negras paraiba reconhece",
+  "capturado": "2026-12-16",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "6998e1cd9e6f",
+  "fecha": "2026-12-16",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES deals",
+  "medio": "Mallorcadiario.com",
+  "titulo": "Son Llàtzer transformará una antigua possessió en un centro integral de salud mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0dW5CaUhrNWd0OTd5Z3Z2XzVQXzBBNUw3MGpYVTd6MWs2T19kcHpCWVpCMU1Oam1mcTNUaDl0cHZzemZVR3ZxMThSQWZqV1R5T1dSU3otNW40dnFJdE5TMVNqN1EtNXlfWHJhTThfYnFCb2JMcXkw0gF8QVVfeXFMT01kVGYzUzZrNEdPdFBfWEhtMGFnU0w1YjFnZVFONzBudjQ5SkZTSDBHUWd2NWZsemp5MkhsZ1pBTnBkRUJMUVgzZ1oxZFJPWW9jUUZ4eHdPZEJ1QW9CdXhRZkxtNkQtUTJHN2R3ZGFKcnhzdUYwX21OLXFiTA?oc=5",
+  "clave": "antigua centro integral llatzer possessio transformara",
+  "capturado": "2026-12-16",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "3ead01b75eea",
+  "fecha": "2026-12-16",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Câmara Municipal de Araraquara",
+  "titulo": "Fórum Municipal Janeiro Branco - Saúde Mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM3l3eDNUeUtJbEpUb2lPc3JtcmFiQzVLd2g1RVFQU21ZclFlMHhWaDh6UDZzMFRtVUVpdWl0Skc3cmNtNm9leUhoRzVfZlJmMkNhOWZlMU9xQnZfM0JhZEpPbGd6WDZWR3d6ejN3aVVEdHd0OEFvT0wySzNpVjhqVklDNnlPUWRRQi1EWVpfbU9OYmVXT200c1dfN19Hdw?oc=5",
+  "clave": "branco forum janeiro municipal",
+  "capturado": "2026-12-16",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "b43a9eac2d84",
+  "fecha": "2026-12-16",
+  "carpeta": "02 LATAM",
+  "feed": "Saludiario",
+  "medio": "Saludiario",
+  "titulo": "Meditación y salud mental: la ciencia detrás del cuidado de la mente",
+  "resumen": "cuidar nuestra salud mental es tan importante como cuidar nuestra salud fisica. sin embargo, en una sociedad donde el estres, la ansiedad y el agotamiento emocional se han normalizado, la prevencion y el autocuidado de la mente continuan siendo grandes desafios. en el marco del dia mundial de la meditacion, que se conmemora cada 21 […]",
+  "url": "https://www.saludiario.com/meditacion-y-salud-mental-la-ciencia-detras-del-cuidado-de-la-mente/",
+  "clave": "ciencia cuidado detras meditacion mente",
+  "capturado": "2026-12-16",
+  "puntos": -6,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental",
+   "ansiedad"
+  ],
+  "ruido": [
+   "meditacion",
+   "dia mundial"
+  ]
  },
  {
   "id": "56dfd2e588b7",
@@ -380,6 +633,25 @@
   "ruido": []
  },
  {
+  "id": "f8f70eba849c",
+  "fecha": "2026-12-15",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · MX / LATAM",
+  "medio": "El Civismo",
+  "titulo": "Salud mental y telemedicina: el modelo que busca achicar la brecha en Argentina",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NRi1nM2ZzNGlfUlJGWFIza0ZYVGhjdlhrZjFrVUZucnhMeGdWWG1uZlo0U2l2WFhHZUtZTmloQ1pzSTNUZVRNV05Yd1JXdVNTdUE?oc=5",
+  "clave": "achicar argentina brecha busca modelo telemedicina",
+  "capturado": "2026-12-16",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "a92812fa1e9d",
   "fecha": "2026-12-14",
   "carpeta": "05 GOOGLE NEWS",
@@ -510,6 +782,25 @@
   "puntos": 3,
   "prioridad": "B",
   "categoria_auto": "research",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "94584fac8597",
+  "fecha": "2026-12-14",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "www.gov.br",
+  "titulo": "HU-Univasf promove capacitações voltadas à saúde mental e à qualidade de vida dos trabalhadores",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPR2JwYjlKdFpwNVVOVGRjRGFaVE8wb0JGMmdmbmdybUF2VGJtSUJicXN4bkY0TUg2dUo1VHU1NEVndHd2Y2FOQTdMTFNfZ1BZRHBHV0dlVWMzMkxUdnJvc2Vadmg1dzBFREEwalM1T18yam5RSHptajZ2STBHUWVsQXVtSXhSWHNFNXZfMmtlaEVhT2VYb0wtaU9JOFJKcUltZ3hMSk9fcnl1VjNtYVNLYU43ZXlFZVZ0bGF2SF9DVlg1UlpWa1E5aUw4QWx5VWgwSl9RSUR3Qy02VlZucldydnF0X1QyeVpkOVpiblVXeTVubWgtSUR0eVNmT2s4cWtacDJNZkRxck9FMmpRaFJmamkzUVNaWkttbDJNWTNVRVI1UTQ0QWFDU1Jn?oc=5",
+  "clave": "capacitacoes promove qualidade trabalhadores univasf vida voltadas",
+  "capturado": "2026-12-16",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "empleador_aseguradora",
   "topic": [
    "saude mental"
   ],
@@ -4221,6 +4512,25 @@
   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnJlY051Qzh0NWUzWHo2TWdpV19LNzFfU2drUHpvUkhmVUJlekNBNWx2bFk2Zk9ja2F1ajg4U1B1Z3dqb1EtTmRKWTdBUEFaNXk5THkzMlUzRGl1bVZWMGczbkNVR28yZzdxbVk0MnoyTHk4cjdNOE5WSjVoU2xwaHc1aTh0SERLaDdMdXJGUGE2NHlPNmxWdEtjYlZoYWxleFBoLWV3Y1BsbElNeE9mOWljc0lrdw?oc=5",
   "clave": "badajoz euros hospitalizacion inversion moderniza unidad",
   "capturado": "2026-12-02",
+  "puntos": 8,
+  "prioridad": "A",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "b93404438fa0",
+  "fecha": "2026-11-30",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES deals",
+  "medio": "Infoprovincia",
+  "titulo": "El Hospital Universitario de Badajoz culmina la transformación de la Unidad de Hospitalización de Salud Mental con una inversión de más de 360.000 euros",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNX2x2YkgtOGNEVFhaOENfcUZDYlljMXJaS0Rkd3JoSTZxWXdveU50aFVoN1lraXhrZWFnUWNEa0tqMzZOTjJLaDJqR2JWYS1YRWhKZ0JnOUFRbm1ZRlAwVVNNcDY3bnpfdEcyY04yVEtvTm0yVzN1bHYzSDF2eXJCR3FqV0ZQejNLbjJTV2lUSnVlXzB0em1mclJ0cU53UzZzQ19Xb2RTckZ6RnM4dTJ5eGhOeFk2a0xrdUFoRWlWb2hfdTNuQVJrM2ZTbHdsQW9aOWVfckl6MWh4YjItdFVoS1dnWDZjcTB2bnNXcmY5eWNFTjFrMnJ1eW1IRzZtdmtEOWxYX1FRcm1EN0tOWWpkY0NoZ3l1SnBGV3c?oc=5",
+  "clave": "badajoz culmina euros hospital hospitalizacion inversion transformacion unidad",
+  "capturado": "2026-12-16",
   "puntos": 8,
   "prioridad": "A",
   "categoria_auto": "sistema_publico",
@@ -36705,6 +37015,26 @@
   "categoria_auto": "otro",
   "topic": [
    "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "17288d01a7b5",
+  "fecha": "2026-09-20",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Página Inicial",
+  "titulo": "CAPS TM III promove palestra sobre saúde mental e reforça importância da escuta e do acolhimento - Prefeitura Municipal de Várzea Grande",
+  "resumen": "caps tm iii promove palestra sobre saude mental e reforca importancia da escuta e do acolhimento prefeitura municipal de varzea grande - pagina inicial",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ3BHc3BDTUhRenhqZExBUC16WVVyLU81c2RrZlZlLTJiTFB5M3VpUnNoWWg3ckdNWXVxelBld2lRb0xaUE9lSHY5LW1ZMTlkMElkekJVeHBteThMWldFV3loSUJRTi1vMnJ6dW54WW1Iam5QY2RLckxMQ0IzZ0stdjB1aEZhOGNqVjJrUjBrVFVaeFhFcndSdWxKOHNzemhEdWpuOXZFbUdQZE9zMVZPemNNXzllYzhJLTdPbldOekNYOVdXZEkwZExrRElPVUhWUXE0enRqeUhES1poUlFN?oc=5",
+  "clave": "acolhimento caps escuta importancia palestra promove reforca",
+  "capturado": "2026-12-16",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental",
+   "caps "
   ],
   "ruido": []
  },
