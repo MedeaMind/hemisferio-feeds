@@ -1,5 +1,44 @@
 [
  {
+  "id": "c3cf38214954",
+  "fecha": "2026-12-19",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Economis",
+  "titulo": "Salud mental: el presupuesto que refleja una promesa incumplida",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORzdLbUE3Vi1INnNsU1ZJWjFDaU1NLWJuUEpheGtVakRoUkRiNnJYaFVTWV8zcC1CS3VFRnpJTEVGRGVzbFpCZHY2ZU9fbU9HR2RjakpxSjlia2hRTk1XbVV1NDNqcEFVcmp5bHNoRzVxQXVmRVV0NkFrWmVNTnpvT2RQbEE4NGRSZWFIWTFmT3A?oc=5",
+  "clave": "incumplida presupuesto promesa refleja",
+  "capturado": "2026-12-19",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "6aa85340ca1e",
+  "fecha": "2026-12-18",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Portal Contábeis",
+  "titulo": "STF amplia prazo sem multas por riscos psicossociais na NR-1",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWNMYjVhRTFLWUJ5d0RhOVVyZ2Nyak52TE05MHNYbnMwRWlYbUE4R2wyNDlaajhNLURtd3BnajVjQVlySUJmOE5DYmxVNnozOG9zODhDc1NTR3NQN3NhZkhGajVIYTVDUm8xeFlnQkNjRWVhRDF3ckZHTjB2TjhYaFRmN0ZydUJpc3ZuSTNoNFV1T0E1UG5TV0JpZk00S1dZZ09pRDhYdzM?oc=5",
+  "clave": "amplia multas prazo psicossociais riscos",
+  "capturado": "2026-12-19",
+  "puntos": 9,
+  "prioridad": "A",
+  "categoria_auto": "empleador_aseguradora",
+  "topic": [
+   "nr-1",
+   "riscos psicossociais"
+  ],
+  "ruido": []
+ },
+ {
   "id": "29d03c6538b5",
   "fecha": "2026-12-18",
   "carpeta": "03 BRASIL",
@@ -21,6 +60,25 @@
   "ruido": []
  },
  {
+  "id": "31ce2518f2a2",
+  "fecha": "2026-12-18",
+  "carpeta": "03 BRASIL",
+  "feed": "Medicina S/A",
+  "medio": "Medicina S/A",
+  "titulo": "Carreira médica em 2027: dez áreas de formação para investir no próximo ano",
+  "resumen": "home quem somos cadastre-se anuncie redacao contato x parceria de conteudo conteudo exclusivo de empresas parceiras do portal medicina s/a. marcas que transformam e inovam o mercado da saude. inspirali pos carreira medica em 2027: dez areas de formacao para investir no proximo ano da saude mental as tecnologias de diagnostico […] the post carreira medica em 2027: dez areas de formacao para investi",
+  "url": "https://medicinasa.com.br/carreira-medica-2027/",
+  "clave": "2027 areas carreira formacao investir medica proximo",
+  "capturado": "2026-12-19",
+  "puntos": 8,
+  "prioridad": "A",
+  "categoria_auto": "partnership",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "24f70bce5c06",
   "fecha": "2026-12-18",
   "carpeta": "01 ESPAÑA",
@@ -36,6 +94,120 @@
   "categoria_auto": "research",
   "topic": [
    "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "06ee438b48e8",
+  "fecha": "2026-12-18",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Comunica GVA",
+  "titulo": "La Conselleria de Sanidad pone en marcha una nueva Unidad de Salud Mental en Albatera",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Hb0NfUnBfeUpYd0I5Zy05SWF2bFptQ3VTQ0FSbGtVMEd6c3dUMTJsRkRrRElMaDc3WDZaQUNMQXhJUjZvUmI0SkVsdTNXeXl5cGJLUWZmNzJrcVU2ZFRvMEprV0tia1BlOUJRb05NNA?oc=5",
+  "clave": "albatera conselleria marcha nueva pone sanidad unidad",
+  "capturado": "2026-12-19",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "900031e45e6c",
+  "fecha": "2026-12-18",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Ayuntamiento de Cheste",
+  "titulo": "La Concejalía de Sanidad continúa su programación de actividades para promover la salud mental con la charla «Cuidarse para vivir mejor",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOWZyVkZaVUVBVkJqUG8tX01yb04xOEVjd3RCLS02dmtiRDJldnl4Q1YzSjh1V1F0TFp0TGtpSHlFQ2RBSnMtQkxHS1JXSjFDMWJ4S2lWdFllYXZydkxyZkFyWHNVRExqdEZJc0VESllhb0M0ekRhQ01qWDFQcXFQYTJldldNblh6ZnV1SzBBY2lUakVsNGJxWFh3a1U3X0wzVVFyaVl3S1lHRVRWekVpRTJGVVBhQ3I0X0RlTDFOeS1KdmtINVEtUnItYm11UUpyZEU0MmdlQzZIZw?oc=5",
+  "clave": "actividades charla concejalia continua cuidarse mejor programacion promover",
+  "capturado": "2026-12-19",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "94cbaba550a5",
+  "fecha": "2026-12-18",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Alicante Plaza",
+  "titulo": "Sanidad abre una unidad de salud mental en Albatera y refuerza la plantilla de especialistas en el sur de Alicante",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQThBcEVtRVFSQVBFXzVoNEVfVDBqemNmSGpLaXZ4Nk9DYmR0Ym9SX05fdlh6VE44WFBqYk5ucFU3d2JxNk9XS2xLUWU3a3ZHX2lGUEpWaXJOdk1DeEVSZWlNeGgxTlc4YzFKek1ldHJsa1V2WVJDLUlWbEdWTEMwdERCa01rYlhVYW1fLTg5WExTZElDUVlUUUY0aGJ1VjY4c1hDdFJNclhxTGYySFQ4c05xR2x1RVltLTlVRnNoOXFYV2lYZ2ZVcnVVa3c1aFlIRThNSHRfMTBkb2wwTUlGbmNMbXdlOUlhVF9kSVJGbm9LeUNJNGc?oc=5",
+  "clave": "abre albatera alicante especialistas plantilla refuerza sanidad unidad",
+  "capturado": "2026-12-19",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "647c1abd4cef",
+  "fecha": "2026-12-18",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "todoalicante.es",
+  "titulo": "Albatera estrena Unidad de Salud Mental para adultos",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa2tER0x2SWRCQ0UzZEh0S2Rva1JiaC1XZklveHdxN3UtdjdiWXA5R3NDUllTdnA4ZlgwOERQeW1Ic1NSVl80aDVLSWhGS3QzaVlvTWwyTHhtd3AyNGVCbVgzSEtVTVlkYUR5clVLVXcwWUlkdXI5S295R3JvV3B3Y1Q3ck9rRVd5bDJrMGt3YVdYYjUzcy05SXZEREZjbjdIbHlROHB30gGrAUFVX3lxTE8wMVVMd29PZW40ekFLTWlFNWJPT2FYZmQ5MEF5TjVCTDdKSkpRekJMUHFvdEZuUEswaUtXSWgxRDEyNEtCTTVrTU96VXoweENvM3hvbnNlZDBVYVViRzhhQTFhZTBTWmJsZjRHLXY1aGJWeXVGMm50UGpKbmMwdHJOYkt5UFdseUJxWlFCN2wxT05kZjlQQXc1LTduQjR5Z0p6YVNudnp4NS0tTQ?oc=5",
+  "clave": "adultos albatera estrena unidad",
+  "capturado": "2026-12-19",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "9cd9bb29383d",
+  "fecha": "2026-12-18",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "La Razón",
+  "titulo": "El manual de Mónica García que cuestiona el diagnóstico psiquiátrico y acusa a los profesionales de \"deshumanizar\" a sus pacientes",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQaGdaanlXdXZMUkJqanhZblVzQjJLUDNFVERVbzJMUUE1bU5PUm12Q0Y2aTA0R2J4YnlIQ3Z5REM4ME5tWmotYUJ2bjRXT2hfN3JVQkg1NGR4S013X3Vfa2FmMmFlV21tZFhQLUk3dzE2ei1kUUhCb1daQmR2NVFYRzFoYXFBZ1VabGRxcjdxRENMeUlrdUhUTUFtZmlsVDQ5UFR2S3dvUXhQMHBJU01RbnRQSGJFQzgwVWxpT05zYVJqcjg4T1VOYjNSNmgtUjlIblhQQ3JabWVNZFJBSEgtMl9CR2MyTy1jMzR6eFRLU3E2WGhKLUhZaHJsT0lGbjh3VWJoZWdRRdIBmwJBVV95cUxNaGw1VnU4aHBRUlEzU2xJZHp6b3ozd0QwNHdRUGRoeDZ3VmlwNXV1cG1YZTBKWkYwRkljZEtwbWdMNzlGVjk1SjFBSGlpeTZidlhadzdQN2w5UXQ0blUzQzdpSjJXRWdHY1RFSFFOZlVxY0w1SlZpanN6QW54aWpuZGpvT1p2ZmxQVU5jNjRjc2tKQkR1bU9pNVY3b0JzRWhpRUhfYnI5Sks3WWExYzRBQ1ZpZnE5UmEtOUt2S2J4Mkl1aEY5SXZfeW9IYTFVOVJnc0JPdjl3VkxQblVsM2R3aU9POGRwN09mbGhPMkhxOWRsc05Wc3pxNXVBWGtLU2wyaWVqUjlzUXljdEFMSGZpUzZEVzAyemxQNXRJ?oc=5",
+  "clave": "acusa cuestiona deshumanizar diagnostico garcia manual monica pacientes",
+  "capturado": "2026-12-19",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "psiquiatr"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "39c4bc7ee55c",
+  "fecha": "2026-12-18",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Portal SES/SC",
+  "titulo": "Estado inaugura ampliação da ala de Saúde Mental do Complexo Hospitalar Santa Luzia, em Ponte Serrada",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPUERES2o0OFl3OXpLR3F2cXVyQ2hTVUlYZlVyMXEtUkZSUTNVTFFBZmRSaXpkSEU2Z1Qxb0ZzOVJaUnRFeFVSMHpSVWp6NHFBXzFMSlcyU0ZyZ1AzNW41VktkT0MtaXhRNmxod3hidWllYXZSdDVxMnhrd3ZGazNrcl9rcHAtcDJfZElRUTZSRUtnamNES25zZVplaURfNEJWX0JOM0dkcEVIU0YwZXZXazRGdUR5XzhVYnBMaWpIUkpqZ0h1N3ZKTW4xdnFsT3VhYUgzYUMxdDA0Sjloay1QSFJ0TU5oOXc5b1lFclZNTE9yMHRBNXpIM0d4dUZWUTByc2lLbV84U2xtN1IwbFFGTkFmZ3JCQ2t0cHc?oc=5",
+  "clave": "ampliacao complexo estado hospitalar inaugura luzia ponte santa",
+  "capturado": "2026-12-19",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "saude mental"
   ],
   "ruido": []
  },
@@ -76,6 +248,82 @@
   "topic": [
    "psicolog",
    "psycholog"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "0b199a0e0326",
+  "fecha": "2026-12-18",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Demócrata",
+  "titulo": "Dos mujeres migrantes denuncian estigma y falta de oportunidades por su salud mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY0VkZ3R3Nko4ZVZlbGFKYmg3bGpJTzRqbE9ldlNrQ2h1ZTRfODZoRWJDMFNrcXFzbTNTWHdkSWxsc0tOSm5PRVc2ZmZvT1gxell4YllTTFM0YmZpSXY4WDZ5WGZYWVRINUxNWXdReUVDbXFHSzlFRzRqcldDUU1jRWJvcGRvN0xPcjZYTEkyUkVCTXhEb3VXY1ZOc0hjM1JHaWlVOUZNRlh2UU12emxpN0lENVZwYTFHZmfSAb8BQVVfeXFMTzFPejc3WFUzYnloYWhJaFN5dU5KTmNBUHRfZ25IUkwyR0x1TUtnYnRldml5T0R2YnJQdWhNSm5sY2NHLWZmTmpmTjIwYjcxWUswMWQybVRVWUVzWUQxZGZGNEtIOHhOUklEVjloMzV5WDBhSFlZZ2ZBblQtbC16aWVoeDRIS0FWWWpuUnlhM0RMN09uSXd4aHUza2Z3TDlHbzhpYThTbFdHUEkwUDFpMERkRTlmdHRFSWM0Q0lFdXM?oc=5",
+  "clave": "denuncian estigma falta migrantes mujeres oportunidades",
+  "capturado": "2026-12-19",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "1c5f3779ab67",
+  "fecha": "2026-12-18",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Cofen",
+  "titulo": "Diretrizes Nacionais de Enfermagem em Saúde Mental ganham novo volume no CofenPlay",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXJTMW9Yb3lPUVJlbzJucmp2R1FUT3VtQkl6Mjk4ZFUyOG5hbjAyUnZCSTVzdERoQmx2SXluTE5wU1NYT0pCYmdBSWpOODQ4MUhzTGpVX2xJdXA3NHNSeFJQOV94bGJCOEpUdkpyOVN3QlozenZ5MDNnZmJGVHE0VkJWaWFyQzBnSzd2RVpuWWI2V3pkMkJHekdpQUpnejZmVUNzNjBNMnVoRVdr?oc=5",
+  "clave": "cofenplay diretrizes enfermagem ganham nacionais novo volume",
+  "capturado": "2026-12-19",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "3a52bce8a3df",
+  "fecha": "2026-12-18",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Secretaria de Estado da Saúde",
+  "titulo": "SES promove formação sobre saúde mental para residentes",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM0oyYlJVaVVQQVV5SGx1Y3BYQlJtS0t2Qy13X3dQdUY0Zm5reGVnUUUwaTdTRE5WUldCZzRVaXNkb21aWmJmUUxtU3dadUNqQ0I2bVZNMmJiWXVEVWZiLWs4aTQtdnFSZW40cGFCWFVieW85VkZWTkhLWlVOV0NyamZCdERJUzQ?oc=5",
+  "clave": "formacao promove residentes",
+  "capturado": "2026-12-19",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "722e5dbdb798",
+  "fecha": "2026-12-18",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Prefeitura de Tubarão",
+  "titulo": "Ação leva atendimento de saúde mental a pessoas em situação de rua",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWU9iWmZjbk56cnRTaU1lblJrR0wxMWJRVlJnWmk1M1VvUjNOV1ZHNFZ4NndyUVlhakFqSXVYcDlCVjgza2R1MWllSkliNmVVQUZ5aGVvcTBNVkhxYWxKeF9tRnNqMEdjSEtlQ3QzTG94YjgxWkZfWWdFOGZxbU42VXctSzNERHNQSklFdmZRRGJyWHFiSzFFeg?oc=5",
+  "clave": "acao atendimento leva pessoas situacao",
+  "capturado": "2026-12-19",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
   ],
   "ruido": []
  },
@@ -1594,6 +1842,25 @@
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWEg0bzViV2hnRElqUUJxaUFVZHRYcU9hYTA1OVBGTWZNWDcwTWVMVGRudC1KTFc5ejE0WldFMlYwU0oydEhub3ZYa1JldkZRU1JYQ3YtYmZQV3N0UVExMzJVa0F5WG1MWFNmUTBjVnpFWGpuWllyQUJ0WWc4LW12SVk4NHNZV0FkY0lKTjNxVDY2dDBIdWVqUjl0ZTRZMEtLS2UtN1pPZUwxdw?oc=5",
   "clave": "acesso idosos promove tecnologias voltadas",
   "capturado": "2026-12-18",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "ebf28aebd608",
+  "fecha": "2026-12-15",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Paraíba Business",
+  "titulo": "Nova lei inclui acesso à tecnologia na política de saúde mental para idosos",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZUpxUXM3dWtRUllhOENpeXNMbVc4VUhYYTZJRWpsbjYyWFpibFpiclRCemJTZ1ZfS1BWRC1SMmViS29rMGoxdVd1V0RzQm0tR19XWDU2cVhhN2dXNU9UeTNpZ1V5c1liU0FJR2p4cGVFQXNFWVNvbDZBOFR1SnVnaW9ES0lQYVpwLUNxNDhDRjJwOFo0aXotOWtrVFF3UEpjVXQyNjlJd3pYTUk?oc=5",
+  "clave": "acesso idosos inclui nova politica tecnologia",
+  "capturado": "2026-12-19",
   "puntos": 4,
   "prioridad": "B",
   "categoria_auto": "regulacion",
@@ -12164,6 +12431,25 @@
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SbC0tSnBqSlBhVWpVSW1MNXhpc0R0cUhHOTNiYWVJdHFESTNLYVF4MXZkazVhVDZYRFF1aWlGVVhmX1A1bjNuVzdfQ1FleW92OWJuVHdUOFZoYnpUR3dqT9IBXEFVX3lxTE8tN3dNWnJPbGh5V1dRek9DWUQ3OGJkOWJtcTY4aWpOOTJoS2hwZHdrQUJFNURxSExjWUttYnJkV1lvdElkdklZLUdneGYzOFVUOTl6akR4WXhhSUZF?oc=5",
   "clave": "brazil chile community lead",
   "capturado": "2026-12-18",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "mental health"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "478d3ef803a7",
+  "fecha": "2026-11-10",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · EN sobre nuestros mercados",
+  "medio": "Modern Ghana",
+  "titulo": "Brazil & Chile lead on community mental health",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55Ql9jcEcwU3BOTFZHMFh4MXlDaTZkbm1LZ3A4alBzZG8ybmxrNTBFaF8xREU2SlNoTGJHSEJQWnVwMU1MTkd4ajJOdjJmX24zcURZTXVrV213OVdpdjk2X9IBXEFVX3lxTE8tN3dNWnJPbGh5V1dRek9DWUQ3OGJkOWJtcTY4aWpOOTJoS2hwZHdrQUJFNURxSExjWUttYnJkV1lvdElkdklZLUdneGYzOFVUOTl6akR4WXhhSUZF?oc=5",
+  "clave": "brazil chile community lead",
+  "capturado": "2026-12-19",
   "puntos": 0,
   "prioridad": "C",
   "categoria_auto": "otro",
@@ -30710,6 +30996,25 @@
   "ruido": []
  },
  {
+  "id": "64e7006bed2f",
+  "fecha": "2026-10-08",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Portal SES/SC",
+  "titulo": "Novo Complexo de Saúde Mental do Hospital de Praia Grande passa a receber primeiros pacientes na próxima quarta-feira",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPQTNyZkR6Rm40SVhJNGdEb1c2Z2JiaWxsWk9xcWg4OVY0dGdhaG5iM1NzVTdKY3FrNHVjVm9kNVZ5el9VY0haMGJpMXliUVVDQms5VFFuaUNkZ2Z0Z2ZVWFhyUVNfWXhpWkMwaGVFRnlNRWtaOEdmTnBYYUtnaE4wc1FlbngyR0ZLTWIyRzlOaVlnNVBSY0hSMGlHNDdYeWFiY01hWkZQT21PVng0SlhTSWFWeDg5a1BjTEJGRjVIQ3N1STVJUW1TOG92V1FwMWNDcVNGS3V1dkJsTWw3V1h6dGFIeXJiTjNUOGRYZU1OVDQxSWVvRENaaWh4azNQazBlOTIwdXl2aGxaeks1ZWZSTXpVSURDQVZTZ0VZZkN6T0JVcWVGTWJjMnpvbEhNUQ?oc=5",
+  "clave": "complexo feira grande hospital novo pacientes passa praia",
+  "capturado": "2026-12-19",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "3a2a47d1a758",
   "fecha": "2026-10-08",
   "carpeta": "01 ESPAÑA",
@@ -38290,101 +38595,6 @@
   "topic": [
    "saude mental",
    "caps "
-  ],
-  "ruido": []
- },
- {
-  "id": "aacdd8fdcdc2",
-  "fecha": "2026-09-19",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "La Aemps retira lotes de duloxetina, un fármaco para la depresión y dolores crónicos",
-  "resumen": "la alerta afecta a dos presentaciones de 60 miligramos de pensa pharma y el organismo senala que el defecto de calidad no supone un riesgo vital para los pacientes",
-  "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20260919/la-aemps-retira-lotes-de-duloxetina-un-farmaco-para-la-depresion-dolores-cronicos/353198_0.html",
-  "clave": "aemps cronicos depresion dolores duloxetina farmaco lotes retira",
-  "capturado": "2026-09-20",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "depres"
-  ],
-  "ruido": []
- },
- {
-  "id": "05d28b37cbef",
-  "fecha": "2026-09-19",
-  "carpeta": "04 GLOBAL (solo con ángulo local)",
-  "feed": "Fierce Healthcare",
-  "medio": "Fierce Healthcare",
-  "titulo": "<a href=\"https://www.fiercehealthcare.com/regulatory/arpa-h-launches-spectra-program-new-autism-research-initiative\" hreflang=\"en\">ARPA-H launches SPECTRA program, new autism research initiative</a>",
-  "resumen": "researchers will create an end-to-end system to identify asd risk factors, connect patients to appropriate interventions and accelerate clinical research for new therapies.",
-  "url": "https://www.fiercehealthcare.com/regulatory/arpa-h-launches-spectra-program-new-autism-research-initiative",
-  "clave": "arpa autism initiative launches program research spectra",
-  "capturado": "2026-09-19",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "producto",
-  "topic": [
-   "autis"
-  ],
-  "ruido": []
- },
- {
-  "id": "52025b525b37",
-  "fecha": "2026-09-19",
-  "carpeta": "01 ESPAÑA",
-  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "titulo": "De estudiante brillante a médico inseguro: el fenómeno del impostor golpea al R1",
-  "resumen": "mir saradomingo fse los seis cursos de medicina y la preparacion del mir entrenan a los facultativos para la vida real, aunque con un enfoque mas teorico que practico, por lo que el desembarco en la residencia es una confrontacion con la realidad que en ocasiones puede suponer problemas de salud mental. uno de ellos es el sindrome del impostor . teresa garcia lopez de asiain, medico internista y d",
-  "url": "https://www.diariomedico.com/medicina/medico-joven/mir/estudiante-brillante-medico-inseguro-fenomeno-impostor-golpea-r1.html",
-  "clave": "brillante estudiante fenomeno golpea impostor inseguro medico",
-  "capturado": "2026-09-19",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "bcbcc75ebc1e",
-  "fecha": "2026-09-19",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Acento",
-  "titulo": "El suicidio es la principal causa de muerte entre los jóvenes en Argentina, según el OPC",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZTJNU3lLQTdXaFhUbWY3RmdENEtRNTVhMmRVNlZnUUNQSGxzZkhyYkdTZURkcVByT25acXA3Zk1oYlZoNmRFSUpKLXVsWl95dVI1WkZxNnpHWFFWRlNTdmF4OGhOLU4xeWk5Sl9hWlhuOUlKTTVpdnRteEZkbVI1Vm9tWVo4UDNaWUFGcmo1c0xkb3RzOEdSXy1XdDFBdFFqbmtIdHFlSGEwdjlFSFkxOFdzeWNEbHEwY1FDalc5eGwxcEdC0gHEAUFVX3lxTFBlMk1TeUtBN1doWFRtZjdGZ0Q0S1E1NWEyZFU2VmdRQ1BIbHNmSHJiR1NlRGRxUHJPblpxcDdmTWhiVmg2ZEVJSkotdWxaX3l1UjVaRnE2ekdYUVZGU1N2YXg4aE4tTjF5aTlKX2FaWG45SUpNNWl2dG14RmRtUjVWb21ZWjhQM1pZQUZyajVzTGRvdHM4R1JfLVd0MUF0UWpua0h0cWVIYTB2OUVIWTE4V3N5Y0RscTBjUUNqVzl4bDFwR0I?oc=5",
-  "clave": "argentina causa jovenes muerte principal segun suicidio",
-  "capturado": "2026-09-19",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "27e9fb953298",
-  "fecha": "2026-09-19",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Chubut",
-  "titulo": "Los chicos trabajan sobre un proyecto de salud mental de los jóvenes en las escuelas",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQkJ5dnJ4SDNkZUltSktOZW50MjFWNXpCcms4UmZiY09GMFhyaUFCX0toY2pTWFlIdGpWSlJ1VElUZ0hJMDBJSThtYjVrUU1Ra3VyZnBLa1R6RWtXTWhXNllZQXNjMWd1WDAyU1duLWQwU2IwTVJsN3A4OUtBMmstLUEwdTVRbFFtaWx4ajRxclZ2ZHlickJxb242MmgyWXRULWlMTTBnbkxIcW03RkdyNVdIaVZ3ZGlQQXBxTjNZUWZfZElwS2xnQldZR3NxazhpNVdvVnhrLVo?oc=5",
-  "clave": "chicos escuelas jovenes proyecto trabajan",
-  "capturado": "2026-09-19",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
   ],
   "ruido": []
  }
