@@ -1,5 +1,179 @@
 [
  {
+  "id": "b53d19c9eb0b",
+  "fecha": "2026-12-20",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "El inesperado hábito de los estudiantes de Medicina con una enfermedad grave",
+  "resumen": "un estudio publicado en bmc medical education revela que el 30,1 por ciento de los futuros medicos adopta un perfil evitador cuando una patologia severa afecta a su entorno o a si mismos aunque la mayoria busca informacion sobre salud, casi uno de cada tres encuestados evita activamente profundizar en ella por miedo o sobrecarga y ademas: la salud mental tras estudiar medicina: \"te sientes perdido",
+  "url": "https://www.redaccionmedica.com/formacion/estudiantes/20261220/el-inesperado-habito-de-los-estudiantes-medicina-con-una-enfermedad-grave/368892_0.html",
+  "clave": "enfermedad estudiantes grave habito inesperado medicina",
+  "capturado": "2026-12-20",
+  "puntos": 5,
+  "prioridad": "B",
+  "categoria_auto": "research",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "b40b1d13dc67",
+  "fecha": "2026-12-20",
+  "carpeta": "01 ESPAÑA",
+  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "titulo": "Eccema crónico de manos: retos diagnósticos y nuevas perspectivas terapéuticas",
+  "resumen": "dermatologia francisco-sanchez avances terapeuticos un a enfermedad dolorosa, que no tiene cura y que no se puede ocultar. un trastorno que provoca un picor continuo y deja marcas que causan verguenza, visibles para todos. que de vez en cuando da una tregua , pero despues vuelve a manifestarse y a menudo empeora. el eccema cronico de manos es todo esto y mucho mas. las consecuencias para quienes l",
+  "url": "https://www.diariomedico.com/medicina/dermatologia/eccema-cronico-manos-retos-diagnosticos-nuevas-perspectivas-terapeuticas.html",
+  "clave": "cronico diagnosticos eccema manos nuevas perspectivas retos terapeuticas",
+  "capturado": "2026-12-20",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "research",
+  "topic": [
+   "terapeut"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "bb0be9dfa65d",
+  "fecha": "2026-12-20",
+  "carpeta": "03 BRASIL",
+  "feed": "Brazil Journal - Latest news",
+  "medio": "Brazil Journal - Latest news",
+  "titulo": "‘Attention Is All You Need’: o artigo obscuro que pariu a AI",
+  "resumen": "em 1890, o filosofo e psicologo americano william james escreveu que a nossa experiencia e aquilo em que concordamos prestar atencao. o resto e ruido. mais de um seculo depois, em junho de 2017, oito pesquisadores do google publicaram um artigo de 15 paginas com um titulo emprestado dos beatles: attention is all you need .",
+  "url": "https://braziljournal.com/attention-is-all-you-need-o-artigo-obscuro-que-pariu-a-ai",
+  "clave": "artigo attention need obscuro pariu",
+  "capturado": "2026-12-20",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "producto",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": [
+   "filosof"
+  ]
+ },
+ {
+  "id": "d4e5326035af",
+  "fecha": "2026-12-20",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Milenio",
+  "titulo": "Seguros de gastos médicos excluyen salud mental, dice Ontiveros",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb2lvLWJxV01UTEhuQTBJWmRqaFp4WWlmeklBdXkwR1VtNUpibzN5UDZuemRNM3cybUpENEtlSGptaU0wWThKSDJLTFFwdE9DU2VhOWp3a3VGN2p3WWNvYjhac2ZDS0lsME02eXhFcVU1cGotUUNIdF81X0ZuN0VtczB3X3RYOVMzb3MxRXU5SXc1XzRuU1NWM3dEcGFMeEloT25MQ05QWdIBpwFBVV95cUxQVE44UE4zcDJXdS1FMmo3QTVGUmlmRmdUYXoyX3ZXSll5MFRDa1M2S3pEWGNpOG50TUdKWnd6RENuMXdaei10NG9mYUc5OUFlS0s3X3RqdWFOWEQwU19uUjVvWWtSQXFyU1RMdzFwb3pFNjFzb1BUc0NWM3VxVVBISWp4UWVSeGxqUllwZWlVeW03ZEMwbW1vaWgxWHZmT09jLVQzZEFjOA?oc=5",
+  "clave": "dice excluyen gastos medicos ontiveros seguros",
+  "capturado": "2026-12-20",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "empleador_aseguradora",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "c8d63f0c767e",
+  "fecha": "2026-12-20",
+  "carpeta": "01 ESPAÑA",
+  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "titulo": "Así funciona la nueva gasa eléctrica que acelera la cicatrización",
+  "resumen": "dermatologia francisco-sanchez innovacion terapeutica una nueva y revolucionaria gasa , similar al algodon, transforma los pequenos movimientos del cuerpo en estimulacion electrica, capaz de acelerar la cicatrizacion de las heridas. desarrollado por ingenieros de la universidad de wisconsin-madison y sus colaboradores, este aposito polimerico piezoelectrico de un solo uso ofrece prestaciones equiv",
+  "url": "https://www.diariomedico.com/medicina/dermatologia/asi-funciona-nueva-gasa-electrica-acelera-cicatrizacion.html",
+  "clave": "acelera cicatrizacion electrica funciona gasa nueva",
+  "capturado": "2026-12-20",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "terapeut"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "da62a907f0ee",
+  "fecha": "2026-12-20",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · MX / LATAM",
+  "medio": "Mexico Business News",
+  "titulo": "Telemedicina revoluciona salud mental en México",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV1BTX1F3ZEh0WXBsSDVQcll3RVFZdFlFM0lNTW4tQ3BldDRyUEhoNUx3WlZhM00yLW90cUJlR2xhMWpGbkM2dU1DaDNCb3lDR0pWZXRuclNocXR6RjU2eTlwWEtzRUNnamJPMFNfTHpsRUVTTmU2Qjg2cThzcFNzM1ZBM3hwdTFfOW02MWdCMGhQdFhaTzI2TGQ0eDhkRGswUHJB?oc=5",
+  "clave": "mexico revoluciona telemedicina",
+  "capturado": "2026-12-20",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "ea56b09405d6",
+  "fecha": "2026-12-19",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Blog do Esmael",
+  "titulo": "Saúde mental: STF adia até março multas da NR-1 a empresas",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSEhjd0NFT0ZQbXhEUERsNXctYjN5ZzVEVVJ1aG5DMDQzdE11dlV5Sm15T3RkdGJySnBPUXhXd0hlY1ZaZFplREpjak9yTWEwdXRaaWRHZHBIUlg1blJHNHdXQlhCbFJxWnk0TnJjVFdoOFpEeWZsREltVU5zM3oxVA?oc=5",
+  "clave": "adia empresas marco multas",
+  "capturado": "2026-12-20",
+  "puntos": 9,
+  "prioridad": "A",
+  "categoria_auto": "empleador_aseguradora",
+  "topic": [
+   "saude mental",
+   "nr-1"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "a086cfde306d",
+  "fecha": "2026-12-19",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "الهيئة العامة للاستعلامات",
+  "titulo": "Sanidad presenta sus esfuerzos para mejorar los servicios de salud mental en el Foro «Galen Africa 2026»",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVjloQjNVQ3RZRjFxOGtmUFk3NzQ1dVdBSzBOZFhzWVpWZWs0VEgxZ251aTd4UmhEWVdkdG53VzQ4R3lNdGVlQV9lWl9BU205S2MwYS14eGhpcDJPRlpYNVRBamRveUpNQmVrdzJjYTFlVGg2UkRzWWR5NVlFdmZ5RUJtZURMUHI4Ynp4SDZXaDlia1NmT1VObzlldGEtcXNiLXBDdHVnMzN2SDRnSkthQ05GUEJ2SzNJUmhfNzd1VWFELXJpd252NHpWcWZHOHlMZ0tNY0s0eWhtNmhLUWd6SllmaGxudy1TU3ZYWUx5MXlNYklmeFQ4dk1YOA?oc=5",
+  "clave": "2026 africa esfuerzos foro galen mejorar presenta sanidad",
+  "capturado": "2026-12-20",
+  "puntos": 7,
+  "prioridad": "A",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "10cd1489336e",
+  "fecha": "2026-12-19",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Espaço do Povo",
+  "titulo": "Lei nº 15.582 garante acesso de idosos a tecnologias de saúde mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQlQ0Yy1zdTNxZ0xzbUVoV3ZFQVgzOW9HSU9yemxTNlBMUW41NWJqNm5VUktOZnV0OGZzVkFWNFh5N3VscmZudEk1bTYwOG9jel9jcklpTEs2YmJraUk5TTRsV3M0UFFVcl9tc0tLcFhoYlFvS25LVVlzR0xtRDhaTFY1NA?oc=5",
+  "clave": "acesso garante idosos tecnologias",
+  "capturado": "2026-12-20",
+  "puntos": 6,
+  "prioridad": "A",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "c3cf38214954",
   "fecha": "2026-12-19",
   "carpeta": "05 GOOGLE NEWS",
@@ -15,6 +189,44 @@
   "categoria_auto": "sistema_publico",
   "topic": [
    "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "f7cda52ac11b",
+  "fecha": "2026-12-19",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "Europa abrirá en enero de 2027 una nueva vía veterinaria con su primera vacuna terapéutica",
+  "resumen": "sera a mediados o a finales de mes cuando la comision europea tome una decision al respecto despues de que la ema haya respaldado el eovaxil-5 se trata de un tratamiento para caballos afectados por hipersensibilidad a la picadura de insectos y ademas: la ema avala la primera vacuna terapeutica veterinaria para toda la ue",
+  "url": "https://www.redaccionmedica.com/politica/internacional/20261219/europa-abrira-en-enero-de-una-nueva-via-veterinaria-con-su-primera-vacuna-terapeutica/368594_0.html",
+  "clave": "2027 abrira enero europa nueva primera terapeutica vacuna",
+  "capturado": "2026-12-20",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "terapeut"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "df07a6ed3cd5",
+  "fecha": "2026-12-18",
+  "carpeta": "03 BRASIL",
+  "feed": "Conselho Federal de Psicologia",
+  "medio": "Conselho Federal de Psicologia",
+  "titulo": "CFP participa da construção do 4º Plano Nacional de Políticas para as Mulheres",
+  "resumen": "o conselho federal de psicologia (cfp) participou da construcao do 4º plano nacional de politicas para as mulheres (pnpm), lancado pelo ministerio das mulheres nesta quinta-feira (17/12), em brasilia (df). a autarquia foi representada pela conselheira federal marcela acioli (crp …",
+  "url": "https://site.cfp.org.br/cfp-participa-da-construcao-do-4o-plano-nacional-de-politicas-para-as-mulheres/",
+  "clave": "construcao mulheres nacional participa plano politicas",
+  "capturado": "2026-12-20",
+  "puntos": 11,
+  "prioridad": "A",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "psicolog"
   ],
   "ruido": []
  },
@@ -75,6 +287,44 @@
   "categoria_auto": "partnership",
   "topic": [
    "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "d6c0d7769ccd",
+  "fecha": "2026-12-18",
+  "carpeta": "03 BRASIL",
+  "feed": "Conselho Federal de Psicologia",
+  "medio": "Conselho Federal de Psicologia",
+  "titulo": "APAF aprova especialidade em Cuidados Paliativos, encerra dez GTs e cria comitê nacional de comunicação",
+  "resumen": "a psicologia brasileira passa a contar com a especialidade em cuidados paliativos, apos decisao tomada por unanimidade na assembleia das politicas, da administracao e das financas (apaf). a reuniao foi realizada nos dias 12 e 13 de dezembro, em brasilia, …",
+  "url": "https://site.cfp.org.br/apaf-aprova-especialidade-em-cuidados-paliativos-encerra-dez-gts-e-cria-comite-nacional-de-comunicacao/",
+  "clave": "apaf aprova comite comunicacao cria cuidados encerra especialidade",
+  "capturado": "2026-12-20",
+  "puntos": 7,
+  "prioridad": "A",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "0c5ddabf887a",
+  "fecha": "2026-12-18",
+  "carpeta": "03 BRASIL",
+  "feed": "Conselho Federal de Psicologia",
+  "medio": "Conselho Federal de Psicologia",
+  "titulo": "CFP reafirma defesa da maioridade penal aos 18 anos e do fortalecimento do sistema socioeducativo",
+  "resumen": "o conselho federal de psicologia (cfp) aprovou a adesao institucional a nota de posicionamento publico do forum das entidades nacionais da psicologia brasileira (fenpb), contraria a reducao da maioridade penal no brasil. a decisao foi tomada pela diretoria do xx …",
+  "url": "https://site.cfp.org.br/cfp-reafirma-defesa-da-maioridade-penal-aos-18-anos-e-do-fortalecimento-do-sistema-socioeducativo/",
+  "clave": "anos defesa fortalecimento maioridade penal reafirma sistema socioeducativo",
+  "capturado": "2026-12-20",
+  "puntos": 6,
+  "prioridad": "A",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "psicolog"
   ],
   "ruido": []
  },
@@ -212,6 +462,25 @@
   "ruido": []
  },
  {
+  "id": "950827b3a3dc",
+  "fecha": "2026-12-18",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Comunica GVA",
+  "titulo": "La Conselleria de Sanidad pone en marcha una nueva Unidad de Salud Mental en Albatera",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pd1pBYmE0NXR4c2NyVUNhZENVTmg0LVYycmRfTDNWWlBEYm5qWHBDeVo3NF9RN3dKbXRfdG1mVUFoemd2WUFIUmVqV29zc0x5c3g5QWJwOWNBMHBEQWc1ZThELU4tbHVUQ1gzb19qSQ?oc=5",
+  "clave": "albatera conselleria marcha nueva pone sanidad unidad",
+  "capturado": "2026-12-20",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "1430b796c13f",
   "fecha": "2026-12-18",
   "carpeta": "01 ESPAÑA",
@@ -326,6 +595,46 @@
    "saude mental"
   ],
   "ruido": []
+ },
+ {
+  "id": "ce1fbdbe8515",
+  "fecha": "2026-12-18",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES deals",
+  "medio": "Pampa Diario",
+  "titulo": "La Provincia amplía y moderniza la infraestructura destinada a la atención de la salud mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qMnBpcXN0bzd4TTE0VkExSHF6VENKbnpRZ0RkNTZGYzdreDFYeHR0MEg5Z3ZiZDBLTWhJaXNRVkNGekJSTWlxMjRTVjVaWFBfbW81czJERHF5YkVR?oc=5",
+  "clave": "amplia atencion destinada infraestructura moderniza provincia",
+  "capturado": "2026-12-20",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "38663ffbd0a9",
+  "fecha": "2026-12-18",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR ANVISA (sustituye al feed de gov.br, que rechaza conexiones)",
+  "medio": "Enfoque MS",
+  "titulo": "Pesquisa mostra que sensação de boa saúde mental é maior entre pessoas mais velhas",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3d4QkJsQUs4S2R6ekVpbjBaWkxtN0dQbnEzSl95aHFYaXdfcWVsZDNNcHRpN3JxT3o5Z0NRTkpCNHVBMWEwQWxrZWJ2ZWQxSEZabDhCeXUwSmt3Q0UzRnpnT3BYalJtZnZOcjlvREdxRVlWMUpacmd0bzVnS19JaEt4QndhYkxYUklLdW9TXzF1OU4xOVVGYjBNY1pIUktaV3M1NUo4TTB1V3dHdU9vMjhR?oc=5",
+  "clave": "maior mais mostra pesquisa pessoas sensacao velhas",
+  "capturado": "2026-12-20",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "research",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": [
+   "mostra"
+  ]
  },
  {
   "id": "ef24cc27b619",
@@ -1319,6 +1628,25 @@
   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMEF0YzZ1OWJlcEkxZ2F2RTd0b1lOZC15eUxUNVg4RC1wcUhQdmlGLWQxVEZGVlFiNUdENTVkcWpabmN3a1NNV2lralk5N0VyUDMxbnViWDFFeGlROGNBdGJwRFBPMWtSQnZLZjUxX0gyMmVDbHQxMF9pVXBTbWZLRDVfOU5WSzJQWVNDaWU4MXpwd0o0cDJJMkFTVU5QS0xieVlaSmRydW5lR2wtZGg3ZHB5ZGdTZVlvNHgta3pFdUZFdUFXQmQ2THIxbkhDalBpUmlRZm9ONGJJZw?oc=5",
   "clave": "atencion debatieron desafios personas prevencion ushuaia",
   "capturado": "2026-12-18",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "b935c84d3697",
+  "fecha": "2026-12-16",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES deals (edición US, hl=en)",
+  "medio": "Crónica Balear",
+  "titulo": "Palma tendrá un nuevo centro de salud mental en Son Llàtzer a lo largo de 2027",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWEpIa1hNTUE5dGVHMnJhSXdaZ1o1MXJsZHFqbW1pSFZrNXNUZ1NENU5iRGRDSWZHMFJhNWZUY045MjNXNFcxY1RiN184R2xNcDBKSHRkVEdoYU1FcjNlWGdKaFVYSVhoMnowM1V0UGxTa1dGa3JVU2xYbWI0aW9aaUdjYkhWblRiWmJFTU9xdVAyTXJBS3VTa0lkWlVsMzJhRWtQNEttTXVDeUM4SjgxZWJPdEJvNTNoUGRFWEhWUWNHZllzU1hz?oc=5",
+  "clave": "2027 centro largo llatzer nuevo palma tendra",
+  "capturado": "2026-12-20",
   "puntos": 2,
   "prioridad": "C",
   "categoria_auto": "otro",
@@ -9008,6 +9336,25 @@
   "ruido": []
  },
  {
+  "id": "50cf2ed5d366",
+  "fecha": "2026-11-19",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · EN sobre nuestros mercados",
+  "medio": "KPTV",
+  "titulo": "Man to run from Mexico to Canada for mental health awareness",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbnhObWM3S2h1eVdweTJybERnMmJXcTdSaUhUbWJBS1pmVms5VWlpY0JTUkZqcUNxLVVhUU9yMmVZQUxvakE5ZG8wYXVMT3U1RThTT2dUMXN0NWM4ck5ZWGxIeHJlaE95M0RuazBfdGJTM19vM3ZzeTV3ODhtSXZMaVFIYW55WTJBZThZMA?oc=5",
+  "clave": "awareness canada from mexico",
+  "capturado": "2026-12-20",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "mental health"
+  ],
+  "ruido": []
+ },
+ {
   "id": "5af98f69b78d",
   "fecha": "2026-11-18",
   "carpeta": "05 GOOGLE NEWS",
@@ -12450,6 +12797,25 @@
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55Ql9jcEcwU3BOTFZHMFh4MXlDaTZkbm1LZ3A4alBzZG8ybmxrNTBFaF8xREU2SlNoTGJHSEJQWnVwMU1MTkd4ajJOdjJmX24zcURZTXVrV213OVdpdjk2X9IBXEFVX3lxTE8tN3dNWnJPbGh5V1dRek9DWUQ3OGJkOWJtcTY4aWpOOTJoS2hwZHdrQUJFNURxSExjWUttYnJkV1lvdElkdklZLUdneGYzOFVUOTl6akR4WXhhSUZF?oc=5",
   "clave": "brazil chile community lead",
   "capturado": "2026-12-19",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "mental health"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "363d816e436b",
+  "fecha": "2026-11-10",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · EN sobre nuestros mercados",
+  "medio": "Modern Ghana",
+  "titulo": "Brazil & Chile lead on community mental health",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RTlpQNjV2LV9tQmpQU1kwbzg4OGphNENKUDJnWHV5WUNVdGIxNUJhdFF4Nk1LMzZaaURxTEdZYWFwTG5NSTJwMzZPa3NRVndnVFdTX09xc3U2MkhycE9HY9IBXEFVX3lxTE8tN3dNWnJPbGh5V1dRek9DWUQ3OGJkOWJtcTY4aWpOOTJoS2hwZHdrQUJFNURxSExjWUttYnJkV1lvdElkdklZLUdneGYzOFVUOTl6akR4WXhhSUZF?oc=5",
+  "clave": "brazil chile community lead",
+  "capturado": "2026-12-20",
   "puntos": 0,
   "prioridad": "C",
   "categoria_auto": "otro",
@@ -38380,221 +38746,6 @@
   "categoria_auto": "otro",
   "topic": [
    "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "a77ef9ad4d92",
-  "fecha": "2026-09-20",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "La primera 'biotech' de agentes de IA plantea una nueva forma de descubrir y desarrollar tratamientos",
-  "resumen": "una arquitectura basada en esta herramienta reproduce la organizacion de una compania de desarrollo de farmacos y coordina miles de agentes especializados para analizar datos biomedicos, ensayos clinicos y estrategias terapeuticas",
-  "url": "https://www.redaccionmedica.com/empresas/tecnologia-sanitaria/20260920/la-primera-biotech-de-agentes-ia-plantea-una-nueva-forma-descubrir-desarrollar-tratamientos/353199_0.html",
-  "clave": "agentes biotech desarrollar descubrir forma nueva plantea primera",
-  "capturado": "2026-09-21",
-  "puntos": 6,
-  "prioridad": "A",
-  "categoria_auto": "producto",
-  "topic": [
-   "terapeut"
-  ],
-  "ruido": []
- },
- {
-  "id": "759731285cca",
-  "fecha": "2026-09-20",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "Separar innovación de novedad: la ecuación de los directores de Farmacia para el avance terapéutico",
-  "resumen": "los gestores sanitarios reclaman priorizar las inversiones en funcion de sus resultados y avanzar hacia una atencion mas eficiente y cercana al paciente, entre otras",
-  "url": "https://www.redaccionmedica.com/autonomias/20260920/separar-innovacion-de-novedad-la-ecuacion-los-directores-farmacia-para-el-avance-terapeutico/353096_0.html",
-  "clave": "avance directores ecuacion farmacia innovacion novedad separar terapeutico",
-  "capturado": "2026-09-20",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "mercado",
-  "topic": [
-   "terapeut"
-  ],
-  "ruido": []
- },
- {
-  "id": "14bfefd8f9b4",
-  "fecha": "2026-09-20",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Litoral",
-  "titulo": "Una ley busca proteger la salud mental en los ámbitos laborales",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQM0FSc1lzMXVjQlFJVXcyMU12dkJIeEZxSEVFeVNlUFgwM18zc0oyenlTMUdNTGxHZ3hMb0JEZTlJM0V0RHUtd2N2dGR5VS1tbGtrQmxzQWlpM2tXUEYyN3VrelByMk5UcktLVTBBaUF3OE1LZUpCbktHbWN6V25MZE5DcFlaQzNqUlVPYVVDdk1yQkVQeDQ0WTNqcWs5bFUxSHB3OTdiWG1mNkNXODJzd2MwZHpiU0R4dnNBcS1DeVFONFJZRnlyb2Q2THZTTWw5RnBmSHJ5UDNyT2JO0gHiAUFVX3lxTFBIcGR2azlhaUU4dWROQXVpVV8yTmp0anNvNjducEpycjkxV0tIOTRuMHlPazhUOWw0VmZoU1VoYVdXMWpkZzVhZVM2LTBIcGxIOEdPcjhKZW5RU0lDOVFPdnR6NmxWd01EVVdyZlpOcXFUMHd1c284bFpQZHl0VzV6WjBTOGFXQ1d2NjZBVkdqbWxXdkE3YTRNd1lhQ1d5a2ZFZ0JCSGdCQ1ZObnJwdXdpYllySlFoMGQ3cHNPSXZmWkxoREtFQnZUZTRFYzNnbzRkSFFmWlFhcjBYY0VFZk9tdmc?oc=5",
-  "clave": "ambitos busca laborales proteger",
-  "capturado": "2026-09-20",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "af292edc72e8",
-  "fecha": "2026-09-20",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Mirador Provincial",
-  "titulo": "Una ley busca proteger la salud mental en los ámbitos laborales",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUNpcEwyVW96X1k0QjlMVFpqNHcwNVJ6U3ZXajJaUUdUYUJjTFFneEV3aTUxV1dOT1d3V0g5NWVJcEF5UkpodDF2cU1KXzl6dlVxSi1tTzE0bGRNQ3YtQ3J2ZTBKZ2R6c0szbW0yX2FZMHBWT1ZmUDduMmMtY2lwYllfSFRSQzVJV2xGZjFoaHl5ZVFULW9vTWlvSDZicDdLWVIwQnBrWGY0dlFwbHc?oc=5",
-  "clave": "ambitos busca laborales proteger",
-  "capturado": "2026-09-21",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "d98db242e143",
-  "fecha": "2026-09-20",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Sur 24 Noticias",
-  "titulo": "El Senado santafesino sancionó por unanimidad la ley de salud mental en el trabajo",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ3d2a0lQYzQzdzRNcmRzclR6N0dZRmJiUE5POF9DWHg3TmxJd0dhaG1MREZmb0YwcGYwVG1hbTJPVUViWURZNmRQNkdqUnNIR1k1MVNfQXc1MnE4cDBQRFBzZ1p3TEtiV0ZKMUQ5Y05xVlhtWEhaVUZZZ2lyZEdZWi15aVlvUGk2LUp5dTFyblNOWVh0WnBmSUIyN2hIY0pkRTVpeUNhLWJWdnNrb2xTMDAtenQwZ0E?oc=5",
-  "clave": "sanciono santafesino senado trabajo unanimidad",
-  "capturado": "2026-09-23",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "216ed23c74c5",
-  "fecha": "2026-09-20",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Litoral",
-  "titulo": "Una ley busca proteger la salud mental en los ámbitos laborales",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQM0FSc1lzMXVjQlFJVXcyMU12dkJIeEZxSEVFeVNlUFgwM18zc0oyenlTMUdNTGxHZ3hMb0JEZTlJM0V0RHUtd2N2dGR5VS1tbGtrQmxzQWlpM2tXUEYyN3VrelByMk5UcktLVTBBaUF3OE1LZUpCbktHbWN6V25MZE5DcFlaQzNqUlVPYVVDdk1yQkVQeDQ0WTNqcWs5bFUxSHB3OTdiWG1mNkNXODJzd2MwZHpiU0R4dnNBcS1DeVFONFJZRnlyb2Q2THZTTWw5RnBmSHJ5UDNyT2JO?oc=5",
-  "clave": "ambitos busca laborales proteger",
-  "capturado": "2026-10-07",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "8ebaf47b0092",
-  "fecha": "2026-09-20",
-  "carpeta": "03 BRASIL",
-  "feed": "Conselho Federal de Psicologia",
-  "medio": "Conselho Federal de Psicologia",
-  "titulo": "CFP abre inscrições para a 4ª edição do Prêmio Profissional Virgínia Bicudo",
-  "resumen": "o conselho federal de psicologia (cfp) realiza a 4ª edicao do premio profissional virginia bicudo – “praticas para uma psicologia antirracista”. a premiacao busca identificar, valorizar e disseminar estudos e iniciativas de profissionais da psicologia, coletivos e grupos que abordam … o post cfp abre inscricoes para a 4ª edicao do premio profissional virginia bicudo apareceu primeiro em conselho f",
-  "url": "https://site.cfp.org.br/cfp-abre-inscricoes-para-a-4a-edicao-do-premio-profissional-virginia-bicudo/",
-  "clave": "abre bicudo edicao inscricoes premio profissional virginia",
-  "capturado": "2026-09-21",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": [
-   "inscricoes",
-   "premio"
-  ]
- },
- {
-  "id": "a0934719dcac",
-  "fecha": "2026-09-20",
-  "carpeta": "01 ESPAÑA",
-  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "titulo": "El cuidador es el segundo paciente del alzhéimer",
-  "resumen": "psicologia rosalia sierra dia mundial cuando se habla de alzheimer, la mirada suele concentrarse en quien recibe el diagnostico. en sus perdidas de memoria, en la evolucion de la enfermedad, en los tratamientos y en la progresiva necesidad de ayuda para las actividades cotidianas. pero hay otra persona que tambien entra en el recorrido de la enfermedad y que, con frecuencia, queda en segundo plano",
-  "url": "https://www.diariomedico.com/psicologia/cuidador-segundo-paciente-alzheimer.html",
-  "clave": "alzheimer cuidador paciente segundo",
-  "capturado": "2026-09-21",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "mercado",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": [
-   "dia mundial"
-  ]
- },
- {
-  "id": "2703b47fbe1f",
-  "fecha": "2026-09-20",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "La cara B de la 'generación sobria': Psiquiatría alerta de que los jóvenes cambian el alcohol por los ansiolíticos",
-  "resumen": "el malestar emocional encuentra nuevas vias de gestion, en un contexto marcado por el autodiagnostico y la cultura de las redes sociales",
-  "url": "https://www.redaccionmedica.com/profesionales/psicologia/20260920/la-cara-de-la-generacion-sobria-psiquiatria-alerta-que-los-jovenes-cambian-el-alcohol-por-ansioliticos/350039_0.html",
-  "clave": "alcohol alerta ansioliticos cambian cara generacion jovenes psiquiatria",
-  "capturado": "2026-09-20",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "psiquiatr"
-  ],
-  "ruido": []
- },
- {
-  "id": "e8a5e73975c1",
-  "fecha": "2026-09-20",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "larazon.es",
-  "titulo": "Las enfermeras como pieza clave del cuidado de la salud mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0h3VV9KOGJmTHhlazI2OGtaSTYwOGN5cVhWRGs5ZUFpdUs3UzFOeWFlLVNmeVhwN19SeGhJZDJpWlhBREhVX0xJazJ2Y1pBZkg0SHZXVkNYcF9QZ3ItaEw5QmY2QWMxNVYxY2plNmUzMkxvSUllcXByMmQ2WWhGbk9JQlBUb2gzdVktZ0NUem1qTWZ4d0dLMUZsRG1zUmlNRTFKS1h5VnFWdlA4WjFndHhJUmhiQdIBygFBVV95cUxQSVhWZF9nUEptT3hVaDBiRlgxQXp4MFdDMTVwZFFnNm1vN2ZDRktra3E3TVgxbTUySWFrUFZ1czVtcy1ndTdGby1jWXpTYWZyR0YtREFYSjViTW1QQjNIb3hBYjBqR2pkeVZDM0FWa0FnLTFfNXJKd0t2cnJaMDdwTVdUVktnQ3dfemFyYWpVT2NmeDd0MjdQNTFUazluSGRNbWJEYlpOblc0YWpocG1GYUZhNnR1eGdELWhCSkIyZGRDeDBZV25rbW53?oc=5",
-  "clave": "clave cuidado enfermeras pieza",
-  "capturado": "2026-09-21",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "17288d01a7b5",
-  "fecha": "2026-09-20",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Página Inicial",
-  "titulo": "CAPS TM III promove palestra sobre saúde mental e reforça importância da escuta e do acolhimento - Prefeitura Municipal de Várzea Grande",
-  "resumen": "caps tm iii promove palestra sobre saude mental e reforca importancia da escuta e do acolhimento prefeitura municipal de varzea grande - pagina inicial",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ3BHc3BDTUhRenhqZExBUC16WVVyLU81c2RrZlZlLTJiTFB5M3VpUnNoWWg3ckdNWXVxelBld2lRb0xaUE9lSHY5LW1ZMTlkMElkekJVeHBteThMWldFV3loSUJRTi1vMnJ6dW54WW1Iam5QY2RLckxMQ0IzZ0stdjB1aEZhOGNqVjJrUjBrVFVaeFhFcndSdWxKOHNzemhEdWpuOXZFbUdQZE9zMVZPemNNXzllYzhJLTdPbldOekNYOVdXZEkwZExrRElPVUhWUXE0enRqeUhES1poUlFN?oc=5",
-  "clave": "acolhimento caps escuta importancia palestra promove reforca",
-  "capturado": "2026-12-16",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental",
-   "caps "
   ],
   "ruido": []
  }

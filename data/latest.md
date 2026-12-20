@@ -1,7 +1,10 @@
-# Hemisferio — señales 2026-12-11 → 2026-12-19
-149 ítems con tema salud mental de 1055 leídos · 136 historias únicas · A=17 B=47 C=72
+# Hemisferio — señales 2026-12-12 → 2026-12-20
+146 ítems con tema salud mental de 1203 leídos · 131 historias únicas · A=22 B=41 C=68
 
 ## PRIORIDAD A — hechos con datos (leer artículo completo)
+- [2026-12-18] [03] **CFP participa da construção do 4º Plano Nacional de Políticas para as Mulheres** — Conselho Federal de Psicologia · cat≈sistema_publico · 11 pts
+  o conselho federal de psicologia (cfp) participou da construcao do 4º plano nacional de politicas para as mulheres (pnpm), lancado pelo ministerio das mulheres nesta quinta-feira (17/12), em brasilia (df). a autarquia fo
+  https://site.cfp.org.br/cfp-participa-da-construcao-do-4o-plano-nacional-de-politicas-para-as-mulheres/
 - [2026-12-14] [05] **As pessoas estão adoecendo no trabalho — e o governo resolveu regulamentar. 
 
 No DeFrente com Decio Pompêo, o psicólogo Daniel Gil Gomes explicou a NR-1, a norma que trata das questões psicossociais nas empresas, depois que os afastamentos por adoecimento passaram a pesar no INSS. 
@@ -15,6 +18,8 @@ Na sua empresa, alguém cuida da saúde mental da equipe? Comenta aqui 👇
   https://news.google.com/rss/articles/CBMitgFBVV95cUxNY1JBb0E3cTNBcFJ0VWZ2QmhNNVQzNjRvOXNQR1hnQXVSQjA5X3l0WDc4NWptYU5BXzYyZzJIMlcwcGtBWmNncjB0TGVpd2RuWnRkQkhDZFZyeEFibkdnRXpzMVlHT1NmNmpCakJmQnl4d0hzN2FBdDVraDNFRndiQXR4YWJZeVQ2NVQwZm9LVEpzbXZGYWNkdlJLLVNLM3JmTzE2d1dWNE40ci14THBnQVdCZThtQQ?oc=5
 - [2026-12-18] [05] **STF amplia prazo sem multas por riscos psicossociais na NR-1** — Portal Contábeis · cat≈empleador_aseguradora · 9 pts
   https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWNMYjVhRTFLWUJ5d0RhOVVyZ2Nyak52TE05MHNYbnMwRWlYbUE4R2wyNDlaajhNLURtd3BnajVjQVlySUJmOE5DYmxVNnozOG9zODhDc1NTR3NQN3NhZkhGajVIYTVDUm8xeFlnQkNjRWVhRDF3ckZHTjB2TjhYaFRmN0ZydUJpc3ZuSTNoNFV1T0E1UG5TV0JpZk00S1dZZ09pRDhYdzM?oc=5
+- [2026-12-19] [05] **Saúde mental: STF adia até março multas da NR-1 a empresas** — Blog do Esmael · cat≈empleador_aseguradora · 9 pts
+  https://news.google.com/rss/articles/CBMigAFBVV95cUxQSEhjd0NFT0ZQbXhEUERsNXctYjN5ZzVEVVJ1aG5DMDQzdE11dlV5Sm15T3RkdGJySnBPUXhXd0hlY1ZaZFplREpjak9yTWEwdXRaaWRHZHBIUlg1blJHNHdXQlhCbFJxWnk0TnJjVFdoOFpEeWZsREltVU5zM3oxVA?oc=5
 - [2026-12-17] [01] **El reto de Psiquiatría para personalizar las terapias en adicciones digitales: "Necesitamos un estudio de resultados"** — Redacción Médica - Home · cat≈research · 8 pts
   una investigacion del hospital gregorio maranon identifica tres perfiles clinicos asociados a los videojuegos, las redes sociales y las apuestas online francisco ferre, director del instituto de psiquiatria y salud menta
   https://www.redaccionmedica.com/autonomias/madrid/20261217/el-reto-de-psiquiatria-para-personalizar-las-terapias-en-adicciones-digitales-necesitamos-un-estudio-resultados/368414_0.html
@@ -32,8 +37,11 @@ Na sua empresa, alguém cuida da saúde mental da equipe? Comenta aqui 👇
   https://site.cfp.org.br/cfp-e-reeleito-para-as-coordenacoes-nacional-e-executiva-do-fntsuas/
 - [2026-12-17] [05] **Minsal presenta su Plan de Inversiones 2026-2030 con foco en atención primaria, cáncer, salud mental y red hospitalaria** — La Tercera · cat≈sistema_publico · 7 pts
   https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLTNhRDRCZTExcWVUdzFkcEdvcWljeTBFU0VDM0lKMURfRTJFMGFUTHhLbUFxdzRKdWZHOWhLUU4tSDh3WVR3b3VkUXJzUjdIdmFBeUphUElncWJRLTQ4WnNWblRtSUlraWQ5X1ZfWkhzcTZ6RVB2ay05UHY4UDRjRVMwYzB5SndDcy14S1NpUnhlRTRuOVZzWHRvckpGUEkyMnFXQjNVZUQwSVJHcTFMdDBhd1ZmTkRYOTdTUllMdU1QWnRwbDM5VThzNDRETzA1X0xKcVFIMEU1Z0NCRkFXSkwzdkhiR3Utcm5ocWtxZUhERG_SAZQCQVVfeXFMTjZiSlY2ZWk2bU14SC01ZjZlTWtwVlhZYk9fZ3NCX0ZNak9SdWxiU3lqMXBVaEx6bTAxT0JrVENjY0QtNUs0dHRJMWNiS25iSDFMaFNUYXVjbm9BLXJSMnhrVWJScEZIZW1VZkdwQ2xvS3NxeXM3ekdsbGo0Qm5zVVRmcDA1ZDVkVmwyTEtOMVZ6anhxOTcxQnZVTTlKMTVtNjVtV3V1OXdqZm1tRFlNdEVFVjBkT2pQOVo4eEY5WXNIYi1qcW1PbDkxdG15ZklZdXNwclBlLTBVeHhCMHdIVl9RTWZjSmx4UjhRa1dUa21faTJLMWw0QTlPdUdYWnMyOUxocjFVa0JMMHU1RGIwcjZzU09q?oc=5
-- [2026-12-11] [05] **Petrecca cuestionó el destino de los fondos de la ley de ludopatía y reclamó más prevención** — Infonoroeste · cat≈regulacion · 6 pts
-  https://news.google.com/rss/articles/CBMiywFBVV95cUxOQXdkMnd1Q3NfcGtvRkgxQnUzWllTbnEzcUVtYjlrYUtFdTMxQ0MtLWhoYjNRMEh3Rmp1NWRhZ29OZGtRSklleXIxRTRBZkpCSDNJb3hUbE5jZXJhOXl4TDZBTmJWMTlmSnU2MGVIS0lySEI2QTQ3elZCNmc3LURYRUFZUVZ3MGZZeElheEtKb0l6a3h3c1ZEU0N5MVU5eVlVbWk3dXZOdzlnQUFXalZINTFtaWQ4UGNITFFRUWhZbUFkOUJ4c2dJdGJUYw?oc=5
+- [2026-12-18] [03] **APAF aprova especialidade em Cuidados Paliativos, encerra dez GTs e cria comitê nacional de comunicação** — Conselho Federal de Psicologia · cat≈regulacion · 7 pts
+  a psicologia brasileira passa a contar com a especialidade em cuidados paliativos, apos decisao tomada por unanimidade na assembleia das politicas, da administracao e das financas (apaf). a reuniao foi realizada nos dias
+  https://site.cfp.org.br/apaf-aprova-especialidade-em-cuidados-paliativos-encerra-dez-gts-e-cria-comite-nacional-de-comunicacao/
+- [2026-12-19] [05] **Sanidad presenta sus esfuerzos para mejorar los servicios de salud mental en el Foro «Galen Africa 2026»** — الهيئة العامة للاستعلامات · cat≈sistema_publico · 7 pts
+  https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVjloQjNVQ3RZRjFxOGtmUFk3NzQ1dVdBSzBOZFhzWVpWZWs0VEgxZ251aTd4UmhEWVdkdG53VzQ4R3lNdGVlQV9lWl9BU205S2MwYS14eGhpcDJPRlpYNVRBamRveUpNQmVrdzJjYTFlVGg2UkRzWWR5NVlFdmZ5RUJtZURMUHI4Ynp4SDZXaDlia1NmT1VObzlldGEtcXNiLXBDdHVnMzN2SDRnSkthQ05GUEJ2SzNJUmhfNzd1VWFELXJpd252NHpWcWZHOHlMZ0tNY0s0eWhtNmhLUWd6SllmaGxudy1TU3ZYWUx5MXlNYklmeFQ4dk1YOA?oc=5
 - [2026-12-13] [01] **Del sillón del dentista al móvil: la terapia digital contra el bruxismo es un complemento con un examen pendiente** — Redacción Médica - Home · cat≈research · 6 pts
   un odontologo y un cirujano maxilofacial cuentan a redaccion medica como la posibilidad de realizar tratamientos en casa contra el bruxismo y los trastornos temporomandibulares complementa la consulta y favorece el avanc
   https://www.redaccionmedica.com/profesionales/medicina/20261213/del-sillon-del-dentista-al-movil-la-terapia-digital-contra-el-bruxismo-es-un-complemento-con-examen-pendiente/368101_0.html
@@ -52,15 +60,13 @@ Na sua empresa, alguém cuida da saúde mental da equipe? Comenta aqui 👇
 - [2026-12-17] [03] **CFP participa de plenária que reconduz a mesa diretiva do Conselhão para o biênio 2027/2028** — Conselho Federal de Psicologia · cat≈regulacion · 6 pts
   o conselho federal de psicologia (cfp) participou, nesta segunda-feira (14/12), em brasilia, da 132ª reuniao plenaria do forum dos conselhos federais de profissoes regulamentadas, o conselhao. na reuniao, a mesa diretiva
   https://site.cfp.org.br/cfp-participa-de-plenaria-que-reconduz-a-mesa-diretiva-do-conselhao-para-o-bienio-2027-2028/
+- [2026-12-18] [03] **CFP reafirma defesa da maioridade penal aos 18 anos e do fortalecimento do sistema socioeducativo** — Conselho Federal de Psicologia · cat≈regulacion · 6 pts
+  o conselho federal de psicologia (cfp) aprovou a adesao institucional a nota de posicionamento publico do forum das entidades nacionais da psicologia brasileira (fenpb), contraria a reducao da maioridade penal no brasil.
+  https://site.cfp.org.br/cfp-reafirma-defesa-da-maioridade-penal-aos-18-anos-e-do-fortalecimento-do-sistema-socioeducativo/
+- [2026-12-19] [05] **Lei nº 15.582 garante acesso de idosos a tecnologias de saúde mental** — Espaço do Povo (+1 medios más) · cat≈regulacion · 6 pts
+  https://news.google.com/rss/articles/CBMigwFBVV95cUxPQlQ0Yy1zdTNxZ0xzbUVoV3ZFQVgzOW9HSU9yemxTNlBMUW41NWJqNm5VUktOZnV0OGZzVkFWNFh5N3VscmZudEk1bTYwOG9jel9jcklpTEs2YmJraUk5TTRsV3M0UFFVcl9tc0tLcFhoYlFvS25LVVlzR0xtRDhaTFY1NA?oc=5
 
 ## PRIORIDAD B — contexto útil
-- [2026-12-11] [01] **España se sitúa entre los 20 países con más patentes de inteligencia artificial aplicada a la medicina, un área que crece un 22 % anual a nivel global** — El Referente · cat≈producto · 5 pts
-  espana ocupa el vigesimo puesto mundial y el decimo de europa en actividad de patentes de inteligencia artificial aplicada a la medicina, con 361 familias de patentes internacionales. el pais destaca especialmente en amb
-  https://elreferente.es/ecosistema/espana-se-situa-entre-los-20-paises-con-mas-patentes-de-inteligencia-artificial-aplicada-a-la-medicina-un-area-que-crece-un-22-anual-a-nivel-global/
-- [2026-12-11] [05] **A Brigada Militar encerra 6ª edição do Curso de Saúde Mental com palestra sobre abordagem humanizada** — Brigada Militar · cat≈mercado · 5 pts
-  https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb0lpLThaYkI2VTFUWG95M0ZPbk5JQTAtcjBpMVdpaUx2bTRBMUhEVjdNUmwyUXlGM1pXcFlacWlIRUltTFZTekNReDJYSkEyWDFFWHZBc1hCNjA2ejdBb1Etd2JRSFRnWmxQb2MwY1B6MnJvdWlIb0lMX2lHVVQzMEJ0VEttNk4wYk9ybzVwdWRqQ3hzUFZIdmliTjNNb3AyLUhUZVgwYXRwWlN5VmhIN2tLaHo0S0JlbnNzMXpEb25ZME1YYlNRSTVLWlVHSzBrcGc?oc=5
-- [2026-12-11] [05] **Grupo de Saúde Mental da UBS Paiol Grande encerra atividades de 2026 com reflexão sobre caminhos, escolhas e novos começos** — Prefeitura de Erechim · cat≈mercado · 5 pts
-  https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdWFXRFI3OTYzQlVrb0hpOVZIYzVTekkzVDhZRjhxYzJDZ2RZQjFGbGtGN0RIbE1fRmlNNEViOFVoOHdNUk9YcFlwZkRqYVpPSk9OTjlhOENUcXNkUWNWRXN2NXRXRUUxNXRXeHVrU05GQWxLbklocUxYLTRRbllJaFBZc2tIVldSU0VobFpYaENwaDBQNmlYbVlkTWNKUi15VWxLZFhfUnNHeEkyUnNYZ29PVmR0SkNNMUhqQnNFM0JaS1FxNEZrVk1ZbWwxeXJUdEEzUTVEMGhhei1VT3pWeUVsaHpuOW1lTjVna1dFenctOXowM1NJMFBnOA?oc=5
 - [2026-12-15] [01] **Los anticuerpos contra el ébola desarrollados hace más de una década mantienen su eficacia frente a la variante Bundibugyo** — Gaceta Médica · cat≈research · 5 pts
   un estudio coordinado por el hospital 12 de octubre demuestra que preparados terapeuticos almacenados desde 2015 conservan su capacidad para neutralizar en laboratorio la variante responsable del brote actual en africa c
   https://gacetamedica.com/investigacion/anticuerpos-ebola-desarrollados-una-decada-mantienen-eficacia-bundibugyo/
@@ -70,10 +76,9 @@ Na sua empresa, alguém cuida da saúde mental da equipe? Comenta aqui 👇
 - [2026-12-18] [01] **La Comunidad Valenciana activa un protocolo de coordinación para atender a personas con problemas graves de salud mental** — Redacción Médica - Home · cat≈research · 5 pts
   se establece un procedimiento de coordinacion, colaboracion y cooperacion para garantizar una atencion integral y de calidad. se codificara a los pacientes en funcion de tres variables: estabilidad clinica, apoyo sociofa
   https://www.redaccionmedica.com/autonomias/comunitat-valenciana/20261218/la-comunidad-valenciana-activa-un-protocolo-de-coordinacion-para-atender-personas-con-problemas-graves-salud-mental/368804_0.html
-- [2026-12-11] [05] **"Para nosotros como bloque PRO esta es una ley de Salud Mental y no una para obtener más recursos", aseguró** — Diario Actualidad · cat≈regulacion · 4 pts
-  https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFqYXVnelJpZEFkOW42bHFCN2tSUHFabnVjSklQQ0RieGxYNzlLLUJqa2d4SzZaa2lTblgzOHZHMnprYUhLbHY2Ul9oN2g0WVhrUExXZVU3WElzUVRSb0lCUXExbFY1OU5qaXJNdmZCeWVKdnR3akJrd18zMkhXYVNQSFBOZUwtdGdya0lhVEV3dW5waEVtVjBpT0I3Y21vcGNoZmZQaUxyREFHX1NETEhTVWxDY1FSWmkzNFdHdTcxVkNYZTFsaWNaM0VjWDZBYXpNZHBTUEp6dzFIVEcwTEx0bUfSAewBQVVfeXFMTVdHa1lMWGFqR1owcnprSk9FbXJfMXFfTmNBdHBldDEwd3hxaHJDNkNyT2I3aldUUldqbnZabVUwbDBqemdkOTdjSjF6YWtMeEJsSXB3ejA1OW80V1lveDJBb1BfbjhZbl9zdHhqU1E0VW40VVZac2x4cEtmVWR2SXQzaXNpX1dYcEhiRWlQdUhHUjI4NHBmOF9jallHdFlSN19FR2x0cnBPZFBHRE1tc1VSaTBfczJ0NE1VNUZPV2NOdk5WYTZjaFVFcFR2bGt1WmNoX0hEejRtc3VVY1BtUk5uZEI1REVFWFZtcHM?oc=5
-- [2026-12-11] [05] **El Senado bonaerense convirtió en ley el proyecto de prevención de la ludopatía** — el1.com.ar · cat≈regulacion · 4 pts
-  https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkhqYXhOYXFvclowdTdCWktIdTR5Z21iNWZOTmtNYUtOX3RHLW95ajBhRnJTMFYzVnhxRlMzb212SUl3eXVaTERVdV9LNmFZY3JOel84SkpUZUlGXzl4VlZqTS1qejFoT3VBd054R3VQcVkyLS1YaTNsXzc0bFlEUkFnWk1MWm9abFg4UmhIWjBWWkNIZVVMemZOdkRsMnUyWDZCdjhaRnFsTFZORkMtZV9sbVNZTnF2cVZR?oc=5
+- [2026-12-20] [01] **El inesperado hábito de los estudiantes de Medicina con una enfermedad grave** — Redacción Médica - Home · cat≈research · 5 pts
+  un estudio publicado en bmc medical education revela que el 30,1 por ciento de los futuros medicos adopta un perfil evitador cuando una patologia severa afecta a su entorno o a si mismos aunque la mayoria busca informaci
+  https://www.redaccionmedica.com/formacion/estudiantes/20261220/el-inesperado-habito-de-los-estudiantes-medicina-con-una-enfermedad-grave/368892_0.html
 - [2026-12-14] [03] **CFP lamenta a morte do cacique Raoni Metuktire, referência mundial na defesa dos direitos indígenas** — Conselho Federal de Psicologia · cat≈regulacion · 4 pts
   o conselho federal de psicologia (cfp), por meio da comissao de direitos humanos (cdh), manifesta pesar pelo falecimento do cacique raoni metuktire, ocorrido nesta segunda-feira (14), em mato grosso. reconhecido internac
   https://site.cfp.org.br/cfp-lamenta-a-morte-do-cacique-raoni-metuktire-referencia-mundial-na-defesa-dos-direitos-indigenas/
@@ -126,8 +131,6 @@ Na sua empresa, alguém cuida da saúde mental da equipe? Comenta aqui 👇
   https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYTRDSEg2Z1E1VUc1Mko1NGM4OHdsbkM3OFdhRHV6MlQzUjNQRVNjWFJsTUtDdzNfNk43a3U0RWMySVBraHZGTE8tUHpBNjdnbnhjX2FxZkJLanFFR3NJRnpGcVA3TmxEdWZWVTBTLXNCX2Z5ZFBjLTNxUDUyNDdGVUtwNlY3bnQ1WG5rWnR1N09yOFNVc3RMZWVVZVZpenA5ejB3a1ZwNXl2Mjg1RUJzZjlvNklPME1RTjdZWElFVlMyWWFyOXh6eVlyaER3UWFMVGQxM3JoenVMZHJNYkhxZ0FoNA?oc=5
 - [2026-12-16] [05] **CCJ aprova verba do FNSP para saúde mental de policiais** — Jornal Ponta Grossa · cat≈regulacion · 4 pts
   https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSG9jWTdBcG82UWxjUm5HQlZubVJpMmNKbzIzSjhWWmZmYlhCbGRvUEFWYVdXUWRsOWphQlEyZ1U3Qnhad21QUEtIelQzVG9uMnNhUllHdkhuMW1TdkNINXpIVUp1N0lmZW1qUjlFOEgzajFibVFHSlI2dHFOcWdKRlRVVmFMaEpTejBsMmVsZ19IcHNXZHI4NWJqa2RvZ29jUkF2emljWXlRTlE?oc=5
-- [2026-12-16] [05] **Lei garante acesso de idosos a tecnologias para saúde mental - aRede** — aRede · cat≈regulacion · 4 pts
-  https://news.google.com/rss/articles/CBMinAFBVV95cUxPdURIRkVIU19zR3VVT2t1UjZxVWt0LTRXT2ZFOVR0LUk2VUlVc2FLMkJwOWJmbTdyWEJkNXZ3c2laUWtJVlhhWi15WUd2dkNqVmRKZFJ6UFJZdG1xcldNRDRzel92VzFId2k2a2h0ejV1THo2eGt6QldyOHdEU2xGdU9GNThkX05rdDdodmRBMlh3b2R6Z2pPTmVwRnfSAaQBQVVfeXFMTXZhZzlIT0hPUGV5UmgycDdSdXlWSDRzVG44NUdna1c5UUxTN2tkQy1BRnZPblBWYzd5b19fQ1F2Z2RyWThwa2VXaHNoUUVMYjJVTE5yVlVROXdWMy1PanhFampmQXVHRW16ODAyTTYzNjQ2TmdxUnpxZDhxNlR5QmtSZnJycV8zSnYwUVY3ZmVsdFNUTXpaeWxLdzZEaEdHVWUyMjA?oc=5
 - [2026-12-16] [05] **NOVA LEI GARANTE ACESSO DE IDOSOS A TECNOLOGIAS PARA SAÚDE MENTAL** — Rádio Difusora Ouro Fino · cat≈regulacion · 4 pts
   https://news.google.com/rss/articles/CBMisAFBVV95cUxQN2RxeFZxX1g0UUpOSF9XdjVUTmZiOVRoWEhqb3VCVWZTWGZkQWwwTU1aRkpXcGFJeVprbXhvSjZsa2FoNjJQVTE5NXpENjZWSzQzaG9oeEMzNVpJN1R2TXZ2Q21BNnpZNkhFX04xRzlmZVFSSjkzRVUyWXAtRG5QS1JxZ2llcFZ5SjR5dUhsZFprREVXRDN2TEFhRDRCU28zRXBsYzdueC1BLVhPMDFIcA?oc=5
 - [2026-12-17] [03] **No Senado, CFP defende ciência e proteção integral no debate sobre consumo problemático de conteúdo adulto** — Conselho Federal de Psicologia · cat≈regulacion · 4 pts
@@ -141,17 +144,6 @@ Na sua empresa, alguém cuida da saúde mental da equipe? Comenta aqui 👇
   https://site.cfp.org.br/camara-aprova-reforma-do-codigo-de-transito-com-avaliacao-psicologica-em-todas-as-renovacoes-da-cnh/
 - [2026-12-17] [05] **Nova lei prevê acesso a idosos à tecnologia para proteger a memória e saúde mental; veja** — meutudo · cat≈regulacion · 4 pts
   https://news.google.com/rss/articles/CBMi0gFBVV95cUxObWYtVlh1WW5EZzNZd05ud19mNHJkdzBYemZodXZlTUgtQU9qczVUVUpaZ1Itd0tMaXN2Vk1qdUtEYXY0QkpTbjJKZGJRSFNpX0QwMUlKQWExUE03RW1YRGRHaFhjSDdPckpmcEpLNGotU3ROSE5uc0xQcFI3ejJsdnJEcE5oWDhNOEJXMGxHN0VwUGU2RkZuVktzM19PdnlyNWJKWjNVUHVpMDhaVmkzOWV0ZktPQlRFNWlNZkNLVTdFVzV2V0d1RDE3YnhrNkhUc1E?oc=5
-- [2026-12-11] [01] **Enfermar en tiempos de inteligencia artificial** — Redacción Médica - Home · cat≈producto · 3 pts
-  david vila perez, psicologo de linde medica
-  https://www.redaccionmedica.com/opinion/20261211/enfermar-en-tiempos-de-inteligencia-artificial/368020_12.html
-- [2026-12-11] [01] **¿Presión ante la cena de empresa? Expertos aconsejan reducir la autoexigencia y respetar a los compañeros** — infosalus.com · cat≈empleador_aseguradora · 3 pts
-  el psicologo de blua de sanitas jorge buenavida ha explicado que las cenas de empresa, habituales ante el fin de ano, pueden generar ansiedad anticipatoria, que se manifiesta dias antes del encuentro mediante pensamiento
-  https://www.infosalus.com/salud-investigacion/noticia-presion-cena-empresa-expertos-aconsejan-reducir-autoexigencia-respetar-companeros-20261211174538.html
-- [2026-12-11] [01] **Vacuna contra mutaciones en BRCA: hacer de la resistencia una oportunidad terapéutica** — DiarioMedico - Plataforma de profesionales sanitarios · cat≈mercado · 3 pts
-  oncologia raquelserrano simposio sabcs 2026 una vacuna dirigida a las mutaciones de reversion brca1-2 -mutaciones somaticas secundarias que restauran la funcion del gen brca1 o brca2 mutado y hacen que los inhibidores de
-  https://www.diariomedico.com/medicina/oncologia/vacuna-mutaciones-brca-resistencia-oportunidad-terapeutica.html
-- [2026-12-11] [05] **Destaca Jurisdicción demanda de consultas psicológicas y uso de servicios para atender la salud mental** — Super Channel 12 · cat≈research · 3 pts
-  https://news.google.com/rss/articles/CBMixgFBVV95cUxPZERZSWcwRGpnQnREUk5pQ1RqU19Zb1NkbzBMUW05Z0tEQ1ZGMnVaRWpDYVBwc0VnVldzZzkyQWpMRndKZjJLUUtMOEdDcHRxVlhCLUtxQi0zSnFuSndPbEZzbTZIeFhjeUNWRWNpTk1LQXZOUWRIbFZhS3JUcDV4aDJsSjNPWUtZY0l4V1gxVlRQZVoyb0t0MVF2U3FDWXdCTVlQRm5JaUVtVThIcm9oR0pBWnhRWkVadk9OMWN3MkhiNWxPNUE?oc=5
 - [2026-12-12] [01] **¿Puede influir lo que comes en tu salud mental? Una revisión asocia el pescado con menos riesgo de depresión** — infosalus.com · cat≈research · 3 pts
   un nuevo estudio realizado por un equipo de investigacion interdisciplinario de la facultad de salud publica de la universidad george mason (estados unidos) ha analizado la evidencia existente sobre la relacion entre el 
   https://www.infosalus.com/salud-investigacion/noticia-puede-influir-comes-salud-mental-revision-asocia-pescado-menos-riesgo-depresion-20261212081451.html
@@ -164,12 +156,16 @@ Na sua empresa, alguém cuida da saúde mental da equipe? Comenta aqui 👇
   https://www.consalud.es/autonomias/c-valenciana/el-consultorio-fuensanta-estrena-instalaciones-y-amplia-su-cartera-asistencial-con-dos-consultas-de-salud-mental.html
 - [2026-12-17] [05] **Informe sobre Educación en La Rioja: Reforzado con más inversión o becas, tiene la salud mental como mayor preocupación** — Europa Press · cat≈research · 3 pts
   https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdkFCdVpRRFk3SnRQdmlhcjhRZmJwTllfMGFPVGg2TmQ2LTM4Z2Q5Y2t5Nkd5bFpmbDhieHJZZ0ljdWplb3FiNHgtbU5yZU9CMmFRczJBSlN6M0N4TWF5RkMzc2ljTWpya2RTTmloVHJmMmx1TzVlV0ZPcXNySnZqazR5bUM2T1I0NGI2Uy03RXIwemIyYzVLa0gyNFRqZWctbGNxMnpybVREejZ1Q2FpU0J5a0x2VTF2RDVzY1diQmxqN081cGF2QUJ4QzRKd3dFZkFJeTJabkdsT3o0WUJjOER4SUhBTmVDWVdv?oc=5
+- [2026-12-20] [01] **Eccema crónico de manos: retos diagnósticos y nuevas perspectivas terapéuticas** — DiarioMedico - Plataforma de profesionales sanitarios · cat≈research · 3 pts
+  dermatologia francisco-sanchez avances terapeuticos un a enfermedad dolorosa, que no tiene cura y que no se puede ocultar. un trastorno que provoca un picor continuo y deja marcas que causan verguenza, visibles para todo
+  https://www.diariomedico.com/medicina/dermatologia/eccema-cronico-manos-retos-diagnosticos-nuevas-perspectivas-terapeuticas.html
+- [2026-12-20] [03] **‘Attention Is All You Need’: o artigo obscuro que pariu a AI** — Brazil Journal - Latest news · cat≈producto · 3 pts
+  em 1890, o filosofo e psicologo americano william james escreveu que a nossa experiencia e aquilo em que concordamos prestar atencao. o resto e ruido. mais de um seculo depois, em junho de 2017, oito pesquisadores do goo
+  https://braziljournal.com/attention-is-all-you-need-o-artigo-obscuro-que-pariu-a-ai
+- [2026-12-20] [05] **Seguros de gastos médicos excluyen salud mental, dice Ontiveros** — Milenio · cat≈empleador_aseguradora · 3 pts
+  https://news.google.com/rss/articles/CBMipwFBVV95cUxOb2lvLWJxV01UTEhuQTBJWmRqaFp4WWlmeklBdXkwR1VtNUpibzN5UDZuemRNM3cybUpENEtlSGptaU0wWThKSDJLTFFwdE9DU2VhOWp3a3VGN2p3WWNvYjhac2ZDS0lsME02eXhFcVU1cGotUUNIdF81X0ZuN0VtczB3X3RYOVMzb3MxRXU5SXc1XzRuU1NWM3dEcGFMeEloT25MQ05QWdIBpwFBVV95cUxQVE44UE4zcDJXdS1FMmo3QTVGUmlmRmdUYXoyX3ZXSll5MFRDa1M2S3pEWGNpOG50TUdKWnd6RENuMXdaei10NG9mYUc5OUFlS0s3X3RqdWFOWEQwU19uUjVvWWtSQXFyU1RMdzFwb3pFNjFzb1BUc0NWM3VxVVBISWp4UWVSeGxqUllwZWlVeW03ZEMwbW1vaWgxWHZmT09jLVQzZEFjOA?oc=5
 
 ## PRIORIDAD C — probable ruido (solo títulos)
-- [2026-12-11] Presidentas/es e tesoureiras/os do Sistema Conselhos se reúnem nesta sexta-feira (11/12). — Conselho Federal de Psicologia
-- [2026-12-11] Oficina nacional debate diretrizes de saúde mental para comunidades quilombolas — Ministério da Saúde — Governo Federal
-- [2026-12-11] Maricá recebe estudantes de enfermagem para visita técnica em unidade de saúde mental — Prefeitura de Maricá
-- [2026-12-11] Bets e saúde mental: o que o Direito deve ao apostador após a MP 1.394 — Migalhas
 - [2026-12-12] Juan, el MIR de Cardiología que combina residencia y atletismo: "Es uno de los pilares de mi vida" — Redacción Médica - Home
 - [2026-12-13] Salud mental de los médicos jóvenes: el MIR dispara la ansiedad y esta app la reduce un 30% — Qué.es
 - [2026-12-14] Educación y Sanidad presentan una guía de salud mental para ayudar a las familias a acompañar en el desarrollo emocional de sus hijos — Comunica GVA
@@ -184,25 +180,24 @@ Na sua empresa, alguém cuida da saúde mental da equipe? Comenta aqui 👇
 - [2026-12-16] Madrid apuesta por la salud mental en las nuevas categorías profesionales de la sanidad pública — ABC
 - [2026-12-16] MinC destaca o papel da arte e da cultura na promoção da saúde mental — Ministério da Cultura — GOV.BR
 - [2026-12-16] Salud mental: más de 600 personas debatieron en Ushuaia sobre los desafíos de la atención y la prevención — Critica Sur
+- [2026-12-16] Palma tendrá un nuevo centro de salud mental en Son Llàtzer a lo largo de 2027 — Crónica Balear
 - [2026-12-17] Salud Mental: La Pampa invertirá más de $13.000 millones y duplicará las camas de internación — radio don
 - [2026-12-17] El Ministerio de Sanidad y SALUD MENTAL ESPAÑA impulsan una formación para prevenir la sobremedicalización y la patologización de los malestares de la vida cotidiana — Confederación Salud Mental España
 - [2026-12-17] Sanidad acusa a los médicos de salud mental de tratar como enfermos a pacientes sanos — The Objective
 - [2026-12-17] La Pampa invertirá 13.000 millones en salud mental — Impacto Castex
-- [2026-12-17] Salud mental: el presupuesto que refleja una promesa incumplida — Uno Entre Rios (+2 medios más)
 - [2026-12-17] Salud Mental: con una inversión superior a los $6.000 millones, amplían el complejo Favaloro-Molas y dupl... — infopico.com
 - [2026-12-17] Inauguran Guardia de Salud Mental en el Hospital San Martín de La Plata — Actualidad Bonaerense
 - [2026-12-17] MINSA ENTREGA MÁS DE 1000 EQUIPOS INFORMÁTICOS PARA AGILIZAR LA ATENCIÓN DE PACIENTES DE SALUD MENTAL EN LIMA — RCR Peru (+1 medios más)
-- [2026-12-18] La Conselleria de Sanidad pone en marcha una nueva Unidad de Salud Mental en Albatera — Comunica GVA
+- [2026-12-18] La Conselleria de Sanidad pone en marcha una nueva Unidad de Salud Mental en Albatera — Comunica GVA (+1 medios más)
 - [2026-12-18] La Concejalía de Sanidad continúa su programación de actividades para promover la salud mental con la charla «Cuidarse para vivir mejor — Ayuntamiento de Cheste
 - [2026-12-18] Sanidad abre una unidad de salud mental en Albatera y refuerza la plantilla de especialistas en el sur de Alicante — Alicante Plaza
 - [2026-12-18] Albatera estrena Unidad de Salud Mental para adultos — todoalicante.es
 - [2026-12-18] El manual de Mónica García que cuestiona el diagnóstico psiquiátrico y acusa a los profesionales de "deshumanizar" a sus pacientes — La Razón
 - [2026-12-18] Estado inaugura ampliação da ala de Saúde Mental do Complexo Hospitalar Santa Luzia, em Ponte Serrada — Portal SES/SC
+- [2026-12-19] Salud mental: el presupuesto que refleja una promesa incumplida — Economis (+2 medios más)
+- [2026-12-19] Europa abrirá en enero de 2027 una nueva vía veterinaria con su primera vacuna terapéutica — Redacción Médica - Home
+- [2026-12-20] Así funciona la nueva gasa eléctrica que acelera la cicatrización — DiarioMedico - Plataforma de profesionales sanitarios
 - [2026-12-17] CFP premia dez trabalhos voltados ao enfrentamento do racismo na Psicologia — Conselho Federal de Psicologia
-- [2026-12-11] La polémica teoría que enciende a los MIR: "Los médicos son mansos gracias a la residencia" — Redacción Médica - Home
-- [2026-12-11] Matriciamento em Saúde Mental qualifica profissionais da Saúde e amplia atendimento na rede municipal — Prefeitura de Araras
-- [2026-12-11] Ex-jogador Fredy Guarín relata alcoolismo e pede cuidado com a saúde mental — Diário de São Paulo
-- [2026-12-11] Servidores participam de palestra sobre síndrome de Burnout e saúde mental no trabalho — Mogi Mirim/SP
 - [2026-12-12] Salud mental en Entre Ríos. Frente a la crisis, organización y lucha colectiva — Periodismo de Izquierda
 - [2026-12-12] Arte e inclusão: “Loucurarte” promove integração entre usuários dos serviços de saúde mental — Prefeitura Municipal do Natal
 - [2026-12-12] Seven-Country Review Finds Gaps Between Adolescent Mental Health Policy and Action — Bioengineer.org
@@ -211,13 +206,13 @@ Na sua empresa, alguém cuida da saúde mental da equipe? Comenta aqui 👇
 - [2026-12-13] Reclamaron políticas de salud mental tras el suicidio de una docente entrerriana — Diario El Argentino (+1 medios más)
 - [2026-12-15] profesionales | SEPAR y SEPC-ANPIR se alían para integrar la psicología clínica en la atención respiratoria — https://www.consalud.es/rss
 - [2026-12-15] Maricá fortalece saúde mental com torneio esportivo — Prefeitura de Maricá
-- [2026-12-15] Salud mental y telemedicina: el modelo que busca achicar la brecha en Argentina — El Civismo (+1 medios más)
+- [2026-12-15] Salud mental y telemedicina: el modelo que busca achicar la brecha en Argentina — El Civismo
 - [2026-12-16] Troféu Afroclusão reconhece lideranças negras que contribuem para a transformação social e o fortalecimento da representatividade no estado da Paraíba. — Conselho Federal de Psicologia
 - [2026-12-16] Son Llàtzer transformará una antigua possessió en un centro integral de salud mental — Mallorcadiario.com
 - [2026-12-16] Fórum Municipal Janeiro Branco - Saúde Mental — Câmara Municipal de Araraquara
 - [2026-12-16] El coro ‘La Voz del Paciente’ y María Meneses alzan la voz frente a la depresión — Gaceta Médica
 - [2026-12-16] Salud mental en México, SSALUD Y CONASAMA impulsan atención comunitaria para grupos vulnerables — Saludiario
-- [2026-12-16] La Provincia amplía y moderniza la infraestructura destinada a la atención de la salud mental — La Reforma, General Pico (+1 medios más)
+- [2026-12-16] La Provincia amplía y moderniza la infraestructura destinada a la atención de la salud mental — La Reforma, General Pico (+2 medios más)
 - [2026-12-16] Saúde mental de idosos ganha acesso a recursos tecnológicos — Amazonas1
 - [2026-12-17] cataluña | La CNMC pide explicaciones al Colegio de Psicología de Cataluña por rechazar a dos graduadas en Andorra — https://www.consalud.es/rss
 - [2026-12-17] Ana Sierra, psicóloga, recuerda que comer sin hambre en Navidad no tiene por qué ser motivo de preocupación — infosalus.com
@@ -232,20 +227,21 @@ Na sua empresa, alguém cuida da saúde mental da equipe? Comenta aqui 👇
 - [2026-12-18] Diretrizes Nacionais de Enfermagem em Saúde Mental ganham novo volume no CofenPlay — Cofen
 - [2026-12-18] SES promove formação sobre saúde mental para residentes — Secretaria de Estado da Saúde
 - [2026-12-18] Ação leva atendimento de saúde mental a pessoas em situação de rua — Prefeitura de Tubarão
+- [2026-12-18] Pesquisa mostra que sensação de boa saúde mental é maior entre pessoas mais velhas — Enfoque MS
+- [2026-12-20] Telemedicina revoluciona salud mental en México — Mexico Business News
 - [2026-12-13] Quince minutos de mindfulness: la app con 'sello médico' que reduce un 30% la ansiedad entre los MIR — Redacción Médica - Home
 - [2026-12-16] Dezembrite: 5 sinais de que o estresse de fim de ano pode estar afetando sua saúde mental — Agora ES
 - [2026-12-16] CIBERSAM y FEPSM ponen el foco en los hábitos saludables para cuidar la salud mental — Demócrata
 - [2026-12-17] avances | Qué es el glicocálix endotelial, potencial biomarcador para el diagnóstico y diana terapéutico en la anafilaxia — https://www.consalud.es/rss
-- [2026-12-11] Amgen abre inscrições para apoio a projetos de associações de pacientes — Medicina S/A
 - [2026-12-16] Meditación y salud mental: la ciencia detrás del cuidado de la mente — Saludiario
 
 ## Estado de los feeds (hoy)
-- 01 ESPAÑA · Redacción Médica - Home · leídos 30 · nuevos 0 · ok
+- 01 ESPAÑA · Redacción Médica - Home · leídos 30 · nuevos 2 · ok
 - 01 ESPAÑA · https://www.consalud.es/rss · leídos 9 · nuevos 0 · ok
 - 01 ESPAÑA · Gaceta Médica · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · infosalus.com · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · El Referente · leídos 10 · nuevos 0 · ok
-- 01 ESPAÑA · DiarioMedico - Plataforma de profesionales sanitarios · leídos 10 · nuevos 0 · ok
+- 01 ESPAÑA · DiarioMedico - Plataforma de profesionales sanitarios · leídos 10 · nuevos 2 · ok
 - 01 ESPAÑA · Agencia Española de Medicamentos y Productos Sanitarios · leídos 30 · nuevos 0 · ok
 - 02 LATAM · https://www.contxto.com/en/feed/ · leídos 100 · nuevos 0 · ok
 - 02 LATAM · LatamList · leídos 10 · nuevos 0 · ok
@@ -254,20 +250,20 @@ Na sua empresa, alguém cuida da saúde mental da equipe? Comenta aqui 👇
 - 02 LATAM · iProUp.com - Últimas noticias sobre economía digital, c · leídos 6 · nuevos 0 · ok
 - 03 BRASIL · Saúde Business · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · https://futurodasaude.com.br/feed/ · leídos 0 · nuevos 0 · ERROR HTTPError
-- 03 BRASIL · Medicina S/A · leídos 10 · nuevos 1 · ok
+- 03 BRASIL · Medicina S/A · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Startups · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Startupi · leídos 10 · nuevos 0 · ok
-- 03 BRASIL · Brazil Journal - Latest news · leídos 15 · nuevos 0 · ok
-- 03 BRASIL · https://site.cfp.org.br/feed/ · leídos 0 · nuevos 0 · ERROR HTTPError
+- 03 BRASIL · Brazil Journal - Latest news · leídos 15 · nuevos 1 · ok
+- 03 BRASIL · Conselho Federal de Psicologia · leídos 10 · nuevos 3 · ok
 - 03 BRASIL · Portal Médico · leídos 1 · nuevos 0 · ok
 - 04 GLOBAL  · Fierce Healthcare · leídos 25 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES deals · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES regulación · leídos 100 · nuevos 7 · ok
-- 05 GOOGLE  · Google News · MX / LATAM · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · BR deals · leídos 0 · nuevos 0 · ERROR HTTPError
-- 05 GOOGLE  · Google News · BR regulación · leídos 100 · nuevos 7 · ok
+- 05 GOOGLE  · Google News · ES deals · leídos 100 · nuevos 1 · ok
+- 05 GOOGLE  · Google News · ES regulación · leídos 100 · nuevos 3 · ok
+- 05 GOOGLE  · Google News · MX / LATAM · leídos 100 · nuevos 1 · ok
+- 05 GOOGLE  · Google News · BR deals · leídos 100 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · BR regulación · leídos 100 · nuevos 2 · ok
 - 05 GOOGLE  · Google News · PT Portugal · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · ES deals (edición US, hl=en) · leídos 0 · nuevos 0 · ERROR HTTPError
+- 05 GOOGLE  · Google News · ES deals (edición US, hl=en) · leídos 37 · nuevos 1 · ok
 - 05 GOOGLE  · Google News · ES regulación (edición US, hl=en) · leídos 50 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · EN sobre nuestros mercados · leídos 100 · nuevos 1 · ok
-- 05 GOOGLE  · Google News · BR ANVISA (sustituye al feed de gov.br, q · leídos 79 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · EN sobre nuestros mercados · leídos 100 · nuevos 2 · ok
+- 05 GOOGLE  · Google News · BR ANVISA (sustituye al feed de gov.br, q · leídos 80 · nuevos 1 · ok
