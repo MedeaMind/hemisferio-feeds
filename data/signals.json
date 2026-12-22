@@ -1,5 +1,104 @@
 [
  {
+  "id": "4c7bae6733d4",
+  "fecha": "2026-12-22",
+  "carpeta": "03 BRASIL",
+  "feed": "Startupi",
+  "medio": "Startupi",
+  "titulo": "Befit fecha parceria global com o Wellhub e leva treino de força com IA a 19 países",
+  "resumen": "startupi befit fecha parceria global com o wellhub e leva treino de forca com ia a 19 paises com mais de 4 milhoes de downloads e 130 mil assinantes ativos em menos de dois anos, aplicativo brasileiro integra rede de bem-estar corporativo que reune mais de 6 milhoes de usuarios antes do pico de treinos de janeiro o post befit fecha parceria global com o wellhub e leva treino de forca com ia a 19 p",
+  "url": "https://startupi.com.br/befit-chega-ao-wellhub-treino-de-forca-com-ia/",
+  "clave": "befit fecha forca global leva paises parceria treino",
+  "capturado": "2026-12-22",
+  "puntos": 8,
+  "prioridad": "A",
+  "categoria_auto": "producto",
+  "topic": [
+   "wellhub"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "6eb4b997cd35",
+  "fecha": "2026-12-22",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · MX / LATAM",
+  "medio": "Tribuna de Ávila.",
+  "titulo": "Alianza para blindar la salud mental de los más jóvenes en la provincia",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbE02cGJBT2pIRTZTbE01QW1HblhVZFlUaW5CV25wekVLMzFvMUxrQ000U3lGUV9maXI3dEo4cDdZRml5UXI2UFRDYmdSVGdGb2pUbmotMjBsekVmbXY5ck9QUFpSYWNYY3pIS0FiU0FZaVhYYTk5VGxId2FadU9nSUZjMUNsVnBwN0xwRjloRUFyVmhqNVNhakI5MWk5MDhOVUZxcmxYZFo3WHdpZTMzLTI5SmVtTVU?oc=5",
+  "clave": "alianza blindar jovenes provincia",
+  "capturado": "2026-12-22",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "partnership",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "8be2ec8ab5d0",
+  "fecha": "2026-12-22",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Gaceta Médica",
+  "medio": "Gaceta Médica",
+  "titulo": "Elena Fernández-Markaida Goitia, nueva decana del Colegio de Psicología de Bizkaia",
+  "resumen": "su eleccion abre una nueva etapa en el cop bizkaia, marcada por el impulso a la profesion, el reconocimiento social de la psicologia y los retos de sus profesionales the post elena fernandez-markaida goitia, nueva decana del colegio de psicologia de bizkaia appeared first on gaceta medica .",
+  "url": "https://gacetamedica.com/profesion/elena-fernandez-markaida-decana-colegio-psicologia-bizkaia/",
+  "clave": "bizkaia colegio decana elena fernandez goitia markaida nueva",
+  "capturado": "2026-12-22",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "f40682c9b220",
+  "fecha": "2026-12-22",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "Llevarse el estrés del trabajo a casa, un problema enquistado en Veterinaria: \"Hay que desconectar mentalmente\"",
+  "resumen": "la investigadora y psicologa amparo osca analiza para redaccion medica los obstaculos para la recuperacion de estos profesionales tras su jornada laboral destaca la elevada carga emocional derivada, entre otros aspectos, de las relaciones con los tutores de los animales y ademas: 'desaliento' veterinario por el decreto de medicamentos: el 75% lo tilda de “injusto” y afirma que aumenta su estres la",
+  "url": "https://www.redaccionmedica.com/salud-animal/20261222/llevarse-el-estres-del-trabajo-casa-un-problema-enquistado-en-veterinaria-hay-que-desconectar-mentalmente/368818_0.html",
+  "clave": "casa desconectar enquistado estres llevarse mentalmente problema trabajo",
+  "capturado": "2026-12-22",
+  "puntos": 1,
+  "prioridad": "C",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": [
+   "jornada"
+  ]
+ },
+ {
+  "id": "b3fe7e20a10d",
+  "fecha": "2026-12-22",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "Antonio, deportista medalla de oro que compite por una plaza MIR 2027: \"La presión y competitividad son inmensas\"",
+  "resumen": "en esta entrevista con redaccion medica, antonio ojeda relata como el taekwondo le ha servido para mantener la \"cabeza fria\" en momentos de estres durante la carrera. el medico quiere llegar a la seleccion espanola de esta disciplina deportiva sin renunciar a su futuro como especialista y ademas: \"los dos medallistas olimpicos de espana apostaron por tener psicologo\"",
+  "url": "https://www.redaccionmedica.com/formacion/mir/20261222/antonio-deportista-medalla-de-oro-que-compite-por-una-plaza-mir-la-presion-competitividad-son-inmensas/368262_0.html",
+  "clave": "2027 antonio competitividad compite deportista inmensas medalla plaza",
+  "capturado": "2026-12-22",
+  "puntos": -1,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": [
+   "entrevista"
+  ]
+ },
+ {
   "id": "07aff5ea8629",
   "fecha": "2026-12-21",
   "carpeta": "01 ESPAÑA",
@@ -133,6 +232,103 @@
   "ruido": []
  },
  {
+  "id": "df27ea39143b",
+  "fecha": "2026-12-21",
+  "carpeta": "02 LATAM",
+  "feed": "Saludiario",
+  "medio": "Saludiario",
+  "titulo": "Línea de la Vida ofrece apoyo emocional gratuito en Navidad 2026",
+  "resumen": "las celebraciones navidenas no siempre representan una etapa de alegria para todas las personas. la soledad, el duelo, los conflictos familiares y las dificultades economicas pueden intensificar sentimientos de tristeza, ansiedad o estres durante las fiestas decembrinas. ante este panorama, la secretaria de salud recordo que la linea de la vida ofrece atencion emocional gratuita […]",
+  "url": "https://www.saludiario.com/linea-de-la-vida-ofrece-apoyo-emocional-gratuito-en-navidad-2026/",
+  "clave": "2026 apoyo emocional gratuito linea navidad ofrece vida",
+  "capturado": "2026-12-22",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "ansiedad"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "9cedda637d82",
+  "fecha": "2026-12-21",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Redacción Médica",
+  "titulo": "Sanidad refuerza la atención a la salud mental de niños y adolescentes con dos guías sobre autolesiones",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZXdaLV8zNDkxZGtYTjBBbW1JVjJRZkhhdmczV1E1ZDNyQnhUbDV5eHFsM3pCYVU3YnVNOFd2bDd5cGtEZnZ4MWlJMEtVZDltNlhQTDdvRncxallpQ1Q1NFpET3ZCSURYUjFhLUNhQTZpOFBJY2FLeGg3cWFxanJwRkRaMVJXakpQTmlkNTRsSHVTaThsVFBJRVpUWHZWSXFZOHRPMVlKeUZWNmxwVnJqcnFwdHZlMFpVMU41aU1rd0tVUmJtUjdDcXlFc0lxX2w4d2VGT19oM0tlTHRGNng4MUtTZE1pZ3gwdDVvTDZZMHNBaHUzTThEQ05TZ3d4dnhkQXNfa0JwNTZ2aVnSAZACQVVfeXFMT2lWWXAzSnRCWE9nV25EMlhsSnpoeUVnUXZpenZrZGVFMkFQVmxVM004T2dscGtEU1dZcEFWcUNUVUh5ZXM5OEJ0Y0FPcXYzYXkwaDF3SmJJVDdTclFRcjRXUnJEak5qWkdyeEs2V1JFQ2JoNTRGczZmNjMxRTQzYmVaNVRLaGZicWRISUQzVzhXc0dmOEQxMkk4SFVRdXMzSXM1bDlpM2R4M094YkFrY1ZnZTQzQ0huOXBldWtUTVJQMmxIS0h5Y0FVZE0tMVRwYmNrZ2JhUl9WQ3pEUmJqYXlIZ2VyMFUyUlRzQ0VfTDBDV0JsejBzbzl5ejFlYzkwb2VWM1FSdEtBemJqZVhJSUk?oc=5",
+  "clave": "adolescentes atencion autolesiones guias ninos refuerza sanidad",
+  "capturado": "2026-12-22",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental",
+   "autolesi"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "bec86601f573",
+  "fecha": "2026-12-21",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Ministerio de Sanidad",
+  "titulo": "Sanidad publica dos guías para abordar las autolesiones en jóvenes y facilitar el acompañamiento desde su entorno",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NbEdQWE55OXJaZGNoZF92cmN6RzhEWk9IVlFFalE1VGlkY3dfbDZKanlXNEdxR3pSV2FSai1hUEJweHRvV05PN29Dek42MlZJX2VMaDVmbGptbVgtMUF4MF9XVDdJNDliZHc?oc=5",
+  "clave": "abordar acompanamiento autolesiones entorno facilitar guias jovenes publica",
+  "capturado": "2026-12-22",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "autolesi"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "dc4fe429ee63",
+  "fecha": "2026-12-21",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Perfil",
+  "titulo": "Crisis de salud mental en Córdoba: reclaman duplicar el presupuesto por el aumento de los suicidios y la demanda de atención",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbUsxNGpaR0lwUWFZUS14bDBRRGZwSFNMcGYxcWF1LW9tbE4xXzNTWDlOa1ZwMkJjUDhGSVVOaG9MRGphbWIweGVlY0JybEtISUJQdHcyd3RhakVkVEx2Q0pxcl9nSHNfYm4zbTdPWmRoZjkxaTRxVWhWYWk5RVFsTzU0Y3VnUjRnNm92eXE1MC12aXBIUk11MzhZa01BbjREZnRaSXduc3R5M0VZVlNTbXJETEh5dERxckM3QS1FbVhWeEk4MWM3Ty1lbVBOeXpOQ2ZrWDJpXzk1dkhkRlN5V2VINXJocUlvY29DdXJvOWNxWGdwLTEwZWg5OA?oc=5",
+  "clave": "atencion aumento cordoba crisis demanda duplicar presupuesto reclaman",
+  "capturado": "2026-12-22",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental",
+   "suicid"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "2925556bc8ac",
+  "fecha": "2026-12-21",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Prefeitura Municipal de Feira de Santana",
+  "titulo": "Feira de Santana vai inaugurar novo CAPS AD III no primeiro semestre de 2027",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fWGtlVk45UFAta0dqYjVQM2dEYktpZTUyXzNfRU4ySW91YWhIUFFqWXF1b1RpUkhTeW1vdUhfUllvVVZMZVhDT3RuS3BHdk9qZ3Fjc2ZPUENieHh1blBCRXE5aFhlWFc0UmxicE5lbF9QVnFX?oc=5",
+  "clave": "2027 caps feira inaugurar novo primeiro santana semestre",
+  "capturado": "2026-12-22",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "caps "
+  ],
+  "ruido": []
+ },
+ {
   "id": "35630ce34b98",
   "fecha": "2026-12-21",
   "carpeta": "05 GOOGLE NEWS",
@@ -188,6 +384,25 @@
    "saude mental",
    "ansiedad",
    "ansiedade"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "0a31272b3a2e",
+  "fecha": "2026-12-21",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Diário de Olímpia",
+  "titulo": "Guarda Municipal de Olímpia terá programa de saúde mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNblJ1Ukd5QUtSVzVUc01QN3puNkpUOEIyam5hR0Z3b2VwOUFPV3JJbnEzcnVhMGVKOG1IWTRaV3d1SjVuWk1lR1U3amNzMjdjZDhEVEIwaHhvQVNnR2Y1NXFMNEVKRlQ2WE9Hc3prOWZHUnJvUWhuTFNBSzlEc1JienZkaDB0dVhmTlplWGlTdHFvXzY0dzI1MFJIWQ?oc=5",
+  "clave": "guarda municipal olimpia programa tera",
+  "capturado": "2026-12-22",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
   ],
   "ruido": []
  },
@@ -337,6 +552,25 @@
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUnVhaEVoSmxhSXU1MVRXcHM4b3ZCQXlOM3lDVHBNcjB0YllmYzc2RUFZU0xMVW50Sk1ydTMybTRIUGlDMDllaGVpYnBXajdRTGhPTEJkSWhrbmpnOFdwZ250bWp5SjRad3U4clRtYjU5ZlM1LVVPMzVYbUpLb1VnMWhOTFN6Q0tjSi1ScER3SnE3ZFFhWVRqeldBRmlxdw?oc=5",
   "clave": "dana epidemiologico sedana seguimiento zona",
   "capturado": "2026-12-21",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "98a4b206559d",
+  "fecha": "2026-12-20",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Ministerio de Sanidad",
+  "titulo": "Seguimiento epidemiológico de la salud mental en la zona DANA (SEDANA-SM)",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQlp2UTdKd1R2NmtvN3pwMnJONmZoZzZFMmdBRG96UEk4NktGUldfd2x4bkh2Y3h6NGdjM05RdGZyS0hQaFhyRmRUYV94aWJjQVpVUzhVQ2Z0SWx6X3Z1R0dBTzZHRmFjcm9RQWp2YWVDaU5nbXp0M01RZndWQXJ2UUVaVnRUazJZQVBNd0Q2Nzg5OXdXejNvQ3oxTWJLZw?oc=5",
+  "clave": "dana epidemiologico sedana seguimiento zona",
+  "capturado": "2026-12-22",
   "puntos": 0,
   "prioridad": "C",
   "categoria_auto": "otro",
@@ -5812,6 +6046,25 @@
   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSGowNkJqNGdqb2gtRlpzX2tpXzEya0N3YzBBSlVfZTNRNWRzVnlqXzd2eURPdjFyX2dGQmVNOVJacWVGQWhCbVh2dmdCa2tuMUFxQmp3UzdWYmNXblp6ZGU4aVBMcTRUQ2NiMUlRT3RTcEZ2TmYwZDNidWo0R2FsaHhZa3o3Zlpuazd1WVloYTd3VjZSbGhpclYxNUhFZnpxSGxSWWJNOE9xM29ILTE2RHJpeld3c281N3R1RkIwcw?oc=5",
   "clave": "atencion chavez incorporar michoacan poncho propone tanatologica",
   "capturado": "2026-12-05",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "203ff7b5c0be",
+  "fecha": "2026-12-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "La Izquierda Diario",
+  "titulo": "Contrarreforma de la Ley de Salud Mental: construir un movimiento para defender la salud pública e integral",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN0NCS1ZQMkZwMzFiY3BodFM5QmZ1V1Q3Z2dkV1R6OHVOOWxyVDlYUW00WHZnQjZHOUpNZjlYeDNRR1hVTkpVLTV2YkZXeDBhQmQtaGxuaG5NNWlLSHoxSU9vamJ0UXdBN3VKSlVRYkVoc21SM2RMWGpUSlpXbHV4TkVFREZweWFDRUxlS1g0SFpEeDg2bnEybEZ3Ykw2Mnp4T1lBMHBleFdZRE95VllKUDJmaVJoSTJUaUNKSVRMeDZDTzBVejJrMThqYw?oc=5",
+  "clave": "construir contrarreforma defender integral movimiento publica",
+  "capturado": "2026-12-22",
   "puntos": 4,
   "prioridad": "B",
   "categoria_auto": "regulacion",
@@ -13248,6 +13501,25 @@
   "ruido": []
  },
  {
+  "id": "cc47ea06182e",
+  "fecha": "2026-11-09",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "elDiario.es",
+  "titulo": "La salud mental busca un espacio propio en la Ley de RTVE ante los comicios de noviembre",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZFQzYlBQcUdtLUxCcUNVc09yUkNaelJQS3FZdkM2NzZXRUJ4d3RlVlRKZUNTV1ZCM3Y4YzUtQi0xb184aGJ0Szc4RTVrT1N3T1JzSlU4TF9JS010YVpMYUo4NWlZRnNmMl8xQWVGQzBnWllOVkx3dVZCcWMwMlI2RmFYdHFIV3VDbWlPVTdhWEpYN2FlSmhXV1dFOTZwUGxiRWpsVVAyOGxaMkoxcE1ZdmZsbWt4QnBxcjh4N3gxczRwUQ?oc=5",
+  "clave": "ante busca comicios espacio noviembre propio rtve",
+  "capturado": "2026-12-22",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "14d70ce96050",
   "fecha": "2026-11-09",
   "carpeta": "01 ESPAÑA",
@@ -16141,6 +16413,25 @@
   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVVg4aS1pUld5MTJtSmF0bTRBSjZZUWhzOWFTVlpTb0QwZlFpUGd4MWg3NlpZZjlGSS1wVFFKQUpmSnNydGJnN0oyZzN0QlJ5X1JSLU4tWHhyNDVSMDBkeEgtS3oxczhsem54WlRUa3hVX01CVTVqZFctSEY0WFVHdkk1aWtKMHVPUWZMWDlQQTYyMFc4SGpFU0Q5ZjlNb1ZRdVk5RDg3SURPNURnVVBPV3NXWTV3cy02TUpWQXgwU0wwbG43Q0djaW5Lb2llVFZ4b2ZoWGs3bjhpQkxHVFNFb0U0dC03X3hubkpCZDhBWlBTeFlSQXdVRUZSbmpUOUUyWUZrMEloRUxvdw?oc=5",
   "clave": "aseguro atencion continuidad coto destaco garantizar mejorar permitira",
   "capturado": "2026-11-04",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "4557cf20d129",
+  "fecha": "2026-11-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES deals",
+  "medio": "Diario La Capital de Mar del Plata",
+  "titulo": "Abad, tras la reforma de la Ley Nacional: “La salud mental necesita respuestas concretas, inversión y coordinación”",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMWltR3c5aHdackJuRHJaczRpNEY4LWlnS2liNGwySkdvRHZEdXBXUjlCOUtuaFg1VjJEbUdteE84c0ZPU2NhbDdpMzQ5VVdBeHFsSWJsUGdMTms4QzkxazV4ek1kQXQ5R1Rib2FwSHFfeUhxcG1jQWRycENWbHd3RUR4b3hxc2dFaDlaeGRrRWpPNTg4elRhUTNXanpUaDA5V00zREdlLWR1dExodUJNck1kaklPbDNpZ3JVSE5VMFVQQXdSbmtiSU5GTzV1YW5lRlpMQWkybw?oc=5",
+  "clave": "abad concretas coordinacion inversion nacional necesita reforma respuestas",
+  "capturado": "2026-12-22",
   "puntos": 4,
   "prioridad": "B",
   "categoria_auto": "regulacion",
@@ -33387,6 +33678,25 @@
   "ruido": []
  },
  {
+  "id": "1e86cca59a17",
+  "fecha": "2026-10-04",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES deals",
+  "medio": "Merca2.es",
+  "titulo": "Vendió su startup a LinkedIn y acabó hospitalizado: lección sobre salud mental del fundador",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCQmlvSkFSelJ3NEZDSWR6R0Zob1dmcVNtWTNYZ1NEcmtBWnhKZENpSmJDQjRlWGgwdEw2NHQzY3lFeUw4dU1QZ05zVW9VRkZzQlFxaU5TSi1BZEJESE5pY1B5X1pEWnRlUnlYWTNrZHVPbi00R29kd1VDUDd0Zw?oc=5",
+  "clave": "acabo fundador hospitalizado leccion linkedin startup vendio",
+  "capturado": "2026-12-22",
+  "puntos": 5,
+  "prioridad": "B",
+  "categoria_auto": "producto",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "5b859f07bc31",
   "fecha": "2026-10-04",
   "carpeta": "05 GOOGLE NEWS",
@@ -38392,300 +38702,5 @@
   "ruido": [
    "dia mundial"
   ]
- },
- {
-  "id": "7bd1a768c9db",
-  "fecha": "2026-09-22",
-  "carpeta": "01 ESPAÑA",
-  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "titulo": "Dos compuestos demuestran potencial frente a la fibromialgia",
-  "resumen": "investigacion carmenfernandez dolor cronico dos compuestos podrian tener utilidad clinica para reducir el dolor y los sintomas depresivos de la fibromialgia , segun sugieren los resultados de un estudio en modelo animal del instituto de investigacion san pablo ( ir sant pau , vinculado al hospital del mismo nombre) y en instituto de neurociencias de la universidad autonoma de barcelona ( inc-uab )",
-  "url": "https://www.diariomedico.com/medicina/investigacion/compuestos-demuestran-potencial-frente-fibromialgia.html",
-  "clave": "compuestos demuestran fibromialgia frente potencial",
-  "capturado": "2026-09-23",
-  "puntos": 8,
-  "prioridad": "A",
-  "categoria_auto": "research",
-  "topic": [
-   "depres"
-  ],
-  "ruido": []
- },
- {
-  "id": "de98776a6213",
-  "fecha": "2026-09-22",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "Europa respalda que la salud mental de los sanitarios sea un indicador clave de rendimiento para los gestores",
-  "resumen": "el parlamento europeo ha aprobado una resolucion que exige a von der leyen disenar un plan de crisis en sanidad mas informacion: el estatuto medico mira al parlamento europeo con aval sindical comunitario",
-  "url": "https://www.redaccionmedica.com/politica/20260922/europa-respalda-que-la-salud-mental-de-los-sanitarios-sea-un-indicador-clave-rendimiento-para-gestores/353239_0.html",
-  "clave": "clave europa gestores indicador rendimiento respalda sanitarios",
-  "capturado": "2026-09-23",
-  "puntos": 6,
-  "prioridad": "A",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "e39613ce9e48",
-  "fecha": "2026-09-22",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Eduardo German",
-  "titulo": "Fractura sanitaria federal: La Rioja instruye a sus senadores a bloquear la reforma de la Ley de Salud Mental de Milei",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZkV4SDZMYzdTQUw1OVhvQ0VGOEh6RGtZMVZVSXV5U25uZklRZFJ5akl1bDY3SW1hVVp5YWYwQjlPNlhSLWpuOHNMZk9WYzk2OUtubWNSWVJDb2VQVVRsZlNlRVM5VENPWVRhWUVNYXhpWWxWQWQxSGhIWDhJUDB5TWNpY2d3Znh2VHhKVkZvZ1NSMUlyamRTM1ZRLXBCdGpfUVdCM2pUbHZoZnl4ZTFNaE80NUgxYVZwSmR0YmdRaWp0dUZZNFVZRXdnR0cxUmE3MHVFekNvS2FpSVhtbGF1UE54blU3cTBZSXNv?oc=5",
-  "clave": "bloquear federal fractura instruye milei reforma rioja sanitaria",
-  "capturado": "2026-09-23",
-  "puntos": 6,
-  "prioridad": "A",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "2778d2a9da78",
-  "fecha": "2026-09-22",
-  "carpeta": "01 ESPAÑA",
-  "feed": "infosalus.com",
-  "medio": "infosalus.com",
-  "titulo": "Las infecciones TORCH se asocian con hasta 30 veces más riesgo de discapacidad intelectual grave",
-  "resumen": "las infecciones que, en raras ocasiones, pueden transmitirse de la mujer embarazada al feto estan relacionadas con un mayor riesgo de autismo y discapacidad intelectual en el nino, segun demuestra un estudio del instituto karolinska (suecia) publicado en 'jama pediatrics'.",
-  "url": "https://www.infosalus.com/salud-investigacion/noticia-infecciones-torch-asocian-30-veces-mas-riesgo-discapacidad-intelectual-grave-20260922081847.html",
-  "clave": "asocian discapacidad grave hasta infecciones intelectual riesgo torch",
-  "capturado": "2026-09-22",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "research",
-  "topic": [
-   "autis"
-  ],
-  "ruido": []
- },
- {
-  "id": "474620a51f23",
-  "fecha": "2026-09-22",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Click Sergipe",
-  "titulo": "NR-1: o que muda para empresas e trabalhadores com as novas regras sobre saúde mental?",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaUhuRzdYanBBUl9iV0lCODdtYlNiZWpQQ1BHeVJrWmJtN1JUYkhvbE1BbkJuTHltaGhpVkU4LU1PQjBvSDdkRVRzeG8wWkNRbVNJRDEzWFJEMExtZWRDdEFPNW1PNVZ4ZFplX1BvV3RzY3hwX29QQ3dPdjBQLTVvTXo2ZnM0NjlEMjRTR01MTm9ER0NRNGxEY3BteVFzbk9BU3FxRmZfWW9ia2Njb1dseDVBT3AybXFwaS1NcmFkemtsdDVZaE9kS1d4VTJoWUZrMHc?oc=5",
-  "clave": "empresas muda novas regras trabalhadores",
-  "capturado": "2026-09-23",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "saude mental",
-   "nr-1"
-  ],
-  "ruido": []
- },
- {
-  "id": "4a198ca5aaa3",
-  "fecha": "2026-09-22",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "bra1.com.br",
-  "titulo": "Milhões de brasileiros se afastam do trabalho por problemas de saúde mental e empresas começam a mudar regras",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPc1FWdEFmMzhBVGtKa0FYcC11SGhzX3BMeWhoaFRNMXNPX2V4cVdjUldTY1VzNmR3NGlveDYwbVo0a0ZRVjlhMy04Q0p0eWkwYzM2a1gtME9JdGZ0SEF1UzZENEg2ck5pbVJ5R05vVzJUdTlCVWhsUGhUSUJLbVNtNnVsOGJXTFVPM2lDXzVPTVNaMVRlRElla0YtYTVTQjQ3Ykp6YXBJYW1ZYXpuQlFOSmJjR3Axc3NMeVFCQnZMaFN3X294c25od2F5Z1Fuc1ItN0w2LWt6TmVLY2swdkdLUkhzbw?oc=5",
-  "clave": "afastam brasileiros comecam empresas milhoes mudar problemas regras",
-  "capturado": "2026-09-23",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "6d1eaae9bce1",
-  "fecha": "2026-09-22",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "La Política Online",
-  "titulo": "Nueva ley de salud mental y adicciones",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY3JyZEFTN2ZLQnp6SFFnLXkzOWhYMlU3U2F1UHU3akJIdGZkU0VqY3hsYl93Q21fWHU2SFBjOFJMcUx6bWEtS241b2phOWpfU3Y2WDJBaHZ0NENkUUpDNHo2eVc0LTRyb3pmQTVOZ2NPczFHY2pWOXRESVBvel9UMjJtOXI0TzBORllF0gGLAUFVX3lxTFBjcnJkQVM3ZktCenpIUWcteTM5aFgyVTdTYXVQdTdqQkh0ZmRTRWpjeGxiX3dDbV9YdTZIUGM4UkxxTHptYS1LbjVvamE5al9TdjZYMkFodnQ0Q2RRSkM0ejZ5VzQtNHJvemZBNU5nY09zMUdjalY5dERJUG96X1QyMm05cjRPME5GWUU?oc=5",
-  "clave": "adicciones nueva",
-  "capturado": "2026-09-23",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental",
-   "adicci"
-  ],
-  "ruido": []
- },
- {
-  "id": "7d88ddbec6f7",
-  "fecha": "2026-09-22",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Comentario",
-  "titulo": "Aplicación de Ley de Salud Mental dependerá de suficiencia presupuestal",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyWGF6bjJzcG9DTklUUm5FZWhnM2p5UTY0Q1F5NzhVSXBxUklxTm9YY19kMlZLU01PWEhTTUtwVFZ0VVVUNXVkbF9FYWJVcVk?oc=5",
-  "clave": "aplicacion dependera presupuestal suficiencia",
-  "capturado": "2026-09-23",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "594720b71220",
-  "fecha": "2026-09-22",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "La Política Online",
-  "titulo": "Nueva ley de salud mental y adicciones",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVm0waFZLZHhENG9vcHpVSmhCZDV0Z093blNqOGdqazlJYjNvWklRazZiT1lhVHhEdnNRTTYzZnJ4TmdnQnNia2Y4eTRkaTg0SU5KdjRZQW5DSUl6Z0plMW9EZzEtYWVha2hlZzVpeVNLRFlBMEpQVUZVbURiU0xnZGhuRktTaElO0gGLAUFVX3lxTFBjcnJkQVM3ZktCenpIUWcteTM5aFgyVTdTYXVQdTdqQkh0ZmRTRWpjeGxiX3dDbV9YdTZIUGM4UkxxTHptYS1LbjVvamE5al9TdjZYMkFodnQ0Q2RRSkM0ejZ5VzQtNHJvemZBNU5nY09zMUdjalY5dERJUG96X1QyMm05cjRPME5GWUU?oc=5",
-  "clave": "adicciones nueva",
-  "capturado": "2026-09-24",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental",
-   "adicci"
-  ],
-  "ruido": []
- },
- {
-  "id": "d16518f8fc49",
-  "fecha": "2026-09-22",
-  "carpeta": "01 ESPAÑA",
-  "feed": "infosalus.com",
-  "medio": "infosalus.com",
-  "titulo": "Un estudio halla nuevas vías para reducir el dolor y síntomas depresivos asociados a la fibromialgia",
-  "resumen": "un estudio de la universitat autònoma de barcelona (uab) y el institut de recerca sant pau (ir sant pau) ha identificado 2 compuestos capaces de activar mecanismos de defensa antioxidante que pueden reducir la hipersensibilidad al dolor y los comportamientos depresivos asociados a la fibromialgia.",
-  "url": "https://www.infosalus.com/salud-investigacion/noticia-estudio-halla-nuevas-vias-reducir-dolor-sintomas-depresivos-asociados-fibromialgia-20260922105528.html",
-  "clave": "asociados depresivos dolor estudio fibromialgia halla nuevas reducir",
-  "capturado": "2026-09-22",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "research",
-  "topic": [
-   "depres"
-  ],
-  "ruido": []
- },
- {
-  "id": "ec1ad9fedccd",
-  "fecha": "2026-09-22",
-  "carpeta": "03 BRASIL",
-  "feed": "Medicina S/A",
-  "medio": "Medicina S/A",
-  "titulo": "Intoxicação por medicamentos e drogas responde por 7 em cada 10 registros de lesão autoprovocada em internações",
-  "resumen": "um levantamento da plataforma drg brasil, do grupo iag saude, realizado no contexto do setembro amarelo, campanha de conscientizacao sobre a prevencao do suicidio, mostra que aproximadamente uma em cada oito internacoes para tratamento de transtornos mentais e comportamentais apresentou registro de lesao autoprovocada intencionalmente. a autointoxicacao por medicamentos e drogas foi o mecanismo ma",
-  "url": "https://medicinasa.com.br/intoxicacao-medicamentos-drogas/",
-  "clave": "autoprovocada cada drogas internacoes intoxicacao lesao medicamentos registros",
-  "capturado": "2026-09-22",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "deal",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": [
-   "mostra",
-   "campanha"
-  ]
- },
- {
-  "id": "747fb9f2d3c5",
-  "fecha": "2026-09-22",
-  "carpeta": "03 BRASIL",
-  "feed": "Medicina S/A",
-  "medio": "Medicina S/A",
-  "titulo": "Inteligência artificial pode contribuir para identificar sinais de depressão",
-  "resumen": "setembro amarelo reforca a importancia da prevencao do suicidio, da valorizacao da vida e da atencao aos sinais de sofrimento psiquico. nesse contexto, uma pesquisa liderada por docentes da faculdade de ciencias medicas da santa casa de sao paulo (fcm–scsp) demonstra como a ciencia e a tecnologia podem contribuir para ampliar as possibilidades de identificacao […] the post inteligencia artificial ",
-  "url": "https://medicinasa.com.br/ia-sinais-depressao/",
-  "clave": "artificial contribuir depressao identificar inteligencia pode sinais",
-  "capturado": "2026-09-22",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "producto",
-  "topic": [
-   "depres",
-   "suicid"
-  ],
-  "ruido": [
-   "sinais de"
-  ]
- },
- {
-  "id": "797b4e2ccd0f",
-  "fecha": "2026-09-22",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura de Rio Branco",
-  "titulo": "Prefeitura de Rio Branco inaugura CAPS III Samaúma com atendimento 24 horas e amplia assistência em saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbkhVdW1QNlNQWXZETHRzSWg3Wm9FTF9jQzRlLS1ZZDZ2Y3dQOElsSjg5WXJKVGItTTN5YXl2dVRjS1prbi1uWl9rb0F5Q2Rmb0pZaGZFdlcyblJ3T3lOSEhZNzlmZE1hSk1PNXRWU1U2aWpIb1dzQVZhTUU2UFdlc2ZsTmFxM1U1QUl5Qk0tNHFCNlpaOGNpR01ROG1Pbjd2eGlHZEwzUFBIRGVfT0l2LWMxZUw0STVaWjd1bTQ4MlY5d0dNa1FBQ0VHX2trdXlxTjBUT2pWQl8wSGxBUEhfeXY0Y1RqQQ?oc=5",
-  "clave": "amplia assistencia atendimento branco caps horas inaugura prefeitura",
-  "capturado": "2026-11-20",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental",
-   "caps "
-  ],
-  "ruido": []
- },
- {
-  "id": "652da3230675",
-  "fecha": "2026-09-22",
-  "carpeta": "01 ESPAÑA",
-  "feed": "https://www.consalud.es/rss",
-  "medio": "https://www.consalud.es/rss",
-  "titulo": "avances | Identifican nuevas vías para reducir el dolor y síntomas depresivos asociados a la fibromialgia",
-  "resumen": "avances: identifican nuevas vias para reducir el dolor y sintomas depresivos asociados a la fibromialgia",
-  "url": "https://www.consalud.es/pacientes/pacientes-avances/un-estudio-identifica-nuevas-vias-para-reducir-el-dolor-y-sintomas-depresivos-asociados-a-la-fibromialgia.html",
-  "clave": "asociados avances depresivos dolor fibromialgia identifican nuevas reducir",
-  "capturado": "2026-09-22",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "depres"
-  ],
-  "ruido": []
- },
- {
-  "id": "a7bb3a9e185b",
-  "fecha": "2026-09-22",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Redacción médica",
-  "titulo": "Europa respalda que la salud mental de los sanitarios sea un indicador clave de rendimiento para los gestores",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNajdnSk1XNFNPYklvMVo1cTRNRl9qTjFDSUhEZFlRX2FucUFaQXJqNkRpRmN2TFYzcnNIV25PQ3d5dGJBWmxNUHpKdmVrT3hHbi1ob0wzNkMtZGkxZ29fU0VpZlJDWklETkZXWWNhLXVURWpwSWlrWE03Wk5sN3hVTjhLbWc1RUZYQXR5ZmVFSkowRlU2Q0JNM09tX2F0YzlwcnB6bFBVbTBJUHhIYS1GWEh3aXlqYkwtY29QWENRaS1MdTJtSUZnZk1HT2dGWTg0cXNpbXJSMjhNc1NOczhqcklEOVNGNkQ2QzNmcmVTRHp1ajN0Wk5vMk530gH_AUFVX3lxTE1VSjZVVUN0WXhyTkVucm92ZEtSY2FJSnNQMHhZaG80VGpzbUJITFNpRTVNcFlrWExOQXFHb3FfMzYzOG1QSWE5b1A5MjlDMUFORm9QMExhVHdtSzA0NmU5aGpxVkNIQ0JvRHM2MWxYNGxnZWJ5SldWaWV4VkdFQ2xSSkxNSE1KdnNGWnlrTWNFc1pVc0ZGTXVsd0NFd18zbE05aWRmYlJPU21TRWNqQWNFM0lyU09VYmd0dl9tUXpHVDN3Y2h5bUxrTHlNMmNnVE1uMjM5ZGRNX1R6VnRhV0RSMlpvYU5sMlNXYzN2TXJPQjJWd1lnU3BHMVd4V3pNYw?oc=5",
-  "clave": "clave europa gestores indicador rendimiento respalda sanitarios",
-  "capturado": "2026-10-03",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
  }
 ]

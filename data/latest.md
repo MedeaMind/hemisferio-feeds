@@ -1,5 +1,5 @@
-# Hemisferio — señales 2026-12-13 → 2026-12-21
-153 ítems con tema salud mental de 1197 leídos · 138 historias únicas · A=26 B=42 C=70
+# Hemisferio — señales 2026-12-14 → 2026-12-22
+157 ítems con tema salud mental de 1196 leídos · 141 historias únicas · A=25 B=43 C=73
 
 ## PRIORIDAD A — hechos con datos (leer artículo completo)
 - [2026-12-18] [03] **CFP participa da construção do 4º Plano Nacional de Políticas para as Mulheres** — Conselho Federal de Psicologia · cat≈sistema_publico · 11 pts
@@ -29,6 +29,9 @@ Na sua empresa, alguém cuida da saúde mental da equipe? Comenta aqui 👇
 - [2026-12-18] [03] **Carreira médica em 2027: dez áreas de formação para investir no próximo ano** — Medicina S/A · cat≈partnership · 8 pts
   home quem somos cadastre-se anuncie redacao contato x parceria de conteudo conteudo exclusivo de empresas parceiras do portal medicina s/a. marcas que transformam e inovam o mercado da saude. inspirali pos carreira medic
   https://medicinasa.com.br/carreira-medica-2027/
+- [2026-12-22] [03] **Befit fecha parceria global com o Wellhub e leva treino de força com IA a 19 países** — Startupi · cat≈producto · 8 pts
+  startupi befit fecha parceria global com o wellhub e leva treino de forca com ia a 19 paises com mais de 4 milhoes de downloads e 130 mil assinantes ativos em menos de dois anos, aplicativo brasileiro integra rede de bem
+  https://startupi.com.br/befit-chega-ao-wellhub-treino-de-forca-com-ia/
 - [2026-12-16] [01] **Así serán las seis nuevas categorías profesionales que creará Madrid para actualizar la estructura del SERMAS** — Gaceta Médica · cat≈regulacion · 7 pts
   el anteproyecto de ley tramitado ante el consejo de gobierno contempla perfiles en investigacion clinica, salud mental infantojuvenil, laboratorio, ingenieria biomedica y cuidados paliativos the post asi seran las seis n
   https://gacetamedica.com/profesion/madrid-seis-nuevas-categorias-actualizar-sermas/
@@ -45,12 +48,6 @@ Na sua empresa, alguém cuida da saúde mental da equipe? Comenta aqui 👇
 - [2026-12-21] [01] **Sanidad estima que hasta un tercio de los niños de entre 12 y 16 años se ha autolesionado** — infosalus.com · cat≈sistema_publico · 7 pts
   el ministerio de sanidad estima que las autolesiones afectan a un tercio de los ninos de entre 12 y 16 anos, aunque afirma que no existen cifras oficiales que permitan calcular la magnitud del problema, los estudios real
   https://www.infosalus.com/actualidad/noticia-sanidad-estima-tercio-ninos-12-16-anos-autolesionado-20261221125635.html
-- [2026-12-13] [01] **Del sillón del dentista al móvil: la terapia digital contra el bruxismo es un complemento con un examen pendiente** — Redacción Médica - Home · cat≈research · 6 pts
-  un odontologo y un cirujano maxilofacial cuentan a redaccion medica como la posibilidad de realizar tratamientos en casa contra el bruxismo y los trastornos temporomandibulares complementa la consulta y favorece el avanc
-  https://www.redaccionmedica.com/profesionales/medicina/20261213/del-sillon-del-dentista-al-movil-la-terapia-digital-contra-el-bruxismo-es-un-complemento-con-examen-pendiente/368101_0.html
-- [2026-12-13] [01] **La salud mental tras estudiar Medicina: "Te sientes perdido y no sabes por dónde tirar"** — Redacción Médica - Home · cat≈producto · 6 pts
-  los estudiantes de la titulacion facultativa inciden en la necesidad de reforzar las lineas de ayuda para su proteccion de trastornos como la ansiedad o la depresion. el alumnado apuesta por la modificacion de los planes
-  https://www.redaccionmedica.com/formacion/estudiantes/20261213/la-salud-mental-tras-estudiar-medicina-te-sientes-perdido-no-sabes-por-donde-tirar/364733_0.html
 - [2026-12-15] [05] **Lei 15.582 garante acesso a tecnologias para saúde mental e cognitiva do idoso** — bra1.com.br · cat≈regulacion · 6 pts
   https://news.google.com/rss/articles/CBMivAFBVV95cUxPNVVyQlJrbEJ4dXFmVWdwWWJUemszUEg0el9kMU9ZaF9xaU5oZ0JFS0Fxd05uQUNtZFBjYUVmWnRkNmh2TEo3UDJiY2RtMFZVOGhTeUMxOXVZY1M0bTZScU1SR1ZpTjE5SVY3ZVpXVi16eEhvdmdvRnJBckhXWThLem9JdFVyNlpwT3pIb0N4UWNOWHRLdXVzNDdrTzNWNEdWWWxpa0k1ZzNpSGJMbDVVcnJRR3BkTEMwOWJkaQ?oc=5
 - [2026-12-16] [04] **<a href="https://www.fiercehealthcare.com/regulatory/hhs-awards-2185m-strengthen-expand-ccbhcs-nationwide" hreflang="en">HHS awards $218.5M to strengthen, expand community behavioral health clinics nationwide</a>** — Fierce Healthcare · cat≈deal · 6 pts
@@ -90,7 +87,7 @@ Na sua empresa, alguém cuida da saúde mental da equipe? Comenta aqui 👇
 - [2026-12-20] [01] **El inesperado hábito de los estudiantes de Medicina con una enfermedad grave** — Redacción Médica - Home · cat≈research · 5 pts
   un estudio publicado en bmc medical education revela que el 30,1 por ciento de los futuros medicos adopta un perfil evitador cuando una patologia severa afecta a su entorno o a si mismos aunque la mayoria busca informaci
   https://www.redaccionmedica.com/formacion/estudiantes/20261220/el-inesperado-habito-de-los-estudiantes-medicina-con-una-enfermedad-grave/368892_0.html
-- [2026-12-21] [01] **Sanidad publica dos guías para abordar las autolesiones en jóvenes y facilitar el acompañamiento desde su entorno** — Gaceta Médica · cat≈research · 5 pts
+- [2026-12-21] [01] **Sanidad publica dos guías para abordar las autolesiones en jóvenes y facilitar el acompañamiento desde su entorno** — Gaceta Médica (+1 medios más) · cat≈research · 5 pts
   estudios nacionales estiman que las autolesiones afectan al 12-15% de las personas de entre 18 y 30 anos y hasta a uno de cada tres adolescentes de 12 a 16 anos the post sanidad publica dos guias para abordar las autoles
   https://gacetamedica.com/politica/sanidad-guias-autolesiones-jovenes-acompanamiento/
 - [2026-12-14] [03] **CFP lamenta a morte do cacique Raoni Metuktire, referência mundial na defesa dos direitos indígenas** — Conselho Federal de Psicologia · cat≈regulacion · 4 pts
@@ -177,9 +174,10 @@ Na sua empresa, alguém cuida da saúde mental da equipe? Comenta aqui 👇
   https://braziljournal.com/attention-is-all-you-need-o-artigo-obscuro-que-pariu-a-ai
 - [2026-12-20] [05] **Seguros de gastos médicos excluyen salud mental, dice Ontiveros** — Milenio · cat≈empleador_aseguradora · 3 pts
   https://news.google.com/rss/articles/CBMipwFBVV95cUxOb2lvLWJxV01UTEhuQTBJWmRqaFp4WWlmeklBdXkwR1VtNUpibzN5UDZuemRNM3cybUpENEtlSGptaU0wWThKSDJLTFFwdE9DU2VhOWp3a3VGN2p3WWNvYjhac2ZDS0lsME02eXhFcVU1cGotUUNIdF81X0ZuN0VtczB3X3RYOVMzb3MxRXU5SXc1XzRuU1NWM3dEcGFMeEloT25MQ05QWdIBpwFBVV95cUxQVE44UE4zcDJXdS1FMmo3QTVGUmlmRmdUYXoyX3ZXSll5MFRDa1M2S3pEWGNpOG50TUdKWnd6RENuMXdaei10NG9mYUc5OUFlS0s3X3RqdWFOWEQwU19uUjVvWWtSQXFyU1RMdzFwb3pFNjFzb1BUc0NWM3VxVVBISWp4UWVSeGxqUllwZWlVeW03ZEMwbW1vaWgxWHZmT09jLVQzZEFjOA?oc=5
+- [2026-12-22] [05] **Alianza para blindar la salud mental de los más jóvenes en la provincia** — Tribuna de Ávila. · cat≈partnership · 3 pts
+  https://news.google.com/rss/articles/CBMitwFBVV95cUxNbE02cGJBT2pIRTZTbE01QW1HblhVZFlUaW5CV25wekVLMzFvMUxrQ000U3lGUV9maXI3dEo4cDdZRml5UXI2UFRDYmdSVGdGb2pUbmotMjBsekVmbXY5ck9QUFpSYWNYY3pIS0FiU0FZaVhYYTk5VGxId2FadU9nSUZjMUNsVnBwN0xwRjloRUFyVmhqNVNhakI5MWk5MDhOVUZxcmxYZFo3WHdpZTMzLTI5SmVtTVU?oc=5
 
 ## PRIORIDAD C — probable ruido (solo títulos)
-- [2026-12-13] Salud mental de los médicos jóvenes: el MIR dispara la ansiedad y esta app la reduce un 30% — Qué.es
 - [2026-12-14] Educación y Sanidad presentan una guía de salud mental para ayudar a las familias a acompañar en el desarrollo emocional de sus hijos — Comunica GVA
 - [2026-12-14] Marquinhos anuncia R$ 2 mi em emendas para tratamento da obesidade e da saúde mental — Câmara Municipal de São Luís
 - [2026-12-14] Brazil Spends 63 Times More on Mental Health Disability Benefits Than on Prevention — Folha de S.Paulo
@@ -211,10 +209,13 @@ Na sua empresa, alguém cuida da saúde mental da equipe? Comenta aqui 👇
 - [2026-12-20] Así funciona la nueva gasa eléctrica que acelera la cicatrización — DiarioMedico - Plataforma de profesionales sanitarios
 - [2026-12-21] Sanidad publica una guía para abordar el malestar psicológico sin recurrir a la medicalización — https://www.infocop.es/
 - [2026-12-21] Sanidad publica dos guías para abordar las autolesiones en jóvenes — Servimedia
+- [2026-12-21] Línea de la Vida ofrece apoyo emocional gratuito en Navidad 2026 — Saludiario
+- [2026-12-21] Sanidad refuerza la atención a la salud mental de niños y adolescentes con dos guías sobre autolesiones — Redacción Médica
+- [2026-12-21] Crisis de salud mental en Córdoba: reclaman duplicar el presupuesto por el aumento de los suicidios y la demanda de atención — Perfil
+- [2026-12-21] Feira de Santana vai inaugurar novo CAPS AD III no primeiro semestre de 2027 — Prefeitura Municipal de Feira de Santana
+- [2026-12-22] Elena Fernández-Markaida Goitia, nueva decana del Colegio de Psicología de Bizkaia — Gaceta Médica
 - [2026-12-17] CFP premia dez trabalhos voltados ao enfrentamento do racismo na Psicologia — Conselho Federal de Psicologia
-- [2026-12-13] Preparar al sanitario para el daño emocional y físico de una misión humanitaria: "No vuelve la misma persona" — Redacción Médica - Home
-- [2026-12-13] 'Pequeña gran revolución' en el tratamiento farmacológico de la esquizofrenia — DiarioMedico - Plataforma de profesionales sanitarios
-- [2026-12-13] Reclamaron políticas de salud mental tras el suicidio de una docente entrerriana — Diario El Argentino (+1 medios más)
+- [2026-12-22] Llevarse el estrés del trabajo a casa, un problema enquistado en Veterinaria: "Hay que desconectar mentalmente" — Redacción Médica - Home
 - [2026-12-15] profesionales | SEPAR y SEPC-ANPIR se alían para integrar la psicología clínica en la atención respiratoria — https://www.consalud.es/rss
 - [2026-12-15] Maricá fortalece saúde mental com torneio esportivo — Prefeitura de Maricá
 - [2026-12-15] Salud mental y telemedicina: el modelo que busca achicar la brecha en Argentina — El Civismo
@@ -240,45 +241,46 @@ Na sua empresa, alguém cuida da saúde mental da equipe? Comenta aqui 👇
 - [2026-12-18] La Provincia amplía y moderniza la infraestructura destinada a la atención de la salud mental — Pampa Diario (+2 medios más)
 - [2026-12-18] Pesquisa mostra que sensação de boa saúde mental é maior entre pessoas mais velhas — Enfoque MS
 - [2026-12-20] Telemedicina revoluciona salud mental en México — Mexico Business News
-- [2026-12-20] Seguimiento epidemiológico de la salud mental en la zona DANA (SEDANA-SM) — Ministerio de Sanidad
+- [2026-12-20] Seguimiento epidemiológico de la salud mental en la zona DANA (SEDANA-SM) — Ministerio de Sanidad (+1 medios más)
 - [2026-12-21] El Órgano de Revisión de Salud Mental recibió al Consejo Consultivo Honorario — Análisis Digital
 - [2026-12-21] Isapre debe igualar cobertura de salud mental en contratos — Diario Constitucional
 - [2026-12-21] Criadores de conteúdo digital Paraíba terão política de saúde mental contra ansiedade, depressão e burnout digital — WSCOM
-- [2026-12-13] Quince minutos de mindfulness: la app con 'sello médico' que reduce un 30% la ansiedad entre los MIR — Redacción Médica - Home
+- [2026-12-21] Guarda Municipal de Olímpia terá programa de saúde mental — Diário de Olímpia
 - [2026-12-16] Dezembrite: 5 sinais de que o estresse de fim de ano pode estar afetando sua saúde mental — Agora ES
+- [2026-12-22] Antonio, deportista medalla de oro que compite por una plaza MIR 2027: "La presión y competitividad son inmensas" — Redacción Médica - Home
 - [2026-12-16] CIBERSAM y FEPSM ponen el foco en los hábitos saludables para cuidar la salud mental — Demócrata
 - [2026-12-17] avances | Qué es el glicocálix endotelial, potencial biomarcador para el diagnóstico y diana terapéutico en la anafilaxia — https://www.consalud.es/rss
 - [2026-12-16] Meditación y salud mental: la ciencia detrás del cuidado de la mente — Saludiario
 
 ## Estado de los feeds (hoy)
 - 01 ESPAÑA · Redacción Médica - Home · leídos 30 · nuevos 2 · ok
-- 01 ESPAÑA · https://www.consalud.es/rss · leídos 4 · nuevos 0 · ok
+- 01 ESPAÑA · https://www.consalud.es/rss · leídos 3 · nuevos 0 · ok
 - 01 ESPAÑA · Gaceta Médica · leídos 10 · nuevos 1 · ok
-- 01 ESPAÑA · infosalus.com · leídos 10 · nuevos 1 · ok
+- 01 ESPAÑA · infosalus.com · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · El Referente · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · DiarioMedico - Plataforma de profesionales sanitarios · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · Agencia Española de Medicamentos y Productos Sanitarios · leídos 30 · nuevos 0 · ok
 - 02 LATAM · https://www.contxto.com/en/feed/ · leídos 100 · nuevos 0 · ok
 - 02 LATAM · LatamList · leídos 10 · nuevos 0 · ok
 - 02 LATAM · LAVCA · leídos 10 · nuevos 0 · ok
-- 02 LATAM · Saludiario · leídos 10 · nuevos 0 · ok
-- 02 LATAM · iProUp.com - Últimas noticias sobre economía digital, c · leídos 7 · nuevos 0 · ok
+- 02 LATAM · Saludiario · leídos 10 · nuevos 1 · ok
+- 02 LATAM · iProUp.com - Últimas noticias sobre economía digital, c · leídos 6 · nuevos 0 · ok
 - 03 BRASIL · Saúde Business · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · https://futurodasaude.com.br/feed/ · leídos 0 · nuevos 0 · ERROR HTTPError
 - 03 BRASIL · Medicina S/A · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Startups · leídos 10 · nuevos 0 · ok
-- 03 BRASIL · Startupi · leídos 10 · nuevos 0 · ok
+- 03 BRASIL · Startupi · leídos 10 · nuevos 1 · ok
 - 03 BRASIL · Brazil Journal - Latest news · leídos 15 · nuevos 0 · ok
 - 03 BRASIL · Conselho Federal de Psicologia · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Portal Médico · leídos 1 · nuevos 0 · ok
 - 04 GLOBAL  · Fierce Healthcare · leídos 25 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES deals · leídos 100 · nuevos 1 · ok
-- 05 GOOGLE  · Google News · ES regulación · leídos 100 · nuevos 7 · ok
-- 05 GOOGLE  · Google News · MX / LATAM · leídos 100 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · ES deals · leídos 100 · nuevos 2 · ok
+- 05 GOOGLE  · Google News · ES regulación · leídos 100 · nuevos 6 · ok
+- 05 GOOGLE  · Google News · MX / LATAM · leídos 100 · nuevos 1 · ok
 - 05 GOOGLE  · Google News · BR deals · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · BR regulación · leídos 100 · nuevos 3 · ok
+- 05 GOOGLE  · Google News · BR regulación · leídos 100 · nuevos 2 · ok
 - 05 GOOGLE  · Google News · PT Portugal · leídos 100 · nuevos 0 · ok
 - 05 GOOGLE  · Google News · ES deals (edición US, hl=en) · leídos 35 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES regulación (edición US, hl=en) · leídos 50 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · EN sobre nuestros mercados · leídos 100 · nuevos 1 · ok
+- 05 GOOGLE  · Google News · ES regulación (edición US, hl=en) · leídos 51 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · EN sobre nuestros mercados · leídos 100 · nuevos 0 · ok
 - 05 GOOGLE  · Google News · BR ANVISA (sustituye al feed de gov.br, q · leídos 80 · nuevos 0 · ok
