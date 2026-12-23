@@ -1,5 +1,123 @@
 [
  {
+  "id": "c6ef6834f2d5",
+  "fecha": "2026-12-23",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "veredictum.cl",
+  "titulo": "Académica UACh expuso sobre Ley 21.331 de salud mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObjJCZmp0anhJTUhvSG5NT01OR0hRNndIRWtvSGt3dVdrRl84a1Rlb2ppcW92S3BXRS1qVDY0V1p0MDkyVUJTQVo3Tm1wT1U1bVRqck1yZEtrQmR2SjIxNmpTNjdtSnRPSFhlLWRlYVVlRk1ZUWlpendBaWtqb3AwLWZ0UlNYMVR1TUV6VE1jbGZfdzdjRXc?oc=5",
+  "clave": "academica expuso uach",
+  "capturado": "2026-12-23",
+  "puntos": 6,
+  "prioridad": "A",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "a834a73dac67",
+  "fecha": "2026-12-23",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Contadores.cnt.br",
+  "titulo": "NR-1 e riscos psicossociais: Responsabilidades na proteção da saúde mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORVNwM3VvQnVTUERlRVp6Z3daSHdqQTI0RHJ5RjRKTUF5MFhacVQwU0h1cF9HbXJxb0VBT0xqWHdfR3ZlMkFENV9Qd1NRZG9uVUR4Y0RhWTlkVEhLVU1BRmZBT0N6UnFYUk4yVVpTaU4yZG9zRGl4N2h3emxYSmdIN292cWtsQWtheW1lNk9DdWhBNUo5Y0NCYU41eWV3MExJQXZyVXI0bDdGTC1ob1FMbXJMRThpR3hVT2RuUHVzekw1MldoM2gzUFA4QmpfRnoxdEVr?oc=5",
+  "clave": "protecao psicossociais responsabilidades riscos",
+  "capturado": "2026-12-23",
+  "puntos": 5,
+  "prioridad": "B",
+  "categoria_auto": "empleador_aseguradora",
+  "topic": [
+   "saude mental",
+   "nr-1",
+   "riscos psicossociais"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "02b4b7537ac1",
+  "fecha": "2026-12-23",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Diario La R",
+  "titulo": "Homicidio en el Vilardebó: cruces políticos en redes y reclamos por la Ley de Salud Mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRW5YVEZoUnRNb3JBOElxWlFNSDluQ0ZPbklhNndNMUxySzVtZWw2SGJnNHJZTHBDQ1VQWGY2ekFURXZqRVRVZUp4dEtJY3hVS04yWFRGaVlCVDI3RVhCT3UyaUVjSllhemFqeUFBRXEzNmUtWlU3aHNOalNtRHFObk5CbzFJWjZNbEM2Q2pGZW9TbF82djk3OXJJY0IybFl0c2MtTmEtSHgza0lKXzJKTTgxWEw1SGVNT3JoSkE3eVl1WEp2NUs4?oc=5",
+  "clave": "cruces homicidio politicos reclamos redes vilardebo",
+  "capturado": "2026-12-23",
+  "puntos": 1,
+  "prioridad": "C",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": [
+   "homicid"
+  ]
+ },
+ {
+  "id": "a167c976a891",
+  "fecha": "2026-12-23",
+  "carpeta": "01 ESPAÑA",
+  "feed": "infosalus.com",
+  "medio": "infosalus.com",
+  "titulo": "Úrsula Perona, psicóloga experta en alta sensibilidad (PAS): \"En nuestra sociedad no está bien visto ser sensible\"",
+  "resumen": "no soportan determinados ruidos, les molestan las etiquetas de la ropa, viven las emociones con gran intensidad, y necesitan saber de antemano que va a suceder. son algunas de las caracteristicas que pueden presentar los ninos altamente sensibles, un rasgo de personalidad que no constituye una patologia, pero que, si no se comprende ni se acompana adecuadamente desde la infancia, puede repercutir ",
+  "url": "https://www.infosalus.com/salud-investigacion/noticia-ursula-perona-psicologa-experta-alta-sensibilidad-pas-sociedad-no-bien-visto-ser-sensible-20261223083548.html",
+  "clave": "alta bien esta experta nuestra perona psicologa sensibilidad",
+  "capturado": "2026-12-23",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "ad8437e03274",
+  "fecha": "2026-12-23",
+  "carpeta": "01 ESPAÑA",
+  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "titulo": "SOS: no me acuerdo de nada de lo estudiado para el MIR",
+  "resumen": "mir saradomingo fse los nervios forman parte de la vida de cualquier estudiante que se enfrenta a un examen, pero cuando esta en juego el futuro profesional, la presion puede convertirse en un problema. a pocas semanas del examen mir, fir y eir, algunos estudiantes experimentan la sensacion de no recuerdan nada de lo estudiado, pero ¿es real o una consecuencia de la ansiedad? \"un cierto nivel de n",
+  "url": "https://www.diariomedico.com/medicina/medico-joven/mir/sos-acuerdo-estudiado-mir.html",
+  "clave": "acuerdo estudiado nada",
+  "capturado": "2026-12-23",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "ansiedad"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "b144aafb5289",
+  "fecha": "2026-12-22",
+  "carpeta": "03 BRASIL",
+  "feed": "Conselho Federal de Psicologia",
+  "medio": "Conselho Federal de Psicologia",
+  "titulo": "CNPJ Técnico: o que psicólogas e psicólogos precisam saber",
+  "resumen": "1- vou virar empresa? nao. o “cnpj tecnico” (nome oficial: cnpj da pessoa fisica com atividade economica) e so um cadastro na receita federal criado pela reforma tributaria. ✔ voce continua pessoa fisica. ✔ seu cpf, o carne-leao e o …",
+  "url": "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas-2/",
+  "clave": "cnpj precisam psicologas psicologos saber tecnico",
+  "capturado": "2026-12-23",
+  "puntos": 10,
+  "prioridad": "A",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": []
+ },
+ {
   "id": "4c7bae6733d4",
   "fecha": "2026-12-22",
   "carpeta": "03 BRASIL",
@@ -15,6 +133,63 @@
   "categoria_auto": "producto",
   "topic": [
    "wellhub"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "601c42e50cc5",
+  "fecha": "2026-12-22",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "www.abcdiario.com.ar",
+  "titulo": "«Manicomios» por la puerta de atrás: a ONU pide frenar la reforma de Salud Mental en Argentina",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUU9KQ05sVVlZWEU1TXgweHRaUkNzT1lEcm1CRXJOVzdUdTJzajEyMUJQLVVXbkw3Nkh0aWhtSV9lNEU2TnFLczNMVUdVTXRObUZHZ2tUd05ad04zWGVsYzRKdW5oc3J6ZktnY1RESGkyTGR1SUQ0dHE4Nl83ZHFRcktrM0tjeFpGQWZOZUxoQ3JnNWNHMGZmZVU5UVJuMXEyczRoZGhFVXRBV2twdVlmd1Z4RGd1VE1WZHh3X0FsSXlZT0lTblhNMzAyQms3UjdRa3NGWEFBaUROQWc0YkFwSklSUTBaSk5o?oc=5",
+  "clave": "argentina atras frenar manicomios pide puerta reforma",
+  "capturado": "2026-12-23",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "29d6e7f68075",
+  "fecha": "2026-12-22",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Tendencia de Noticias",
+  "titulo": "Romano Norri cuestionó al Gobierno provincial por la demora en reglamentar la Ley de Salud Mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMWJiSm5Ha3RkRG5VSTN3S1VVYkxydC1wMlgzX09QUndKWldyYXVBdkN5YnF4WlJrSl9JWmtOOUN4NUpsQWQ2eE85WmxmNGlMN0xmWFpWY0hoaGtLZHFDZnduUnM5eHdlSko1UTJSb21oX3FldkRFMUlsTF9tYnV4bkN6bXpkVU9ybVByeHp1Y1VESFM1U0FGeExPV3p3N0czRldLVEc2Vi0yTXJ3eEF1RWw0Smh3TlB5bG5HbDNFT0F1VVU5aGlfZ0xGbElyRGJOMk90LUIxdzE?oc=5",
+  "clave": "cuestiono demora gobierno norri provincial reglamentar romano",
+  "capturado": "2026-12-23",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "1cea882660c4",
+  "fecha": "2026-12-22",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Hora do Povo",
+  "titulo": "Mendonça adia multas por descumprimento de regras sobre saúde mental no trabalho",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRTZnZThUV3hmcTM3TTdKUXA1Ny0zaVA5M1dWSnZka0pSTFRGeWFudTRmVkxZNzU1ZmVVT1FZUy10MXRTMFVDb19ReThuRzZCT3cwSUd0RkxPYkd6M20xckhyb2FJa3RlYzNlR05jc0lQZE5NTjAxeEFGUVJ4ZjJVUDNxZWZxNDJ4QnVpSDIxMXdXR25YeFo3SHBVNElPakRwNUpjY1ZaNG9xQlU?oc=5",
+  "clave": "adia descumprimento mendonca multas regras trabalho",
+  "capturado": "2026-12-23",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "saude mental"
   ],
   "ruido": []
  },
@@ -57,6 +232,44 @@
   "ruido": []
  },
  {
+  "id": "d67a9aa1121c",
+  "fecha": "2026-12-22",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Diario de Ibiza",
+  "titulo": "Ibiza amplía su red de apoyo a las personas con problemas de salud mental y a sus familiares",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMUJGa3Jyc3I0Rmc1RUxOLVI5LUtLeU9felhsZUJGMmFnbUN4QmVUYjVuNFByb0drd0RHWlExZWRXdkNIU09kel91NFBOMjR4SDdPLUgwYmJZcUlKUDZiSndjX1JHbVBRTk5qai1XeDM1bzVkQllUb1BDWG5udjJTQU52VXQ3MS1jOXBHLUIxbHR2c0XSAZgBQVVfeXFMTl9kMUgwdlo1VUdzU2V5TmRWdTVELWxfQjcxbUw1eE5wMkRoLTFmZlp5Nlk3aVdXbGUzbTZtanJ0VDhxYmticGl6T2Jxb056SkxMNjdqblQweDJhWkc5X0U3YjljbnAxZnlUUmJsNV81QjdwcFZhVzRZUWpwdFlXamN3XzVlQVlLSDVLVkdJNEo3U0dlZzk5TXE?oc=5",
+  "clave": "amplia apoyo familiares ibiza personas problemas",
+  "capturado": "2026-12-23",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "4baffcc6d84a",
+  "fecha": "2026-12-22",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Governo Federal",
+  "titulo": "Escuta Susp amplia atendimento em saúde mental para guardas de 16 cidades",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNVJjcnBvdzI4VE45NkdmamljMnZkYnVKY2dvdms1Wld5dVB2dFBEenhLXy1Ga2lTM29ua1lUcm9sZmNwYXhNRlZweE5oaDNkczlPWFJ1SzZ6WFZvUHdyY2JTYVdlZngtOVpxUXJDTElfc1hKc09PbkVvN0tNTXJ5Rkp6ZXVSMGxuclJKM0VhQ25MdkFZSjMwZzZPYjdOMFM4aGJrR2Y2TzBzc3JIZlRoTkxIS0JiTkgzTXhj?oc=5",
+  "clave": "amplia atendimento cidades escuta guardas susp",
+  "capturado": "2026-12-23",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "f40682c9b220",
   "fecha": "2026-12-22",
   "carpeta": "01 ESPAÑA",
@@ -76,6 +289,44 @@
   "ruido": [
    "jornada"
   ]
+ },
+ {
+  "id": "f402e58cc16e",
+  "fecha": "2026-12-22",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Universidad Austral de Chile",
+  "titulo": "Académica participó en programa de capacitación sobre derechos de las personas en la atención de salud mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeGZrWnd4QWN2NEJldFN5bUVsZTlzWElrcnNVWUJUX0V0YmVZVUdYZDA3TnNYWjhjeENBblg0RGpFeGR0QWxlU2tmc2ZsSjlaOGtVVWJ5TkN2cElqZG1RWDkzMl8tUDJjb0tKeWpwVEc3ekVoejg4QUlfUXJ0anlFQVVaNmszTnJkcndfZjRYZER3a3p2STNIT2tPYzlpMGo2YnNnMkZNRWJpeHFmb1NwcUJkUDhmaFNGakpsVmlvT3c2ZDlKNjBNQUp3aGd0QQ?oc=5",
+  "clave": "academica atencion capacitacion derechos participo personas programa",
+  "capturado": "2026-12-23",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "ebe04b40e860",
+  "fecha": "2026-12-22",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · MX / LATAM",
+  "medio": "Cadena SER",
+  "titulo": "Historia de la salud mental en la Safor",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1g5ZUZndjlIejFqTExNdUd2d2FVTVhucEo0SmNJcFl2S1BZSzNheFVBNnNOUGhkZ1NlTUcwSzRwbUZWeTNxNkhWRmZkNGJsbnZpOFppaXIzUE42dkhKdkg3cElEcFNIT2I3VjBXYWJ5eDJFbkNSZko4dUZqa2tfb1NneGJyOTYxZWhLOHpmdEpabExCay1QMF9jcGVkZXctNHJQeDZuVlpCMG_SAb8BQVVfeXFMUFU2QWVJdFpDT1dyYjFhRDREVXhENnF1RWVQUlJMT2VkUEtZY2dVODN1Zy1ySXB5dXZhQXhoN1VZRTE1VFNlNS1jUmNudXlnb2Z3Wnp5MC1fYkZjZEpTQktkTUtCR09rMlAzMVZ1N1ZaZC1LQVQwMm05bjhITjgwR1E5Q2NnNFBXclcycTVkQWZRSlprYkRmTEpqSTc4ZUxnbkZ0ekkwUVI3RGlobTJCNnoxdWJXSTZFME1SakpUTlE?oc=5",
+  "clave": "historia safor",
+  "capturado": "2026-12-23",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
  },
  {
   "id": "b3fe7e20a10d",
@@ -325,6 +576,25 @@
   "categoria_auto": "otro",
   "topic": [
    "caps "
+  ],
+  "ruido": []
+ },
+ {
+  "id": "09c47aeb2eb3",
+  "fecha": "2026-12-21",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · EN sobre nuestros mercados",
+  "medio": "SNS Insider",
+  "titulo": "Gen Z Mental Health Market Size, Share & Growth 2027-2036",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50OTZQUHVJM0xHWGVBeUY0TjdpYzVZZkZzanNYZDNYS1NXV1lmZUd3cnU4ZEhwbzQtMDNwQnR0WEVWSGVwZFF2NHVCR2NLNUZSVzRNNF9yVU5uYnRYZC1maC1QV3BmcDZsWjgzcE1wc1FnUFltVGc?oc=5",
+  "clave": "2027 2036 growth market share size",
+  "capturado": "2026-12-23",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "mental health"
   ],
   "ruido": []
  },
@@ -37820,887 +38090,6 @@
   ],
   "ruido": [
    "roda de conversa"
-  ]
- },
- {
-  "id": "6cdf881c90f2",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "meutudo",
-  "titulo": "NR-1 atualizada volta a multar empresas que violarem regras de saúde mental nesta quarta",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOW1PcGFfZ0N0OUx5aEtLOHlOQWlISGJQQk54WlQ0NlFSMmdQLXdLbGRJZm55UjVXTG9uTjNzQmU3b1BIMzJPZVZUclNibUZudHFMVkhYd28yZHlkZnp2MmFwcUJGcmVKZ0o3WFlaaXBnUENoY2hBMTRZdG1IWVJldWFTcU51d1F5Q3ZZRFdhZ3VZNGRXdXZwVzdZeTJIVkFlOXNVWS1ESXE0NW1nY0NuQ2RfRklvbi1IN1N6R29EWDQteWRTTHB6ZmhGRnpmdnJrUnNB?oc=5",
-  "clave": "atualizada empresas multar nesta quarta regras violarem volta",
-  "capturado": "2026-09-24",
-  "puntos": 9,
-  "prioridad": "A",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "saude mental",
-   "nr-1"
-  ],
-  "ruido": []
- },
- {
-  "id": "d350071efb2a",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "O TEMPO",
-  "titulo": "Saúde mental no trabalho: empresas voltam a ser multadas por descumprir NR-1",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNm9NNHFPLVBtZVUxb0pKYktyVWs3N0h4OWtUbl9xbmR3eHZtaVVLcmp0NC1uT1RpUHhVSXhyUWlFWVlxOERULXh3TjdSNl9OM0t5QnJlYmNpTnJhOW1sMFk5UkFuZGo4aFZRUEk2T2ZteDNOWlJteTJFWE0yU3g4ZzJoOUJrd2NoTHRYcF9hS0dUUXduY1pGQWtGN2VCVWdPSGRtQTFHa0tnRHNVNml2NURRNjMtV2FQeWfSAb8BQVVfeXFMTlo0UnJ2NldnMkYzUzhoWmZ6TnlGYWxMRzAzaktzUnNPZVJTUUNJWTB4ZXd3QURPVlZ3ZnJzU3Y4QXo0S1lCbWZmcHZrdExCN2lRdnBEYWpWbG5WdU9Kby1sOHNCVzFQN1l6ZkwxN1ZhcDVzNEpyQU1MRG11THpUeHIzMUR3WmhRelEwVVFzZVdpdFIybHBiM1ZpeFhBelRWcTE3N2ZTeHRVWWNNMTFuM2pxX0FxTlhkekFid1l1UlU?oc=5",
-  "clave": "descumprir empresas multadas trabalho voltam",
-  "capturado": "2026-09-24",
-  "puntos": 9,
-  "prioridad": "A",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "saude mental",
-   "nr-1"
-  ],
-  "ruido": []
- },
- {
-  "id": "1b4c4d1a38b0",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "TNH1",
-  "titulo": "Empresas já podem ser multadas por descumprir NR-1 sobre saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcGN0eHM4cjQ4eUxHYnNhenUwckxIZy16bkl5bmtlUFhPbnRTMGNwallhems1b01mLWZaZFJkcWhoUmVGTGtlU042eklLR2hGNVk3dm9QVjAtMDdwcmY4ejVfRnNMdmNtTmF4RUlUc25oNTcweEUxZTZtNlQ5Q0RzdHo2YWFUdWs2YUNRZ3NNakRpblN4S0RKTXI5cjYyTlBma2lhcUpTc2xHZ9IBpAFBVV95cUxNUHN1cGp4THlHSW4yV2YyaTUyVVZnYmFqcHU4RDN6ckllQnRaVXBuRUZwZUVRd3NIdVpFV0hWdzV2c0xxbklVMjRxZktscEpPdmIyR19pNzVzRUVHZ2xwMVJFLWN3U3pOc204bDJPQjhnV2Jwa2VpdkJUV1c5NHBHN3h2TzZWcTI1aGRfY3JkazRaenJ5STk0NXlFRnVsUTQ3RmtoOA?oc=5",
-  "clave": "descumprir empresas multadas podem",
-  "capturado": "2026-09-24",
-  "puntos": 9,
-  "prioridad": "A",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "saude mental",
-   "nr-1"
-  ],
-  "ruido": []
- },
- {
-  "id": "bc5c2ef9d529",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "DComercio",
-  "titulo": "NR-1: empresas já podem ser multadas por riscos à saúde mental pelo MTE",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRmVRUHdTalhPRjdBU0UxSEluT2JTeDBKVFJwUzlCUkhCRVhVcV9IMGdoZy1iVnBWb3VUSDYxNkRHYno0SmExRW1CMC13OGJCRWRqRUF1NkNoRFdBSFM5SGlFeW9fUndVckNvdnlzbTQ1SmYwejVJN1VTSVNoVTcybGdPVzJ2VUZsS1Z3a1BCQnpHTGhPU0l2VGg5di1raVZXR3dPdXFhSlU1dHZC?oc=5",
-  "clave": "empresas multadas pelo podem riscos",
-  "capturado": "2026-09-25",
-  "puntos": 9,
-  "prioridad": "A",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "saude mental",
-   "nr-1"
-  ],
-  "ruido": []
- },
- {
-  "id": "736538fad15d",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "O TEMPO",
-  "titulo": "Saúde mental no trabalho: empresas voltam a ser multadas por descumprir NR-1",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNm9NNHFPLVBtZVUxb0pKYktyVWs3N0h4OWtUbl9xbmR3eHZtaVVLcmp0NC1uT1RpUHhVSXhyUWlFWVlxOERULXh3TjdSNl9OM0t5QnJlYmNpTnJhOW1sMFk5UkFuZGo4aFZRUEk2T2ZteDNOWlJteTJFWE0yU3g4ZzJoOUJrd2NoTHRYcF9hS0dUUXduY1pGQWtGN2VCVWdPSGRtQTFHa0tnRHNVNml2NURRNjMtV2FQeWc?oc=5",
-  "clave": "descumprir empresas multadas trabalho voltam",
-  "capturado": "2026-09-27",
-  "puntos": 9,
-  "prioridad": "A",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "saude mental",
-   "nr-1"
-  ],
-  "ruido": []
- },
- {
-  "id": "e472b69463cd",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Folha de S.Paulo",
-  "titulo": "Empresas já podem ser multadas por descumprir NR-1 sobre saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc1ZUUkxwbFd2QkZCWmJ6R0RtbHlwSDVEaXNFMUF3TVRHc2xKNjVOZjRsTk1FQjNGempSZlJjeklRTHUzcFhjZU9hOXVoUmxVeW54Z1pJTTJvT0xaMXZIN0xldjFham11ZGFtVHR1RFpQMk9JVnhxMkFmV1FiTk5XMEtmT0hOUTB4Z1dWV2l0V3N6bTYtc3Bnc2VMUGc0aW96Z0ROU19QaFpYQjJRRC1JVFZPM1lRaFlaeWFQbk93?oc=5",
-  "clave": "descumprir empresas multadas podem",
-  "capturado": "2026-10-22",
-  "puntos": 9,
-  "prioridad": "A",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "saude mental",
-   "nr-1"
-  ],
-  "ruido": []
- },
- {
-  "id": "dd0be9c34f07",
-  "fecha": "2026-09-23",
-  "carpeta": "03 BRASIL",
-  "feed": "Medicina S/A",
-  "medio": "Medicina S/A",
-  "titulo": "Impacto de bets no SUS chega a R$ 30,6 bilhões por ano",
-  "resumen": "o impacto financeiro por causa dos danos a saude provocados pelas apostas online no sistema unico de saude (sus) e de r$ 30,6 bilhoes por ano. o dado consta de estudo do instituto de estudos para politicas de saude (ieps). nessa conta, entram as despesas com tratamentos de depressao, ansiedade e impactos causados pelas mortes por […] the post impacto de bets no sus chega a r$ 30,6 bilhoes por ano ",
-  "url": "https://medicinasa.com.br/impacto-financeiro-bets/",
-  "clave": "bets bilhoes chega impacto",
-  "capturado": "2026-09-23",
-  "puntos": 7,
-  "prioridad": "A",
-  "categoria_auto": "research",
-  "topic": [
-   "ansiedad",
-   "ansiedade",
-   "depres"
-  ],
-  "ruido": []
- },
- {
-  "id": "1b921276b084",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Campo Grande News",
-  "titulo": "Empresas já podem ser multadas por falhas no cuidado com saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLTRzMFFOTmRQenlIcmNIVkZZSy1GMXY2eEdjYTJXSlBNc3EtejVnWHNyMmUybHhtRC1BbTBMcFFVNlF6YjlHV0ZnU2lfME1QRGExUjNQcGtaQThGWnVIVzdmQnhkMW1RWEw2YXFTZkVDSGRzcDhrSmZ5Z3hzX1Vrc2JySDdQR29SbGt3THlCQklXSmYzMXVEdlRGaGU2T0FPaXlhRlhGTHpUTnp0UlY2cHN6ZGJocXgzdWVaNEhxa9IBvwFBVV95cUxPZ1k4UDU2RUxQa2tyNjdCbWRpV3lKWW5pN3Zsa3dKZm16cE4teTltYW5ZUG1SVGNCUzVaemp3a1ZJQlJTX2haTHhQV3lxY0w0N2RZSUZPcVg2Vzc3TGdNcVNRUVc1VFJNVlQ1WXBoTU1vVDRGUTZLeVppSUhEbkR5RDl0QWtPcVRiamNyOXdsMEExN3I3dkRzSzBxR0xaOEI0NFY0UFp6VjdYT29oOWV3d3RaM2x3bGdDRTllWVlnQQ?oc=5",
-  "clave": "cuidado empresas falhas multadas podem",
-  "capturado": "2026-09-24",
-  "puntos": 7,
-  "prioridad": "A",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "393b223f2600",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Diário de São Paulo",
-  "titulo": "Empresas podem voltar a ser multadas por descumprir regras de saúde mental no trabalho",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTHJHYmszWUwxclZoaGxqanBvdUhNYWFkaXZzT0lXam5GcVlMOWY0dlhvZDZDdVlGNzY2cDdXQlYzQVA0dTJtcHJNb0thVmZjalltR3NhdTNNZUxGYy1Sdmw2blRTeHRjdzlGUWRnN0dybnplbGIyZzFmYmZjWXZnWDFJel9qVFZQYmNmZ0RBMXp4c0d3YUhVUE9WRWRoZ0o3MG1RU2tPTXd0OHZlM1Q3c3lxWEZHOWlIdjhCQllENDNIWFNjTm5CTXdLV0J4Z9IB0wFBVV95cUxOd0lKR0ZiU04tQlBJVk05UDl2LVRvWjRmbjFraGtiRG5iM1pEeS01OUQ5MEQ2a1g1TXI2emxPLTBvdmItWm5fWjV3WEFOZURaQWw3bUpNOEZCRjdzVEJ0YXBCODhhQ1h1UkQ0bTZxNGtzcDhWR1lDbHlOT3BMMmFkTHp6Y0Z3aXc4WkZkQWZwaTBHS0FNcVpFUTUyN1Q0R05DWVVJbkpSbFBodWxDMkN3SVFEYkp0ZkQwaEVtV0hUZm5JR1VteVdSTjQ5V01scG1oZWdZ?oc=5",
-  "clave": "descumprir empresas multadas podem regras trabalho voltar",
-  "capturado": "2026-09-25",
-  "puntos": 7,
-  "prioridad": "A",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "04d2da5d6fdf",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Partido del Trabajo",
-  "titulo": "Fortaleciendo la salud mental en Guerrero, diputada Petista propone reformar y adicionar diversas disposiciones a la Ley Número 1212 de Salud.",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9abmpoNlAxc19DS3FackZXVEwzVWRNS0F4cnhCU0VUd0U4N3RLMDRDc1VyNjdUaEpzREJUdG5QUXZ5SEYzWmJacXIwZ0dnakNOWkJ0N0JKOWlVak5LMENHWjZNaWw?oc=5",
-  "clave": "1212 adicionar diputada disposiciones diversas fortaleciendo guerrero numero",
-  "capturado": "2026-09-24",
-  "puntos": 6,
-  "prioridad": "A",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "4099b11e3815",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR deals",
-  "medio": "Alagoas Notícia Boa",
-  "titulo": "Na China, startup de Alagoas explica como monitora saúde mental de trabalhadores",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYTJ3aFpBdmJNSFI3SXBIMHdRdzkwaXhoNkE1OFpXYUVJZTNXUkxvUk9CdHNJNE5WNEE0T05pYndBdFlzS2dOa3VKaFI5cUs2MmM3d3dEcFlKNVVkcnRXQXhTOWVCSnpyc256dC0tVXo3cnNWTndmVmdtZzZtVG9BQnpUZWtHYkFNc1RkY3Vad19mSmtHZnkwZkFOZnpJNmhCM2VNZkcxYURmODFp?oc=5",
-  "clave": "alagoas china explica monitora startup trabalhadores",
-  "capturado": "2026-09-24",
-  "puntos": 6,
-  "prioridad": "A",
-  "categoria_auto": "producto",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "df9286c22080",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · EN sobre nuestros mercados",
-  "medio": "Latin Times",
-  "titulo": "Latin American Travelers Are Prioritizing Mental Health, AI and Stress-Free Vacations, Marriott Study Finds",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeTNsUjJJWXdwSGlKRFNPeWRxYXB2RTlSUmpjQVFrU3FPdkZsekNBblVpZzNLY2gyaWJHWk5RTDB4T050aDlMajNMLXlLQ19BeW1uTFNmbktxcld4VTZrRzdKcnRjOVNSYTJRNnhvNDVOV2RDUHk2RzdhbWp4VUNIV192QTQyWGdCalFHb1h5c1ZRbXdWUzVMN0xGVDVZRTExa1lUbGFKRjBjU09rT2V0MnN4R3lRUHVpM0JrSE5FUVYzZHE0OE5MVA?oc=5",
-  "clave": "american finds free latin marriott prioritizing stress study",
-  "capturado": "2026-09-24",
-  "puntos": 6,
-  "prioridad": "A",
-  "categoria_auto": "producto",
-  "topic": [
-   "mental health"
-  ],
-  "ruido": []
- },
- {
-  "id": "490e9bdc5938",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "O GLOBO",
-  "titulo": "Empresas que descumprirem NR-1 sobre saúde mental no trabalho podem voltar a ser punidas a partir desta quarta-feira",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQYkR4cThreFo5eEFjemNMTG9Udm9BZlBoUkhIRnVLMHlHVjlrSjlJb2VMWWFtVUxaTmhGRmVWX0V6VWVmclJwRjYtX2dnaXRDQjROcE5JVGt3RExEMlp0Tlk1dUFkVk5USnBiM3lMTGdtckthVEs3QVB6S0RCUFV4dlF5VVBVWWIyMTY1b21rWlFxQmMwdFc1ZUdpLTd6S2xVYS1peU5Ca2hySlYwd1kyRzVURUJrelVMcmFIWUZxUnRucHRrYm92YU9LQ1RnTm1GR25ha0tvN0FRQlZaZ19NZy1ydGJ0Wjg2alVIZzUtTl9tQ18xUjYzRms5aE9FeERFMVdyMkVB0gGUAkFVX3lxTFBubFRhWndRV2RnV25lSjhQZlpDVVMxcmtqOUV3NHJ5NnVUdEtlNjdPQUpJNDhqZHlINVoybEsxTG5Sd2RLMjNsQWVwVUwxSks4YkVmTU5OZ0M4eXdaOS1NdEdQTE1QNWZkX2pMdUNiMG5WVUkxMmtwMEpOQmczLWY0dHBxR2R3bjJCUmt0TjlFTHJJcXpYX2wzdEpBS0E1N0d3eDA5YXFQSUJTMzhobkRqZ0FURjhiUWRMemJuR051UDF3eHhnWDRwaHhjeVFlaDc2S2VocWdBRUxPc3F4WjN1YjZpdTdZR2NyUlNUS2ZvQklzQncxSnEyRGN4am9ZWjBXdGZvclRGd0l5V3NKcUZPNGdJZg?oc=5",
-  "clave": "descumprirem desta empresas feira partir podem punidas quarta",
-  "capturado": "2026-09-23",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "saude mental",
-   "nr-1"
-  ],
-  "ruido": []
- },
- {
-  "id": "8b73934dc400",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "g1.globo.com",
-  "titulo": "NR-1: empresas podem voltar a ser punidas por descumprir regras de saúde mental; entenda",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNLUpVWFQ4aGFxbmMtaG5rb2Y0bTFaaXFQWTd6amw3XzI2WXhDTGdqTHZBREN5TkZFVmxmcUdYX2VpQzdFLUJFMkppM3Y0TkM1U0otczhCdW9jM1dkWjE2QVhfUHdqRVJXTk9QM2VfdjRRV3owMjU1YWFXNzNKa0JZTkc1RDdqbUVfMUswdk1LVi1HX0sxdjVlNFhNLWE3NExXZ3lseFlkMnZmXy1wdDcyU3dia01TTmo1WjRoeVJPSVJXeVlacGRrMy1tMk9QSGNnRU5hTFZadjctZW1CYVlOV1dPdTdTaVnSAfYBQVVfeXFMUFk2MTJuOXFrOXFlc2ozTDdFVklBeW1uMmlVUUJ3azFQaW43MTdxZEQzR0d3MVZHNzNBek1ybzlrTnl1Z3dYQ1dIRnNlc2RJTHVKTDlJTlJZc1lBVFlVdlF4aGtTR3JsbEk5eHN1OVNMWjhBMjU5ajZVdnFHMGc0dkp6REpvNzJKNjNhaDFqYl9jVG0yN1d4YXBJelBwYXliS0pLV1RDdHBtak54N2J1SUJOX25ocDRENzJ4S0tkU3VqRWlXRmhRSnZtbTNvaV9NbXF5ZmRPbm5TeGxFVnJXM2Nwd1BzY2kwWU1DcUhabjVEZnE4eTBB?oc=5",
-  "clave": "descumprir empresas entenda podem punidas regras voltar",
-  "capturado": "2026-09-24",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "saude mental",
-   "nr-1"
-  ],
-  "ruido": []
- },
- {
-  "id": "82ca17167bf0",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Migalhas",
-  "titulo": "Prazo dado pelo STF termina e NR-1 pode voltar a embasar sanções",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRGRBdThFM2haZ29PR2FaZkVmX2lxQm42b3pmR2RBd2dKb1p1T09lVGM4RHRvYzdFZENmNjFwSFdERmNuYTczM3kzMDZtaXhJLV9DRmZnMmhhSGFVTlFIN01oeEZkTXV6NEJwOXRHTDJ3LWlZR0c3VG5yWkFMWDZ1RU90bDB3THpja2VxZVc0WmJLaHJMd0NXbXVJLUl4TzBKOGhwZ053T01iaXM?oc=5",
-  "clave": "dado embasar pelo pode prazo sancoes termina voltar",
-  "capturado": "2026-09-24",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "nr-1"
-  ],
-  "ruido": []
- },
- {
-  "id": "53eb38a0b10e",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Rádio Itatiaia",
-  "titulo": "NR-1: empresas podem voltar a ser punidas por riscos à saúde mental do trabalhador",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPM0NndjhadFBBa0FxUmJZUHh2UnRmYjhNSHdiWEVacHUxVmc1cVRLSU9saXpIUmtQNGtEQzlESWZHTjlLSWRsajNzM0VYRnlTYWQ0YkQ1WW1IYWpSWjZnQ29KUWZVRUVTU1Q2dW9PSWw4Rm11cXdjeHF1ZVBmd194b1pWemp0S1d3NHY2dkxnN2VNaGk1bEtCWFI3VGZOSXNUV3ZXVkx3dXZ3QzNVNFdYNnREUW5GSGtZTVlUM3o3Szh1TWJPX0MwU0tB?oc=5",
-  "clave": "empresas podem punidas riscos trabalhador voltar",
-  "capturado": "2026-09-24",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "saude mental",
-   "nr-1"
-  ],
-  "ruido": []
- },
- {
-  "id": "8b1a34ec99d4",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Correio Braziliense",
-  "titulo": "Acaba o prazo do STF e empresas podem enfrentar punições pela NR-1",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPN0wwUVRocHhObThocDE3LUVVUFk5WGZnS2hFeXJhMGZFMWJoclRxenhaN1lPczNqOVhZSUszTGIzX09WZDdvMkI3N1lLWnVzWi1SU0Jsd2JqQXhtdG15S1hFZ0F0ckNnbG1NVGlDUHlwXzRTZDBZaWZqZlZZYVVCemkyMGxqVFNDNWdzUi1oSy1qcXRBc3FkaERBYWFNMEFhOUNmbTZlamNOUlhtWXhBaWZsQjVoOUFpQWZodGt5cllHQmpqQWRFbXZVMFHSAdIBQVVfeXFMUG9TYjhDRGNLMGZJN1hYQk1nREhpS01jY1VaSmVaZ2JmNVA3NEhJWUo3N2F0NE03cERHVEdXTTRZckZnbkExY2s2UnpMRWp4bjBnLUg3RHExU0R2ZUFPVmppaXBNQUtPUjA4Y3ROaVFoZldNRnNzM2UyS01od3Zmd180Yy1IeGNUM0RSd2lMal9FcHlQdmJDTXd1bzdXUHhhMTROYjlma2ZGalA3YU5EUTJHUDVzNXNuMG9YRExwVVZDbmpNRHU1bWVhTVQzT0dObE93?oc=5",
-  "clave": "acaba empresas enfrentar pela podem prazo punicoes",
-  "capturado": "2026-09-24",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "nr-1"
-  ],
-  "ruido": []
- },
- {
-  "id": "c0e72a682e9a",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Infocielo",
-  "titulo": "Santa Fe aprobó una ley para prevenir problemas de salud mental y adicciones en los lugares de trabajo",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa3VUQ256T1JTTWw0Y3B5VmtRNDVfQUFKYTJBUk1IWVR1bnlOQVJjdVRRRm1xcmtfVDM2eklrT0E3bXpKb1dCSk9pRVkxR0Y3THR4UzJsczdCTEo2TjJtdWZ0VUFmd0VQMGwxSTR2WWROZlhlMW81aEJTTkxEN1FGU0ZybTB3OTRKcE1lWV91X0Y2NERma3VfQmk5bUZ4SWVLWGtpZ2ZkWElnZlpHZ2MxSFE1emlGYmJzQTdXdlRBdVRiYVJaWkRNNjdKdGlaUEFaQnVz?oc=5",
-  "clave": "adicciones aprobo lugares prevenir problemas santa trabajo",
-  "capturado": "2026-09-23",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental",
-   "adicci"
-  ],
-  "ruido": []
- },
- {
-  "id": "5c9126bbe013",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "eldoce",
-  "titulo": "“Es un terreno gris”: qué dice la Ley de Salud Mental sobre las internaciones involuntarias",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbkppVnJTejhndE9oWVFyWmd5RUZYMExVY3FUUHJXWkgwakhiQjg1MEsyeFNaQks0MDlqR2pvMHNKMWNpSU5DUlVtWlpoYTZ6N0JtaGtVeWJsQ1RpN1pYMTV3SjJZRmJpdDhfU1VLYTNVNXE4OFZjTllZVlAyUXViT2lWNXJWMzVVTFpYTVNqTi1FNXZTWGNnMHJ3TkFFdWVaTW43X0c1TjBaaHN6R2JCZHQ4YUlWU3FUTzEyWFFYU0hCbWcwTTJWNlM1SUZfUW11S0HSAeYBQVVfeXFMTVg0T092TFBDbHFEMEtTVTlDajFMNVkwbkd3NTk5SVVMQnZXOHRHUHgtazQ0QmJuSWV1eXZTamc2YUkxV3lqei1BVFlScDhpdzBlOVZxM01mcGZBNHJ0cGtuWU5fWThNRXdRaEVjWF9xNlMyd2pVdV9oa1pTbnRXUGVJR25Oa3FLanRLeUFPcjlCUmpBd3V3aG1TSjUta2xCQTFnMFA5ejlSdmRoUlNTVndkTXljYnNGM1EtNU9HWVA1b3RqUEFIbFZVNEdPZkNVanN3Q1prbEpVa3Y4dWRnUjNEUUJ3NVE?oc=5",
-  "clave": "dice gris internaciones involuntarias terreno",
-  "capturado": "2026-09-23",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "f1682dc9879b",
-  "fecha": "2026-09-23",
-  "carpeta": "03 BRASIL",
-  "feed": "Conselho Federal de Psicologia",
-  "medio": "Conselho Federal de Psicologia",
-  "titulo": "CFP participa de encontro nacional de Psicologia no Uruguai e reforça integração latino-americana",
-  "resumen": "o conselho federal de psicologia (cfp) participou do xxiv encontro nacional de psicologia do uruguai para compartilhar experiencias brasileiras e fortalecer o dialogo entre entidades da psicologia latino-americana sobre saude mental, direitos humanos e politicas publicas. a presidenta do cfp, … o post cfp participa de encontro nacional de psicologia no uruguai e reforca integracao latino-americana",
-  "url": "https://site.cfp.org.br/cfp-participa-de-encontro-nacional-de-psicologia-no-uruguai-e-reforca-integracao-latino-americana/",
-  "clave": "americana encontro integracao latino nacional participa psicologia reforca",
-  "capturado": "2026-09-24",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental",
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "11cf607ae19e",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "datadiario.com",
-  "titulo": "Santa Fe sancionó una ley de salud mental en el trabajo: a quiénes alcanza",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLU5yclU1RUFndlFMQXdmdDNVdG1iTW9XRk05aF9TWjBaQlNpQ1NBRGl1Ni1hcnRKNlhCQ2htUUliTjEzd1hWNnJvZHNXanFXY1RKc3ZLdEhPRGZKWlBVRXlHa0pKN3pRMEJaMnlZaS1KUkU2XzFkbnBtZUVFTDRlekcxQl9zaFJ5NjNWLWVwc3FPanc3NXBNQkNPY2FTX3ZCazc1RU5xREtlRWxmVWUtcWdEOHBoTWkxUzJkVHl0ZFRCWUp5Tmg3Y3czWncwdw?oc=5",
-  "clave": "alcanza quienes sanciono santa trabajo",
-  "capturado": "2026-09-24",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "61c489d0973d",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "XXV Governo Constitucional",
-  "titulo": "Governo convida OMS a avaliar estado da reforma da saúde mental em Portugal",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM2NYajJYbkVvcS0zQkhzZDBCdHBBRkx0eW1RdGZ4MndsTms5ODk0LW92LTB5b3V6Q3dQX0FaelBVTGNmWGNNdExiTm9KeWJXVzcxYUxZaE1aUXBydGxqMW9PbmRwWGFHNmFoQ3RxR19oRmJ4R0lYX09lMXMxR21UNzhuLTJwV3g2cWRpT2ZFOVdJZ0wzSS1YcGd6andLR0l2aVlOX2FqQnJ3Rm42d3FqdGRlbl9KOWNhdTdaVEd4cTIxTG9YaVNqQ0YyaUY?oc=5",
-  "clave": "avaliar convida estado governo portugal reforma",
-  "capturado": "2026-09-24",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "b004e8e9f673",
-  "fecha": "2026-09-23",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "El cáncer y las patologías cardiovasculares se sitúan como las principales causas de muerte del médico",
-  "resumen": "la tasa de suicidio se encuentra por debajo de la registrada para la poblacion general, salvo en determinados casos. mas informacion: dos enfermedades se disparan como causa de muerte en espana",
-  "url": "https://www.redaccionmedica.com/profesionales/medicina/20260923/el-cancer-las-patologias-cardiovasculares-se-situan-como-principales-causas-de-muerte-del-medico/353484_0.html",
-  "clave": "cancer cardiovasculares causas medico muerte patologias principales situan",
-  "capturado": "2026-09-23",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "research",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "a3da6f317f3d",
-  "fecha": "2026-09-23",
-  "carpeta": "01 ESPAÑA",
-  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "titulo": "El suicidio, la única causa de muerte que aumenta entre los médicos o, más bien, las médicas",
-  "resumen": "profesion rosalia sierra estudio omc el suicidio es la unica de las principales causas de muerte cuya tasa aumento entre los medicos espanoles durante las dos decadas analizadas en un nuevo estudio de la organizacion medica colegial (omc) y el instituto nacional de estadistica (ine). entre 2003 y 2022, la tasa paso de 4,7 a 7,7 suicidios por 100.000 medicos , con un incremento medio anual del 1,87",
-  "url": "https://www.diariomedico.com/medicina/profesion/suicidio-unica-causa-muerte-aumenta-medicos-o-mas-medicas.html",
-  "clave": "aumenta bien causa medicas medicos muerte suicidio unica",
-  "capturado": "2026-09-23",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "research",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "e22978ca4fb8",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "IRE Somos Región",
-  "titulo": "Más prevención en el trabajo: Santa Fe incorpora salud mental, riesgos psicosociales y adicciones",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM2FCelhJUDgxODFEMDBnWjl3ZzdEaXVlcTZsUE5rWE9BeTRkcGFWRUxMV0hZNmhwakJsM2p0N1NHcHNmUDBaeXJWZVJXQjJwWHNQczROM082VmxnWmtIcmFTTm5GemxwYlg5eUF5Y0VtUGlLUVI1QmlsWlNSVS03ZS1OV2ZMZTY2OXoybnFvSjd5aTlUWC1kWlYtTXdCd0Jmc0x6TjNxQi1HN2poWHQ1ZklOYjBSWXNVWkFQTzh0UHZPaGE0VkgtTkxPVTFMM2tUU2wyWEVHQ2xOdEh4N1lVS9IB4AFBVV95cUxOM2FCelhJUDgxODFEMDBnWjl3ZzdEaXVlcTZsUE5rWE9BeTRkcGFWRUxMV0hZNmhwakJsM2p0N1NHcHNmUDBaeXJWZVJXQjJwWHNQczROM082VmxnWmtIcmFTTm5GemxwYlg5eUF5Y0VtUGlLUVI1QmlsWlNSVS03ZS1OV2ZMZTY2OXoybnFvSjd5aTlUWC1kWlYtTXdCd0Jmc0x6TjNxQi1HN2poWHQ1ZklOYjBSWXNVWkFQTzh0UHZPaGE0VkgtTkxPVTFMM2tUU2wyWEVHQ2xOdEh4N1lVSw?oc=5",
-  "clave": "adicciones incorpora prevencion psicosociales riesgos santa trabajo",
-  "capturado": "2026-09-24",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "salud mental",
-   "adicci",
-   "riesgos psicosociales"
-  ],
-  "ruido": []
- },
- {
-  "id": "2b5781df2330",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Extra online",
-  "titulo": "Empresas que descumprirem norma sobre saúde mental no trabalho podem voltar a ser punidas",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdXU2OFlZMDB0UWhFdzlJTXNZNUxLTWJmZHNGdXJ5RHFCNC0yUjhKM3BXUzBBZnp1UWpYVXNhUDRZc0VYZHUweUlQc1F6dXE2aHhtbGYxOURONm5DcFBObUUtWjJYZXh1dXd3U1RXc05RVlVSSGNKUWxZZzBuWkt1ZXUtcS1Yc2swMC15djA0Z1JaQkJmRFJ2TlY3cGcxSXpwbmtIRjVkTUgxc0VveFNLUUl1aFRzTkotZ3E0OFVLRUExdlhicWZ5VXFtSlV5Q1BCRFh2SUtVaXlFcnpw0gHrAUFVX3lxTE84MUczTlprU0hyXzcyWENiTDZJcHI1aEhUMkZEVWtYTHo0NlNSeDNtMEVOR2dtZzRWUHB0VVZDQktlQUZqRHpka1RENVl2WGxBQW5pRUh2Wk5rbUFqdkgwXzQwdFh5X2VfTDNJYm00aDcxcmtzV1hjM2ZXR1ZmaTdEWHpVQVFrbkEtSnQ4V0N2ZzNyeTNQX0s4bldQaVlrUEhaZFRMRmhxMm1GOWx6MGZJNHFiZV9NYzduTTI5SlBkQ2tPSmxKeThfaGV2QXU5YWJIUnpUMThjNE1FRG4yMjZ2LXJmenlZQXlKcDA?oc=5",
-  "clave": "descumprirem empresas norma podem punidas trabalho voltar",
-  "capturado": "2026-09-24",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "55f4f62ee3cd",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "g1.globo.com",
-  "titulo": "Empresas podem ser punidas por descumprirem regras relacionadas à saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMjk4emZjYWYtdE1FZUhXSU9HMG9raUdNZE9VRVdUeWVEVW00ZE5fWFJpMmc3azJVempybUh0b1Qxd3M5dXdHaGY5OEFIYVpkQTdwM1VyaWVMNVEyWGdIanJMVlVwZ014STdWM2I5amhvRDJPUkJId1dJUWlYbG93am9tbUJaOGRGcnk5Wk5YU1NBblduS2cxZ0tnTHdlTDF4Yjd3YUZzbzZNQURvN3VDOTZ1dnNnX0s0QTE1bnYzXzZlcV9Qc21EdUllMEVuc2trYjFHRGpmeFVBX2s2emwwQkU3MzZqVVZhajNEYWZoNnE3TWFNRWtJTWZIONIBigJBVV95cUxNTmZDdUdXbF9sb095RjdzWmVCRDNjQlNJc3hNbGE0VmFmVjRvZHRZaGtSUUlCb0hwSmhOaFVra2hkemE2SDRfSjRjYTdVaFVWd29GdXhTTHZUUUl6T0xTZ1FRdGx1bGhhZk9jbzd6bzdpTUhucEc0N1dzVWhycThEQ3BJVEg4Tjc1dnJ1SGotNUp3UkFOdEs4ZlVjTkRCQ2NCVzhVb2h1UnlLMEFGTTZwZDB3bWJTY3FLY29mbzdYUlVRYW1KYkZKM0NpLVhUN0xqYkd2V3hxVU01aWJQRkptbFIxM2J1aGNTQkRHMjdFWlRLd1hVcDMweV80VWRzdVpjVUdpVlJ3aks5Zw?oc=5",
-  "clave": "descumprirem empresas podem punidas regras relacionadas",
-  "capturado": "2026-09-24",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "b209c2ad6211",
-  "fecha": "2026-09-23",
-  "carpeta": "01 ESPAÑA",
-  "feed": "infosalus.com",
-  "medio": "infosalus.com",
-  "titulo": "Gran parte de las personas cuidadoras restan importancia y desestiman sus propias necesidades emocionales",
-  "resumen": "las personas cuidadoras de pacientes con cancer, problemas cardiacos y otras enfermedades cronicas manifiestan necesitar mas apoyo psicologico, pero a menudo no llegan a acceder a el. si bien esta afirmacion puede no resultar sorprendente para quienes han estado en la situacion de cuidar a un ser querido, se trata de una conclusion contundente que surge tras una revision exhaustiva de 20 anos de i",
-  "url": "https://www.infosalus.com/asistencia/noticia-gran-parte-personas-cuidadoras-restan-importancia-desestiman-propias-necesidades-emocionales-20260923072347.html",
-  "clave": "cuidadoras desestiman emocionales gran importancia necesidades parte personas",
-  "capturado": "2026-09-23",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "f301f96ba117",
-  "fecha": "2026-09-23",
-  "carpeta": "01 ESPAÑA",
-  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "titulo": "Menos comida ultraprocesada, menos síntomas depresivos",
-  "resumen": "psiquiatria saradomingo estudio piloto el estudio, publicado en jama psychiatry , es el primero que compara los sintomas de personas con depresion antes y despues de que cambiaran su dieta habitual de alimentos ultraprocesados por una alimentacion mas saludable, segun destacan los autores del mismo. los participantes redujeron su consumo de alimentos ultraprocesados en mas del 85 % y experimentaro",
-  "url": "https://www.diariomedico.com/medicina/psiquiatria/comida-ultraprocesada-sintomas-depresivos.html",
-  "clave": "comida depresivos menos sintomas ultraprocesada",
-  "capturado": "2026-09-24",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "research",
-  "topic": [
-   "psiquiatr",
-   "psychiatr",
-   "depres"
-  ],
-  "ruido": [
-   "dieta"
-  ]
- },
- {
-  "id": "501fc1df5b48",
-  "fecha": "2026-09-23",
-  "carpeta": "01 ESPAÑA",
-  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "titulo": "Los MIR lo tienen claro: esto es lo que debería tener un buen tutor",
-  "resumen": "mir saradomingo formacion la figura del tutor durante la residencia puede marcar la diferencia entre limitarse a cumplir un itinerario formativo o sentirse realmente acompanado a lo largo de una de las etapas mas exigentes de la carrera medica. para david montes canovas, residente de psiquiatria en el hospital universitario virgen de la victoria de malaga, hay dos caracteristicas que resumen como ",
-  "url": "https://www.diariomedico.com/medicina/medico-joven/mir/mir-claro-deberia-buen-tutor.html",
-  "clave": "buen claro deberia esto tener tienen tutor",
-  "capturado": "2026-09-24",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "psiquiatr"
-  ],
-  "ruido": []
- },
- {
-  "id": "a21b12eba34e",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR deals",
-  "medio": "portal.azores.gov.pt",
-  "titulo": "Maria João Carreiro anuncia programa “Ment(ON)” com vales de 400 euros para investimento em saúde mental e resiliência emocional dos jovens",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ubzl1MTRjQ1Bncm90UF9vektobmVZcW1zWW1yakJPYjhua1dqaFZNWkdmZ0E0MUJiRmpFOHR0SldmekFoZ2RUZHhOQncwbXdvMGxjdDl3M0xuMTNyTC1tOFpCOGFpcmEzYkZjaU8yZXQ1LXBhY1hV?oc=5",
-  "clave": "anuncia carreiro emocional euros investimento joao jovens maria",
-  "capturado": "2026-09-24",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "767ad962af83",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR deals",
-  "medio": "Portal do Governo dos Açores",
-  "titulo": "Maria João Carreiro anuncia programa “Ment(ON)” com vales de 400 euros para investimento em saúde mental e resiliência emocional dos jovens",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yWDlIbXRqejFIdUVrcW56alp1emIyUEFnd0NBbXNrZ2xLMG1jRDZzYXJUSzhRaVRpTDR0VTlrWHdJQ3RlUlVCZ1RlSm4xVldQdXdIY2tZWWQxaDlaRjY5ZldMeDBDaU9mckJNMWRRRDdXNm5BMnJZ?oc=5",
-  "clave": "anuncia carreiro emocional euros investimento joao jovens maria",
-  "capturado": "2026-09-28",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "78d7bad21feb",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "La Verdad Junín",
-  "titulo": "\"Hablemos de Salud Mental\": jornada para comprender el debate actual en torno a la Ley Nacional",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQWpJblZRaHg4M2cyV3daTFQzTGNMQXI0QkFrd25uc1h5bDAyMzdKTlB1WlhmVFMtLUdkNzNzYUxiaDIwVmdQMHExVktyVnFvTU1OTDRlV2d4LUN0cUNRZFFZaVZCQWNZWnB4d1FUQ3dyNUZid3FJUVVSQWw1aFJDQV9PWUJ4LU91ZlJzNG5tUm9YWktCUVJyanNmN01GVjVJSlA5Ylk5XzVoSE5DaTU3NFpISGN6MzdwckhSMw?oc=5",
-  "clave": "actual comprender debate hablemos jornada nacional torno",
-  "capturado": "2026-09-24",
-  "puntos": 1,
-  "prioridad": "C",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": [
-   "jornada"
-  ]
- },
- {
-  "id": "355f76bda7cc",
-  "fecha": "2026-09-23",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "¿Qué tienen en común los profesionales sanitarios y los cuidadores de pacientes crónicos?",
-  "resumen": "claudia tecglen, psicologa y presidenta de la fundacion claudia tecglen",
-  "url": "https://www.redaccionmedica.com/opinion/20260923/que-tienen-en-comun-los-profesionales-sanitarios-cuidadores-de-pacientes-cronicos/353402_12.html",
-  "clave": "comun cronicos cuidadores pacientes profesionales sanitarios tienen",
-  "capturado": "2026-09-23",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "46231f811260",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "infocop.es",
-  "titulo": "El COP se reúne con la Comisionada de Salud Mental para abordar el refuerzo de la Psicología Clínica y la atención infanto-juvenil",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSlktM01JdVppeGtiakZ5M0FvM01IX3BudjJ5U29hSTFERlFpX2tVaVp4TXlmYkd2dkZoRmtRTlh3REFkeG1Oc1FETkdXSlVGODhFd1VEWjFxWHFIekxnVENvbmFBLW1TREs0aXZmOHpRZm1NbmtSX2lMSTFmd2tqNEItSjJuMkZZLUNsYmNvSzkxTGxoYnJ2T2Y0RjViaW5uX0tNOHRZblJvbHdia2h5ZDN2bndjbzdhTHFHNGFOVEh3TUZQWjZXSkZYODcwUWR1dUZPdHd1T01yYnZsaEVISGpjX0xMcmV4ZVE?oc=5",
-  "clave": "abordar atencion clinica comisionada infanto juvenil psicologia refuerzo",
-  "capturado": "2026-09-23",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental",
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "3400a5428354",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "lagaceta.com.ar",
-  "titulo": "La pandemia tras la pandemia: el golpe en la salud mental de los jóvenes",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR2kxa05fOWdyeGRyR1VFS1R0dmE4X1lCcHM4Njh6b3BaRmpQOXFJaE9LV3BlRmMxVHhyenVPcXhpYnN3Y0hmNWhSeWJyOWNkb080NjZFWTFRZ1VXMmY3M0RyanVHLWozTjRXci0tZDJabWxXdlZyQnB6b2Fnb3hWWndFeDFPT3NibUFRWVVsZUhuNzZneVFucTFleXJ1aGlyYWI5ampB?oc=5",
-  "clave": "golpe jovenes pandemia tras",
-  "capturado": "2026-09-23",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "f390579c1b59",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "rosario3.com",
-  "titulo": "Salud mental y adicciones: Santa Fe amplia las medidas de prevención en los lugares de trabajo",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbmFRYWhlWnR5NXpHMFdoc1N2WHZiQ3JodTUweVc5TDJxTHdjaVdoUHVQVW4wTElaeFlyYWtVZjFiVjlCNjNmSHZ4Sk42TXVucndWZEFDSTRQT3ptNmlCazR1b1lKRGoxck5SZkloZlpFVXlFelJnNVdZTEpLY2VvclRIVy1FamcxZHlNSU1NWjVnNFlBWlBpZnFBUnp5MEZCd2swVjdMTzJzck1lanJseHA4bkQ2VHlHRW1fbHBqOU1LWklQa3BSZEdBT1RrSWZuY2pnQlBhWmlsa3ZjYzd3M1BzMms4bk1maGpZNdIB7AFBVV95cUxPbmFRYWhlWnR5NXpHMFdoc1N2WHZiQ3JodTUweVc5TDJxTHdjaVdoUHVQVW4wTElaeFlyYWtVZjFiVjlCNjNmSHZ4Sk42TXVucndWZEFDSTRQT3ptNmlCazR1b1lKRGoxck5SZkloZlpFVXlFelJnNVdZTEpLY2VvclRIVy1FamcxZHlNSU1NWjVnNFlBWlBpZnFBUnp5MEZCd2swVjdMTzJzck1lanJseHA4bkQ2VHlHRW1fbHBqOU1LWklQa3BSZEdBT1RrSWZuY2pnQlBhWmlsa3ZjYzd3M1BzMms4bk1maGpZNQ?oc=5",
-  "clave": "adicciones amplia lugares medidas prevencion santa trabajo",
-  "capturado": "2026-09-23",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental",
-   "adicci"
-  ],
-  "ruido": []
- },
- {
-  "id": "6fc7549dcdb1",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "CFIN Noticias",
-  "titulo": "Santa Fe amplía la prevención de salud mental y adicciones en los lugares de trabajo",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNakxxOW1GWGdxYm9nWDRONlZYdlBWTERISFZXdENsaWw1M3g5MnVNMGZuYUgtNkpnUGdJbmZtVWVmb1k5WnFfbmhqbF9iM3k1OWtVcy00bnN1ekh0NmdZZE83OU83enRZdWJVLTc4OVowUHp6bmYwTnF4aTlpVnlrbFNTRzU?oc=5",
-  "clave": "adicciones amplia lugares prevencion santa trabajo",
-  "capturado": "2026-09-23",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental",
-   "adicci"
-  ],
-  "ruido": []
- },
- {
-  "id": "ad7bdff887a3",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Perfil",
-  "titulo": "Nazareno Pérez recuperó la libertad y comenzará una rehabilitación en una clínica de salud mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQWowd2ZmR1BTZ0JGWElrRHQwTVMzNUZFZXA1NTFuMmRNdldqS1lNSnFUbjBOejJTN0premFFTlh0eW02VmxPYjNYUkVkRXBjbWZHd243TEtpZVRFVExfUmJQTmVEMFhKSHpHTm9yRUxITFRJN09wRTR5cnRuaDNTcFN5LXBqcFJTSEY2bVktZHUtSEd0RXVvaGlrMGNocnI0TUlHTExKM18wVG5kMjVCSV9KS3BUYXNpNjRqVElCd3g5MWRJWmNtbzRPUGxpczNhWHZXSlJEdlFNcGPSAeABQVVfeXFMTlg5RHZvNVJZSElqcWR3RnJtNEdTZFhpY2hMNjFmOGRHUy1YYlE0RWZscmtlMGN0U29NWW1fY2g1SzctV0dVaXFZX2dkZndZajBOWHVORFpqWTZlMnNpQ1QySS1YRmU4a1BHT3hVbHVvS2Z1V2oyU0sxT3BkWjZWLW5WNmlWNXp4alJyazV5VmRRZ2JUd3l3bHN3SEhrOE5ESXBEaHJFYkRKSnVVek4xRlRpN2ttOWRMY3VmaW90UHpJcUViYjVjdlVBT1JqdkFLN3l2VmIwUmpScHJ1aWEyYTA?oc=5",
-  "clave": "clinica comenzara libertad nazareno perez recupero rehabilitacion",
-  "capturado": "2026-09-24",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "ff2ec7c215d0",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · MX / LATAM",
-  "medio": "Cartagena Diario",
-  "titulo": "El PP reclama al Gobierno central un refuerzo urgente de especialistas en salud mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeW4xVTNtN1hqZ2ZvOTZUU2JSRW1LU2tDVGVIN2FGXzhaYmV5bEl3WHVWRkRIaUNRWTN0NUJHSmx1SGtZVGotZDREUkx0LXkyVUNZdmpiSms2Uzg1M0o0NTYxdlZQbndXd0lRalZiZjRkSlZtOHl6eWhZSHFWTlhYT2cyYm5EcVllSm9R?oc=5",
-  "clave": "central especialistas gobierno reclama refuerzo urgente",
-  "capturado": "2026-09-24",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "089ef6a51a04",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "FaxAju",
-  "titulo": "Setembro Amarelo acende alerta jurídico sobre saúde mental do servidor público",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQUE5R2JvNHJsdVF6MzFZVVFGYzJzOHA5b2JqYml0NFVqUGUxa2FsSF94QkRmVXJUMDdNQTFEV0ZOR0VZZmlEbThaUkRwUXppTXBfNlVnTW1uVXZrX21Pd0ppLUdBdzUwVTlXVVZYOEw3WVZsb05DNHN0YkExaWJ3Qlg5Y3lnTGFDOWhuVHFubm5HYUw4SFcyVWJYSWJzLXZsUEpfOGhMbUI?oc=5",
-  "clave": "acende alerta amarelo juridico publico servidor setembro",
-  "capturado": "2026-09-24",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "301cd75e565b",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "pbnews.com.br",
-  "titulo": "Leis de Camila Toscano reforçam cuidado com a saúde mental na Paraíba",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVWp4N21SdktmNFFpZ2dtaXYtMTJwNW5FWVR4WFNERmVpUURsbEZZQ1lJLW5TODRuTUJrOHo4d3ZDeU5IenI3RG9QbjJfOE11b3l0TU1OVW5hc1Y5dzdnbGZ0M3FmZk02Y2pkRzBsSEUyMUdLT2hoUWJIT0RFWHVPQm00SUhYTzV6RTR4YlFOUW1qeE9Qb2hUMWVMMWQyYmVpUnRzdEFCQnc?oc=5",
-  "clave": "camila cuidado leis paraiba reforcam toscano",
-  "capturado": "2026-09-25",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "30172a77e866",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura de Campina Grande",
-  "titulo": "Setembro Amarelo: Prefeitura promove encontro com profissionais da Atenção Básica para debater a rede de cuidado em saúde mental de Campina Grande",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNeFpGWE9EOUo3OXZvRmxqM0t2ekk2SEtWd0c0RnhrdnJuSXpkTHRBMEhrNEVWZmZ2Rk1TaW9tZUd2SUFGY0dmbE1kb3U5cmp1Rkt1eVJjWHpsMzVJLTZKNUU0Z1dsai14b01NLXRtNHd3NmpzRnBxY3JwSS04Mzc2QV9KRHJMVXpEcEYxMlRJQUxUcERNYjZCSUlvUS1EZjBQMzY4aV9WNVpfSEl4Y2t4Slowa2RBclpUZGFnNmVKZk5EVUFONFpRRUU4Wm44SGFrMlROcURCTXhTaWotVEdIZmM0YUpHdDRDSmxqSGpja2cyMmY0T0ZXMjlVbWJhaktBc05mS0FJZnd5UQ?oc=5",
-  "clave": "amarelo atencao basica campina cuidado debater encontro grande",
-  "capturado": "2026-11-03",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "58546f65bcda",
-  "fecha": "2026-09-23",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "BA",
-  "titulo": "Saúde mental se constrói no território e com garantia de direitos: Fórum Intermunicipal reúne profissionais de Juazeiro e Petrolina - Prefeitura Municipal de Juazeiro",
-  "resumen": "saude mental se constroi no territorio e com garantia de direitos: forum intermunicipal reune profissionais de juazeiro e petrolina prefeitura municipal de juazeiro - ba",
-  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWkpweWZmbUpyc0NFR1p1dnhMWmhNdjJJS2wyMGktOFkzQmgwa3RPcXdzLTUxTFM2T2ZDbi1tVkVod01uTmRVRkJMdzM0RTRYTVdtZTlNZlNJQk00NFY2eDRMVkZjTld0ZXBIZDJKd1NQR2lzMEpLSjNILUZTM25BaHA3WC14blBDejdraFc5OUFKTkM4WVZDVGlWUkt0dkpvLVBRU1UwdHNsSE1xSzRSb2JRSlBfNFAxS2FtZTVZNHBKcmdVWmhvQzA0c2VNX1IwX2pPT0QtR0NTSkN2SFp6TXZVdUhBQ3BmMmpTQVdsanptallK?oc=5",
-  "clave": "constroi direitos forum garantia intermunicipal juazeiro petrolina profissionais",
-  "capturado": "2026-11-20",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "e39669f8001a",
-  "fecha": "2026-09-23",
-  "carpeta": "01 ESPAÑA",
-  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "titulo": "La salud mental y el papel del farmacéutico, eje del primer Summit ‘Expertos en Salud’ de Cofares",
-  "resumen": "distribucion farmaceutica cristinaff@uni… encuentro la fundacion cofares ha celebrado su i summit ‘expertos en salud’ bajo el titulo salud mental y acompanamiento emocional desde la farmacia , en el marco del ‘dia mundial del farmaceutico 2026. eduardo pastor, presidente de cofares y su fundacion, ha reivindicado el papel indispensable del ecosistema de cofares en este ambito: “somos un pilar de c",
-  "url": "https://www.diariomedico.com/farmacia/distribucion/salud-mental-papel-farmaceutico-eje-primer-summit-expertos-salud-cofares.html",
-  "clave": "cofares expertos farmaceutico papel primer summit",
-  "capturado": "2026-09-24",
-  "puntos": -3,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": [
-   "dia mundial"
   ]
  }
 ]
