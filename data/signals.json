@@ -1,5 +1,45 @@
 [
  {
+  "id": "b53c33b66c43",
+  "fecha": "2026-12-24",
+  "carpeta": "03 BRASIL",
+  "feed": "Medicina S/A",
+  "medio": "Medicina S/A",
+  "titulo": "Câmara aprova medidas de prevenção à depressão e ao suicídio em autistas",
+  "resumen": "a camara dos deputados aprovou projeto de lei que inclui a prevencao da depressao, da automutilacao e do suicidio entre as diretrizes da politica nacional de protecao dos direitos da pessoa com transtorno do espectro autista (tea). o projeto segue para votacao no senado. de autoria do deputado aureo ribeiro (solidariedade-rj), o projeto de lei […] the post camara aprova medidas de prevencao a depr",
+  "url": "https://medicinasa.com.br/depressao-suicidio-tea/",
+  "clave": "aprova autistas camara depressao medidas prevencao suicidio",
+  "capturado": "2026-12-24",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "depres",
+   "suicid",
+   "autis"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "dbb753717f7b",
+  "fecha": "2026-12-24",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Clarin.com",
+  "titulo": "Una oficina de la ONU cuestionó la ley de salud mental que tiene media sanción: los puntos que más critica",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmtEU3lKWmtpMGdHX29GYmw2SHRDVnJQQThlalhkTDZPekVLUVY3R25hbTVPQmlnM0tFUktaMDU3ektEZ2xvdVdWOWs5SkZOWHYwVVlDWkxCRWZMd2M2X2hlRDdzLVlzemhHZmZnekUzWVJrZ3ItYzJWcDBrOFR3Z2JJSlp1YTRwVHNDcEI3MWNRdUxEdGo1SG9IVFRKSHpOMDJlZWliYjRTWjN4QXY3YVNadFZIRmRp?oc=5",
+  "clave": "critica cuestiono media oficina puntos sancion tiene",
+  "capturado": "2026-12-24",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "c6ef6834f2d5",
   "fecha": "2026-12-23",
   "carpeta": "05 GOOGLE NEWS",
@@ -36,6 +76,44 @@
    "saude mental",
    "nr-1",
    "riscos psicossociais"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "59a49e5f38c7",
+  "fecha": "2026-12-23",
+  "carpeta": "01 ESPAÑA",
+  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "titulo": "La FDA autoriza un ensayo con dióxido de cloro en cáncer y da alas a las pseudoterapias",
+  "resumen": "oncologia naiarabrocal polemica el dioxido de cloro, un potente agente oxidante utilizado como desinfectante y blanqueante y al que durante anos se han atribuido propiedades terapeuticas sin aval cientifico, se va a investigar como posible tratamiento para el cancer. la compania sunglow innovations ha anunciado que la agencia reguladora estadounidense fda ha dado luz verde a un ensayo clinico de f",
+  "url": "https://www.diariomedico.com/medicina/oncologia/fda-autoriza-ensayo-dioxido-cloro-cancer-da-alas-pseudoterapias.html",
+  "clave": "alas autoriza cancer cloro dioxido ensayo pseudoterapias",
+  "capturado": "2026-12-24",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "research",
+  "topic": [
+   "terapeut"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "afdcc490a0ab",
+  "fecha": "2026-12-23",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "www.gov.br",
+  "titulo": "Em parceria com o MDHC, Fiocruz realiza oficina sobre saúde mental e bucal para pessoas LGBTQIA+",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONFlvLThkT3hucjdCYVRIc0tQcFQ3ZmpPb0tBak9PUmk1R1BpSlVKNVpMSzQxakQ0MVlieGtiWjY1Y0lTVE9pSUlPWXVHNURTd1FUZnp6cWFIc3Qyb2JoRVY5M1R2Wmo5eXlSaVZ2VWxpMlJYemw3bmNJLUxpeUhhZ041NkVYOEtlV1BuaFdod1U4Xzh3T01OenVTaU5wd283ZTZzUUl2TnNpTUJSWmtaZDFzV09wY2lsZGhmV3MxaVpXUlFZY0F2VXNtZld0RUtJWjE5d1dKTFAxVGRZWWpQQXV0U2dySERDUXo0?oc=5",
+  "clave": "bucal fiocruz lgbtqia mdhc oficina parceria pessoas realiza",
+  "capturado": "2026-12-24",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "partnership",
+  "topic": [
+   "saude mental"
   ],
   "ruido": []
  },
@@ -95,6 +173,25 @@
   "categoria_auto": "otro",
   "topic": [
    "ansiedad"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "3510bb912736",
+  "fecha": "2026-12-23",
+  "carpeta": "01 ESPAÑA",
+  "feed": "infosalus.com",
+  "medio": "infosalus.com",
+  "titulo": "Cómo responder a las preguntas incómodas en Navidad sobre pareja, hijos y trabajo sin generar conflictos",
+  "resumen": "las preguntas sobre la situacion sentimental, los planes de maternidad o paternidad y la trayectoria laboral pueden generar malestar y preocupacion anticipatoria ante las reuniones familiares de navidad, especialmente cuando abordan aspectos sensibles de la vida privada, senala la psicologa maria calle.",
+  "url": "https://www.infosalus.com/salud-investigacion/noticia-responder-preguntas-incomodas-navidad-pareja-hijos-trabajo-generar-conflictos-20261223143549.html",
+  "clave": "conflictos generar hijos incomodas navidad pareja preguntas responder",
+  "capturado": "2026-12-24",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "psicolog"
   ],
   "ruido": []
  },
@@ -4265,6 +4362,27 @@
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWjEyelp2SnZVbWU2SjRZbi1hUHBmVng3V0ItUVBlV19HSkd4bEl0OTREa01uQm5kZ0d0UmRiV3ZpaFZ2VlVjekZqWVFxWU1kbnY1VVlYMUtYSnFvNW5qOWpvYjFkTmJCcTB6WkkzOGlMV0k5SURTMk9hbjhyS1hoRXpIazJmOXlROHNzSDRmTXVsRXZWdFVhXw?oc=5",
   "clave": "abrahao branco campanha dedicada janeiro leonardo",
   "capturado": "2026-12-11",
+  "puntos": -3,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": [
+   "campanha"
+  ]
+ },
+ {
+  "id": "a45113778d03",
+  "fecha": "2026-12-10",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Portal da Assembleia Legislativa de Minas Gerais",
+  "titulo": "Leonardo Abrahão e a campanha “Janeiro Branco” dedicada à saúde mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BWlhfaGNXeXFoVllqZUs1NmRBV3E4NDJ1SGNITGI5X0NrWUdkUnpJN0JfcXFIZWxLb2ZiZzVuS0NfRENqdU9NVTIxVHRuMDRLTENzRkhjVDJ4UmQ1b1R2U2l6R3V0VWhKam9MbWQ0RG5YbWtWcXBfMWlxakdCQQ?oc=5",
+  "clave": "abrahao branco campanha dedicada janeiro leonardo",
+  "capturado": "2026-12-24",
   "puntos": -3,
   "prioridad": "C",
   "categoria_auto": "otro",
@@ -37681,415 +37799,6 @@
   ],
   "ruido": [
    "seminario"
-  ]
- },
- {
-  "id": "8049144557ed",
-  "fecha": "2026-09-24",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "jota.info",
-  "titulo": "NR-1: Mendonça prorroga por 90 dias suspensão de multas por descumprir regras de saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYkJDaWI5WS05T1ozYXRMeDBBNnQ5VnNLcjFwamxka2ZqcDdjSGsxajVHSXBZMndjbjZIY21PZUxGLTJNV09rY2RhMU1YaDk0MmFSMjlHdkhsRk5jZXFPa0FTNDVWTUpUQjh3bkJvdnFZVjYzT05zR2ZrOGJkU3JLMUQ3a3Q3ZU1DMUZBR05fMWdlT3RuRFpJSXhtLV9xb1lsY1lnUTdvcm83Rm1ZbDZrMXh3XzA1Smt0eVJMQTJQbkY?oc=5",
-  "clave": "descumprir dias mendonca multas prorroga regras suspensao",
-  "capturado": "2026-09-25",
-  "puntos": 9,
-  "prioridad": "A",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental",
-   "nr-1"
-  ],
-  "ruido": []
- },
- {
-  "id": "33e4dd3b4b17",
-  "fecha": "2026-09-24",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Fenati",
-  "titulo": "NR-1: fim da suspensão de multas reforça regras sobre saúde mental no trabalho",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DREppcTVLN0tGTTlrMzJqSTBlVjJKUmctRHRsT2JrMzVvZGNsZGVtQVdiS0pPOE1tZWd3cFZiR011YWFnekxFUXo1RlRWQ2xEVHBWYmhUQUVsT29hY2Q3dVA3UUc1Q1laYnBFZlo1WUhPNmVncjhjZ1N2NFNJUQ?oc=5",
-  "clave": "multas reforca regras suspensao trabalho",
-  "capturado": "2026-09-25",
-  "puntos": 9,
-  "prioridad": "A",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental",
-   "nr-1"
-  ],
-  "ruido": []
- },
- {
-  "id": "6561660fc765",
-  "fecha": "2026-09-24",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "O GLOBO",
-  "titulo": "Mendonça prorroga por mais 90 dias suspensão de multas a empresas que descumprirem NR-1",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQUsyQVowVDNmbXYwRU4xVWtKWmZJcHpXMmhfOXY0S0wybmxZdnItMWJpMnZ3Ukd1U1gzTjZxVHBjQ1B5Y3BqWk8zbElTZExxZUtiRURRNDlSaFdIRDdNOWg2eV91ck9vd3lNTVRQT0lOYUZ6ckhGWTFVTVd0YnFVWk50MW5QSjUxTDFvTG9QMUpsal9iNG5XRVh5RlhkYXlSVDY3anhVZXExNXdBYnhXMGU0S21aV0RfT1g1WFRlT0RrWngzMWVGM1Nhc0stVzBXbWZJTG55N3FlTlJJR2pz0gHuAUFVX3lxTFBZZzllVzFVSW44RHdabzBCLVNiNTc5NnlIMG5tZlpDWHpZYS1GY0tDdVAxMjFWQjlxb1VRLWs3cUdmYXNocTRwQUtJVHNWWTlWNEs1YlZDYTVITWRXZTkwcFU1aVg3M1N3YjZWV2VMNEQyMHpLU3pvM3lLQzdGWHlNdXJUc2dtdmdQX25xN1MtdnFSQXRTZkp6QUxSQklRY245WXNqWkl3a2E5S3pMa1dwN3NfZzN5aUhtSFlRSnRxTTBXQW5iNHFFblVxVEctUEJmWDFTTzV4QnNDeVJYV2l2N1dyQVBsSDA1SHFRZFE?oc=5",
-  "clave": "descumprirem dias empresas mais mendonca multas prorroga suspensao",
-  "capturado": "2026-09-26",
-  "puntos": 9,
-  "prioridad": "A",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "nr-1"
-  ],
-  "ruido": []
- },
- {
-  "id": "406cc8a7fa69",
-  "fecha": "2026-09-24",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Portal Contabeis",
-  "titulo": "NR-1: empresas voltam a ter risco de multas",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNGM2VVRxM3lsRHl4eS1pZVNXV2FFeEk0Z0VHVXF5NVNPWlIxM2RBWXZ3Y1RuSTB1VHluVWpLWFBQbnNEVkIwdncxWmpLWnR1ZnBYQ2JwQ2JzcVdGN0F6ZGt0VkdybnpjSXZMdHNqbVRBRFg0ZlhtOVBWN3lsSmNrOGN1YWJ1ejJjaU04UlQ3cUQ?oc=5",
-  "clave": "empresas multas risco voltam",
-  "capturado": "2026-09-26",
-  "puntos": 9,
-  "prioridad": "A",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "nr-1"
-  ],
-  "ruido": []
- },
- {
-  "id": "554a6a4df97e",
-  "fecha": "2026-09-24",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "SITEPD",
-  "titulo": "NR-1: fim da suspensão de multas reforça regras sobre saúde mental no trabalho",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMTFrNlRNUXkybGVPVmZEaXh0UUdnVy1NQWFFUGl6WHRwWWZEU3FrVHh5QzY4Rzd2WV9IUTRNeVRNM0YzVEttd0JJRktLMTAtUWVwYzFvT2FabS1RNmdaOEZFS2gydHdjWjhlenN5ODBRSUxKdm40bmNKb0MzMmx0WW13QkFNWm9zWlFfRGtBZG1VdVF4b3NYQzYxazRYYnptTFNibWEzc09rZjN0UkhFQQ?oc=5",
-  "clave": "multas reforca regras suspensao trabalho",
-  "capturado": "2026-09-28",
-  "puntos": 9,
-  "prioridad": "A",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental",
-   "nr-1"
-  ],
-  "ruido": []
- },
- {
-  "id": "04a1f8543e78",
-  "fecha": "2026-09-24",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "CNN Brasil",
-  "titulo": "Empresas podem ser multadas se descumprirem regras voltadas à saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRUZTMGxjU28xTTRhT0NTVGd4eURhZFZiaDA2amxnVnNoUHZIUmJORlo2SmgzVGQ3Nl9yVjhmX3VVN0lXdy1aNU5vSm9xSk5TMlBvZC1GLW5sd2tUbGVyaWdjRFY0RG90QndlTmxKYlpJenJQTzFVNmc1elhjUF9ad1o0ZU5oSGpKVnBPNWJYTERtTWFvUVhESVJEd3FvVjdCV1FZb1hReFZsZ3dXR3h3?oc=5",
-  "clave": "descumprirem empresas multadas podem regras voltadas",
-  "capturado": "2026-09-25",
-  "puntos": 7,
-  "prioridad": "A",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "3f9a95651b09",
-  "fecha": "2026-09-24",
-  "carpeta": "02 LATAM",
-  "feed": "Saludiario",
-  "medio": "Saludiario",
-  "titulo": "MentalHealthBench: así funciona el nuevo examen de OpenAI para evaluar cómo responde la IA a problemas de salud mental",
-  "resumen": "mentalhealthbench es una herramienta que permite medir el comportamiento de diferentes sistemas de ia y sus respuestas sobre salud mental.",
-  "url": "https://www.saludiario.com/mentalhealthbench-asi-funciona-el-nuevo-examen-de-openai-para-evaluar-como-responde-la-ia-a-problemas-de-salud-mental/",
-  "clave": "evaluar examen funciona mentalhealthbench nuevo openai problemas responde",
-  "capturado": "2026-09-25",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "producto",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "919335036077",
-  "fecha": "2026-09-24",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "CSB Central dos Sindicatos Brasileiros",
-  "titulo": "NR-1: empresas podem voltar a ser punidas por descumprir regras de saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUVU1aF9QYk5jZ1U2SEhRdndaVDl2czlRY1hIN3lGcnZnYUEzcXdXSEdkdGFiZWhVa19jdGVva2ZJUU1PYUhGQnJWZElvXzZpSjFjZWJJV21KRFRDQ243MDQ5cFlqanh3X1UwcVhpMnViY2hKb0N5RUxEUk1YMTJXT0R3?oc=5",
-  "clave": "descumprir empresas podem punidas regras voltar",
-  "capturado": "2026-09-25",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "saude mental",
-   "nr-1"
-  ],
-  "ruido": []
- },
- {
-  "id": "8e01bcddf1c4",
-  "fecha": "2026-09-24",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "El impacto psicológico tras un desahucio como el de Maricarmen: \"Perder su casa es perder su biografía\"",
-  "resumen": "afrontar una situacion como la vivida este miercoles en madrid arrastra a estas personas a un 'duelo' profundo y a la perdida del control total sobre sus vidas y ademas: el gobierno destina 45 millones para crear vivienda para estudiantes de medicina y enfermeria",
-  "url": "https://www.redaccionmedica.com/politica/servicios-sociales/20260924/el-impacto-psicologico-tras-un-desahucio-como-el-de-maricarmen-perder-su-casa-es-perder-biografia/353779_0.html",
-  "clave": "biografia casa desahucio impacto maricarmen perder psicologico tras",
-  "capturado": "2026-09-25",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "4e7a0ae8b789",
-  "fecha": "2026-09-24",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Esquiu",
-  "titulo": "Salud y el Senado avanzan en una Ley de Salud Mental provincial",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM2YwVF81OU42MDhWd2VSTHowNWRNM29UWThqRnhQeVppakM4akFtRHBEM0Q5Z3IyUlhjTTBuUEV1MFBuekNZTVZiekJlbXFNVGEzWHU0Y2swUVBYNUk5aTBmOEhueFB6RVlpZS05YUVCMGhsRlYza0R4WkZJWUcyb3ZVam0tQUo4NWNnb01yNEwzaDBLVElKU1J5dTJMZWJ3RDlQNFZWREdWamRqTExUSFVMbmN4UWFtVnJV?oc=5",
-  "clave": "avanzan provincial senado",
-  "capturado": "2026-09-25",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "4621ed359e65",
-  "fecha": "2026-09-24",
-  "carpeta": "01 ESPAÑA",
-  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "titulo": "Futuro de la retinopatía diabética: terapias más allá de las inyecciones intravítreas",
-  "resumen": "oftalmologia mariasanchezmonge investigacion la retinopatia diabetica afecta aproximadamente al 25-30% de los pacientes con diabetes y sigue siendo una de las principales causas de perdida de vision prevenible en adultos. las opciones terapeuticas actuales se resumen en inyecciones intravitreas de medicamentos que neutralizan el factor de crecimiento endotelial vascular (vegf) , como ranibizumab, ",
-  "url": "https://www.diariomedico.com/medicina/oftalmologia/futuro-retinopatia-diabetica-terapias-mas-alla-inyecciones-intravitreas.html",
-  "clave": "alla diabetica futuro intravitreas inyecciones retinopatia terapias",
-  "capturado": "2026-09-25",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "research",
-  "topic": [
-   "terapeut"
-  ],
-  "ruido": []
- },
- {
-  "id": "0b63fe389cbd",
-  "fecha": "2026-09-24",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Diario Palentino",
-  "titulo": "El 34% de los españoles padece algún problema de salud mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObUo3anJ6T3BHSW1mbnFfSlBPMHlSZ2F5enlRTWZxWHFRb0VmdnlmR2tqWnRrYmhZMXR5eTZDLXNXaUlZNUJ2bG5mWl8xdEVCOGk0ZlNYX0FLXzYzbTVvYmJ2NmlwbjYzWXhHekYxQktzc0pWRFVnUjhyekJzZzZKWG82WUJVbHpseGZEX25IMVdkdlNZNUhrakFsVUYwc2tLeVVMTVpwcExnQ25ncWQ2dl9SMU4yWVdaTXRtUEJLaHYyU1BGNVhfRE0yTHVDVl82dHptVkpOcmFiNkE?oc=5",
-  "clave": "algun espanoles padece problema",
-  "capturado": "2026-09-25",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "ffc3c1d4d64b",
-  "fecha": "2026-09-24",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR deals",
-  "medio": "diariodosacores.pt",
-  "titulo": "Maria João Carreiro anuncia programa “Ment(ON)” com vales de 400 euros para investimento em saúde mental e resiliência emocional dos jovens",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOLTBPa0lHdnV4Y0xqRVZHNlF5czBiUVlJcVhaNmh0T0hVd2h2eDZ3ZWFNYnNqeFVPbjZCZjMtSzRCRVRjN2hfZmgyeTZGbGkxdzFsc2NTTVdPdVh5RzhHMTZFNUZ1aklPcmRqaF8zYWwxcEtmdlhfa1NSckJsUjZ2SjdLWHFiVTQtX3FQbkVidFlxc3VwMHkwSEtuZG1mU2N4X29rX19uVWJleWpwbWlBY3MzV1VrVmVOWG40aWU3ZEw0aS1GS01OWU5CZE4tS1lrbXNhTjRrLXh2MzRtM0tRMWtRSEktQy1iaGVRcnVUdVgxaFFJWkRXSmtWNHZUZGJtalF4ag?oc=5",
-  "clave": "anuncia carreiro emocional euros investimento joao jovens maria",
-  "capturado": "2026-09-25",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "8f858d054c71",
-  "fecha": "2026-09-24",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "Nuevo arsenal terapéutico y rol transversal del internista en la reunión SEMI de enfermedades autoinmunes sistémicas",
-  "resumen": "esta xix edicion pondra el foco en avances cosechados en campos como el lupus o la enfermedad de sjögren y analizara el impacto del primer farmaco para la patologia relacionada con la igg4-rd",
-  "url": "https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20260924/nuevo-arsenal-terapeutico-rol-transversal-del-internista-en-la-reunion-semi-de-enfermedades-autoinmunes-sistemicas/353546_0.html",
-  "clave": "arsenal autoinmunes enfermedades internista nuevo reunion semi sistemicas",
-  "capturado": "2026-09-24",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "terapeut"
-  ],
-  "ruido": []
- },
- {
-  "id": "4bc9b2d3fc40",
-  "fecha": "2026-09-24",
-  "carpeta": "04 GLOBAL (solo con ángulo local)",
-  "feed": "Fierce Healthcare",
-  "medio": "Fierce Healthcare",
-  "titulo": "<a href=\"https://www.fiercehealthcare.com/digital-health/pelago-expands-sud-care-mental-health-behavioral-addictions-employers\" hreflang=\"en\">AI-enabled Pelago expands from SUD care to mental health, behavioral addictions</a>",
-  "resumen": "the new pelago behavioral health platform means co-occurring conditions can be assessed and treated in a single plan. behavioral addiction programming includes gambling, gaming and binge eating",
-  "url": "https://www.fiercehealthcare.com/digital-health/pelago-expands-sud-care-mental-health-behavioral-addictions-employers",
-  "clave": "addictions behavioral care enabled expands from pelago",
-  "capturado": "2026-09-24",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "mental health",
-   "behavioral health",
-   "addiction"
-  ],
-  "ruido": []
- },
- {
-  "id": "607d6eb2d800",
-  "fecha": "2026-09-24",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "paraibanoticia.net.br",
-  "titulo": "Setembro Amarelo: Leis da deputada Camila Toscano reforçam cuidado com a saúde mental na Paraíba",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa1dUVUlUZWtNb0FfOENUMGVhanpZdW1SY21yTHY0V0NjQi05TEl5ckVfOG9LSi1tRmdqVk9FLWtYamlLN1FudkZ2RjFxbno2NzFnSGxhR3ZXS0lUaTBBQkNZU1U0YXlWMF96eUR6OVRXNWo5aGxTRFZDeXdrT0tyUVBMQVVkYVBEX2YxSnpHV1RwQnM4Y0M0TEk0OGduM0MxcFIyNDliMl9KaWRyYWpQV1JVZFZGS3k0emNUaUtiTzFsY2puVkRZRFJB?oc=5",
-  "clave": "amarelo camila cuidado deputada leis paraiba reforcam setembro",
-  "capturado": "2026-09-24",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "d8f9c4cf2fef",
-  "fecha": "2026-09-24",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR deals",
-  "medio": "Eufemea",
-  "titulo": "Startup alagoana leva tecnologia de saúde mental ao palco de um dos maiores eventos de inovação da Ásia",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTTI5eXVoREJUb0ttU2h4akRoa2Nibk9sbWhjQnNTM01hYld1TjhPT1BjSGpBeTZZNFZmQjVzQ1NYM2tXZlkyOFR5YlV2aUxid19BcEI1bk1lUmpzNnVvekl6QlE4aDZOWUpEampXMnZYWlNpYWJlTEtGTDVyY2Y5Nk80dnFvOGhULVB6cnRndGhFdUlJTURUam54ek5lN2JOSW9RZkM2bUdYNTVQcms1RkRzN2pYclpMZngxc2VyNDNEaWUwVVQ3NXFkejZPX2RwWWc?oc=5",
-  "clave": "alagoana asia eventos inovacao leva maiores palco startup",
-  "capturado": "2026-09-25",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "producto",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": [
-   "evento"
-  ]
- },
- {
-  "id": "971e00b4428c",
-  "fecha": "2026-09-24",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "jornaldebarueri.com.br",
-  "titulo": "Setembro Amarelo reforça debate sobre saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbFdGMVFxUFhfT3JRbHVqN3ZZSjBBaFlnaFRzQ0NHTUc5QmhBaXVtQzU1MEJScjRMWG1vMDZvVWV2N04yamZfZl9ReUFSUTk4S096UlNpalFmajFSc3ExenJFN0ZQaVJ5TEZ4ZnUzbHk0b1JwU2lzUmktVWZEMWI4c1BXNFdOVDdxT0hFdVVEVndZVHE4?oc=5",
-  "clave": "amarelo debate reforca setembro",
-  "capturado": "2026-09-25",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "e7b3ab1dff34",
-  "fecha": "2026-09-24",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Confederación Sindical de Comisiones Obreras",
-  "titulo": "CCOO denuncia la fuga de profesionales por la mala gestión de la Salud Mental en el Departamento de Salud Manises",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOUVpmRGNSbmRmcmVScVdwbGY2Z2dRZ2djMVhMSVZ0MHN1SmVkLWVCYWtDMmtaa0dYUjhhdkU0aEdHc2dsa2RqaS1BNmVDSXZGSmR2bVJ4OVF1WWdBc2phU2gxVUNtb3dKNmdjVGpYcU83UTRmcHk5YUh6cVRKRGJOWU1TNC1vU2VycVpwOVRCVU83bUVwQ201eFNmZ25MNy1iWkNPX1RXSThHZ0hCRjNQU1ZLeWVEekY0WlV1V2VRa1dzXzhSUENjQk5MSkZvT3EwdlJSc1huaWVvQ2lOR1dvSWNBZGtDdjUwSVRzN2lyQlJHSVlUSU9CNHhaNkxXRXRsWG5YN2RuQ1pORjROU2JJSkhnclpXUUhZSXd4aXRR?oc=5",
-  "clave": "ccoo denuncia departamento fuga gestion mala manises profesionales",
-  "capturado": "2026-10-07",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "6c203f7f4c39",
-  "fecha": "2026-09-24",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR ANVISA (sustituye al feed de gov.br, que rechaza conexiones)",
-  "medio": "Prefeitura de Blumenau",
-  "titulo": "CAPS de Blumenau leva oficina de bordado e auriculoterapia ao shopping",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NWnM2NlVTVXZtTklrZ2hQbXdpVndSYllqUFFNOWZfWmlxMmdEQm1wTnJkZ2xrQ1NDWVdaUkNXQzNoNWZqOUFlT0dZLXp3RzlZcGhkUlZQYktnLUM0YWdvcWd3?oc=5",
-  "clave": "auriculoterapia blumenau bordado caps leva oficina shopping",
-  "capturado": "2026-10-18",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "caps "
-  ],
-  "ruido": []
- },
- {
-  "id": "18205547cedc",
-  "fecha": "2026-09-24",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura de São Pedro da Aldeia",
-  "titulo": "CRAS Alecrim promove roda de conversas sobre saúde mental no Setembro Amarelo",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR0R0NlYzWHBMVnNTWTV4cVA2RFp3Q1R6Y21UbU0zM3BpSGp1YkZoZS01ZGI1REJFTUtJaUhWek9PVk9TT2dPalBoaF93aWxfeUl0XzVIOXJpZFZTWXBYNThKS1FZYjV1eUU1S2VjQVM5MDl1bWpBTzA0czI0aEhFT19IclRCb2wyOUg2MjVWRU5yLWpqb25odTFqaXFKYWxFMmdVYQ?oc=5",
-  "clave": "alecrim amarelo conversas cras promove roda setembro",
-  "capturado": "2026-10-28",
-  "puntos": -3,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": [
-   "roda de conversa"
   ]
  }
 ]
