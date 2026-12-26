@@ -1,5 +1,119 @@
 [
  {
+  "id": "fa8df60118bf",
+  "fecha": "2026-12-26",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "NewsDigitales",
+  "titulo": "Ley de Salud Mental: los 6 cambios más polémicos que expertas de la ONU piden frenar",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY2tGTGlZS1NzN1l3cW1KUDNmNGpsdDYyRDVibkx4R0Qtd28xV3FzVGZ3X1hWdTlRT1NhWVFwaUZfRUJMTXZ4blh4bUlEa3NNVmxYRUlPbzFtTVV6SFMzTUItcVYyT24xRUNIbXd3YTFjM1BLcmdNWG5yUnFwQXZ2NUlPNTRhWkZlZzZZanNQYWZ1MHp4RHEwaTV5Vk5kM0lUZkt6cEYyRmMyYnFJY1g1YmhhOHhVR0JFYm9DemZGSmJtM0NlNHVHbmpn?oc=5",
+  "clave": "cambios expertas frenar piden polemicos",
+  "capturado": "2026-12-26",
+  "puntos": 6,
+  "prioridad": "A",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "e3079ce58145",
+  "fecha": "2026-12-26",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "El Tiempo",
+  "titulo": "Las 10 leyes aprobadas por el Congreso en 2026 que lo impactan directamente: reforma tributaria, vapeadores, salud mental y otras medidas",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOaWg2NkdaOWczTnFaNGoxdU1tVVc4Y0dLaF9hUGlvYndvZjBDb2dfb2pRNmg2Y1ZWOUxFRzd5TlBfRjlJbHN4TG1NTF9FZ3lwdFJaVFQ4bzJnNmdtbWdjVlJHclItYm5VME5qYTV0QVhtVzZrVVU3blBsLVBoY0RHYy02WWdjQnVCUUEyZllEQkZRcl9WNERxTHY4NDktNUpoOE41UTktWVlIODJKa183amJQVm5EbEVqUmxVenRKV25nLUJaOFJmQnlQNjgwS1pIZjRLcDRtMUlHTWhmRDZZUGhKWkZvUnpZemtNZGVodWRXeWExQzBoODlXdjZfZnN5QkN5dFNzengzMWtqcjJwaUVBa9IBmAJBVV95cUxQZF9FLUQtSlQ2MjRmNWQwSC13UmJvUTAwVDZRZi1NdTdyQnk1VjFBbzZ0bnNBUjVQSWRkZWgxN0xWSGVBYmVXQVpEX05Ob1pNMl9xUDB5VFZxSEh3ZC1MOFV0eF8yTi1tck4zZ21ZY0ZUN1cwVjEyeEsxLVZiY29LOFYtZ3J3d3dnbUFBLWYzeTF1TW1qMThCRlBWUERLYmVNdkN6QVNQTzFNci1XdGxLR1FhZWxQN2FldHd4ai13SHpIUGhsVmpwMVNSX1ZNUlAxbHYxY2FxTlNtQllPQk82VjQ2dWl2ellMZWQzNGxXMVJHekxzS0l5RlFoMldXR2NjSWU3WWxwTnBDRHdSeWZWY2xySmhvOV85?oc=5",
+  "clave": "2026 aprobadas congreso directamente impactan leyes medidas otras",
+  "capturado": "2026-12-26",
+  "puntos": 6,
+  "prioridad": "A",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "e32af98f31b6",
+  "fecha": "2026-12-26",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "Sanidad anuncia 3 meses de desabastecimiento para este medicamento usado en hipertensión",
+  "resumen": "las autoridades sanitarias preven que las tensiones en la cadena de distribucion se prolonguen al menos durante los proximos tres meses. sanidad aclara que existen alternativas terapeuticas autorizadas y disponibles en farmacias mientras se resuelve el desabastecimiento. y ademas: sanidad anuncia mas de 5 semanas de desabastecimiento para un tratamiento comun de la hipertension",
+  "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261226/sanidad-anuncia-meses-de-desabastecimiento-para-este-medicamento-usado-en-hipertension/369232_0.html",
+  "clave": "anuncia desabastecimiento este hipertension medicamento meses sanidad usado",
+  "capturado": "2026-12-26",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "terapeut"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "4db5812916d0",
+  "fecha": "2026-12-26",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "Anjara, la técnica de emergencias que estudia Medicina con 42 años: \"Me quiero jubilar en Urgencias\"",
+  "resumen": "psicologa de formacion y cansada de la precariedad y el techo profesional de las emergencias sanitarias, anjara izquierdo compagina turnos de 24 horas con la carrera para seguir salvando vidas pero, esta vez, con bata blanca y fonendo \"hay servicios de los que siempre decimos: 'yo morire y no olvidare a este paciente, o no olvidare este dia\", afirma y ademas: maria, la tecnica sanitaria con tres t",
+  "url": "https://www.redaccionmedica.com/formacion/estudiantes/20261226/anjara-la-tecnica-de-emergencias-que-estudia-medicina-con-anos-me-quiero-jubilar-en-urgencias/368836_0.html",
+  "clave": "anjara anos emergencias estudia jubilar medicina quiero tecnica",
+  "capturado": "2026-12-26",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "84d89543f96d",
+  "fecha": "2026-12-26",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "AraInfo",
+  "titulo": "CHA cuestiona las derivaciones de pacientes a la sanidad privada y reclama refuerzos urgentes en salud mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMGhuSjFOekFpeEwzczNrMzdjYTE0Q1VMUV9oNXZQZkM4dnFSNHdmcFZQZWF4Rk9DNWpyOGY0cGdXbjQ5RjF5Vk5tZnhZZy1jQi1iY21xSUlJczlPRXdsTjRqLU5xZGFkU3FDT29QaEl5Tl9aZm5GR3BTNmNKNXY5TTNESnd3QXVFeS1nZ1ZyMWlIWlJQVDRRZG9DVkdqZEs1djVObnA3ZXl2NU1iZThhTkx5RjVab3lxdkxiREpKYXN0YzJmbDlqZldn?oc=5",
+  "clave": "cuestiona derivaciones pacientes privada reclama refuerzos sanidad urgentes",
+  "capturado": "2026-12-26",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "3d8e415cf779",
+  "fecha": "2026-12-26",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "The Objective",
+  "titulo": "La salud mental: los responsables y la irresponsabilidad",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcGwwSkhRVHExRGQtcFJCWUpsNEFpS2VvYnJuUWtUNWhjT1E5bHdoOGwwYTZRMTRrLVZiczU2clE3UWhieG5zZ0tMekQ2VlNkRW4wekxWR1pzSE1wVW1OUG5ZOWM2REltc2tyLVNsdFlGQmtPV1AxNmdkTWxoMWJOU3I2RHZxaTJpNDZGWVROd3ZNa3JPZmJLbElIQ1daMHPSAaQBQVVfeXFMTmdISk9NamtJSERfWXBQaVBDOVAwak5qaHJJWmVMb0t6MmUwNVJzMHZPb1lFS2hMSWtlOGdwdTBwS2hnTkVMaGt2YXY5cTFlRExOdUQ2bmU2b3JXQklnNzRqM0M0SWR3UXdlMFdzVWJDZ3Z0eUhTcGpHTWFuU1JvdUx4QUZjaXdlTzZoVF9TTmhhT0M4MHlfT0d5QXNoT042cGhLV2w?oc=5",
+  "clave": "irresponsabilidad responsables",
+  "capturado": "2026-12-26",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "3554f6a5f089",
   "fecha": "2026-12-25",
   "carpeta": "01 ESPAÑA",
@@ -15,6 +129,25 @@
   "categoria_auto": "research",
   "topic": [
    "psiquiatr"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "74f10d540eda",
+  "fecha": "2026-12-25",
+  "carpeta": "01 ESPAÑA",
+  "feed": "https://www.consalud.es/rss",
+  "medio": "https://www.consalud.es/rss",
+  "titulo": "pacientes | Los adolescentes que más consumen alcohol y cannabis tienen mayor riesgo de sufrir depresión",
+  "resumen": "pacientes: los adolescentes que mas consumen alcohol y cannabis tienen mayor riesgo de sufrir depresion",
+  "url": "https://www.consalud.es/pacientes/los-adolescentes-que-mas-consumen-alcohol-y-cannabis-tienen-mayor-riesgo-de-sufrir-depresion.html",
+  "clave": "adolescentes alcohol cannabis consumen depresion mayor pacientes riesgo",
+  "capturado": "2026-12-26",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "depres"
   ],
   "ruido": []
  },
@@ -39,6 +172,25 @@
    "consejos",
    "claves para"
   ]
+ },
+ {
+  "id": "713fd239084a",
+  "fecha": "2026-12-24",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Avi-Go",
+  "titulo": "Lei de reforma da saúde mental na aviação é sancionada e dá 18 meses à FAA para revisar as regras médicas",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Va25RUUFhbkdBNXU1VEVuR2kwQUN0M0hHWTlpUGhtdEdQemhJc25USHdoTC1TNU5kTmxDR1pCREpJS0t5SXJpcTd1ZXV2WlhOR01DOGR3N2s2SEdacDdRYS05bUNidE1GaWlGekZWQXdYVmd0Um5RZGJIVHVDUQ?oc=5",
+  "clave": "aviacao medicas meses reforma regras revisar sancionada",
+  "capturado": "2026-12-26",
+  "puntos": 6,
+  "prioridad": "A",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
  },
  {
   "id": "b53c33b66c43",
@@ -98,6 +250,27 @@
    "suicid"
   ],
   "ruido": []
+ },
+ {
+  "id": "d28c84fb5ec1",
+  "fecha": "2026-12-24",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR ANVISA (sustituye al feed de gov.br, que rechaza conexiones)",
+  "medio": "GZH",
+  "titulo": "Saúde mental no fim de ano: como reconhecer sinais de alerta e buscar ajuda neste período",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVzU1NUpXOHBrLVRwdWZVVGQwdG1vVjllbWRPcWo5ZkdIVi1OLXViam1pY1lCS1p6bWFabUFURUhfVTBGYTVCQnlVdWYxbDF3NTV3NTg4b1AySnVHQWxEa0RpUGVTSkNxbjNRakV3bDlVbFQwY2l1N1EtOEtHN1Rldk5lOUxRekp4LWJxYURMSHJoR296NkNFOU4wMHBFTlVlYVZBdHQ0dVQtay1tUXE0TEdfdm9vaHAzdmZmWU4xQjhPT0lOeWJOZGRsRllyUnk2VVpCVjZ0OHMwZU10S215eC1MM0huWUdWd1FnaTVRWWZPV2tQZ0xWb3BjVTFWRVAyQ3BZ?oc=5",
+  "clave": "ajuda alerta buscar neste periodo reconhecer sinais",
+  "capturado": "2026-12-26",
+  "puntos": -3,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": [
+   "sinais de"
+  ]
  },
  {
   "id": "c6ef6834f2d5",
@@ -1254,6 +1427,25 @@
   "categoria_auto": "research",
   "topic": [
    "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "66270e99efb2",
+  "fecha": "2026-12-18",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Contadores.cnt.br",
+  "titulo": "Mendonça prorroga suspensão de multas por descumprimento de norma sobre saúde mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSDNsX0VSUUZud19DMTFGQ3FMMzNYT3VSc1hyNWNnYTFNYVVUTGJFaG1pQmMtQ0dMbDlYSVVkV1NLTXdnT0hwRjZpRUw1TV9vc1lmUTFueGRyYlpWeDZid3BrZzVtX25yUHZyYnhibTVrTElWVmZ5cXg3cER4eVdiclpCbnBSU19hOFFIS3EtRlJCcldRUHFWckdQZ2M5dS01UUNnS3pEdEF4b3FNbEZ1YkFhWGZLN2VyM2JSbzVjVDhWb3R0cktSUGZ0V1RzT2Q2Z096ZTNfYWFzbmk4c3B6bEFB?oc=5",
+  "clave": "descumprimento mendonca multas norma prorroga suspensao",
+  "capturado": "2026-12-26",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "saude mental"
   ],
   "ruido": []
  },
@@ -13804,6 +13996,25 @@
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RTlpQNjV2LV9tQmpQU1kwbzg4OGphNENKUDJnWHV5WUNVdGIxNUJhdFF4Nk1LMzZaaURxTEdZYWFwTG5NSTJwMzZPa3NRVndnVFdTX09xc3U2MkhycE9HY9IBXEFVX3lxTE8tN3dNWnJPbGh5V1dRek9DWUQ3OGJkOWJtcTY4aWpOOTJoS2hwZHdrQUJFNURxSExjWUttYnJkV1lvdElkdklZLUdneGYzOFVUOTl6akR4WXhhSUZF?oc=5",
   "clave": "brazil chile community lead",
   "capturado": "2026-12-20",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "mental health"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "1ead06e2712a",
+  "fecha": "2026-11-10",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · EN sobre nuestros mercados",
+  "medio": "Modern Ghana",
+  "titulo": "Brazil & Chile lead on community mental health",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wQUVyaTVET2MyeE00cDRHcngxb2RMQUFOWWRKRDBJZWRuVXlaUmlTV2hBai16bnFHMUwxUU5lRW5KWmExcFVHSnJLMVJLdGMySVowRi1QeVRMRjZIa3JuR9IBXEFVX3lxTE8tN3dNWnJPbGh5V1dRek9DWUQ3OGJkOWJtcTY4aWpOOTJoS2hwZHdrQUJFNURxSExjWUttYnJkV1lvdElkdklZLUdneGYzOFVUOTl6akR4WXhhSUZF?oc=5",
+  "clave": "brazil chile community lead",
+  "capturado": "2026-12-26",
   "puntos": 0,
   "prioridad": "C",
   "categoria_auto": "otro",
@@ -36620,293 +36831,5 @@
   "ruido": [
    "jornada"
   ]
- },
- {
-  "id": "67747c39df2d",
-  "fecha": "2026-09-26",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "El 'caso Maricarmen' tensa al Gobierno: Mónica García y el bloque de Sumar lanzan un ultimátum al PSOE por la vivienda",
-  "resumen": "la ministra de sanidad y sus companeros de grupo avisan de que no asistiran al proximo consejo de ministros si no se lleva el decreto de la vivienda y ademas: el impacto psicologico tras un desahucio como el de maricarmen: \"perder su casa es perder su biografia\"",
-  "url": "https://www.redaccionmedica.com/politica/20260926/el-caso-maricarmen-tensa-al-gobierno-monica-garcia-el-bloque-de-sumar-lanzan-un-ultimatum-psoe-por-la-vivienda/353991_0.html",
-  "clave": "bloque caso garcia gobierno lanzan maricarmen monica psoe",
-  "capturado": "2026-09-27",
-  "puntos": 9,
-  "prioridad": "A",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "03f2faac127d",
-  "fecha": "2026-09-26",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · MX / LATAM",
-  "medio": "diarioeldia.cl",
-  "titulo": "Nuevo COSAM de Ovalle: inversión de $6.761 millones fortalece salud mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNFhkdklCWm9RdTR6LXh2NmktTVJjNXZNQXlLSWRFSGNRNHRNVlhnekp1SlBOVzFPbHplMTQ0VHBuN2hacHZCamp2YXNDZnpMMmUyV3lBV043YV8tRzJmWVdUcmdJOG9iM1lnQlBQdmJYWUxQMDB2c3lwM3V5RHB1MkZIRkIwVWYwSjBjQUtFcjVhWVVScm51cEdhazJDdFp0YWs4YmNHeTBfZTQxTDVuQVNrMA?oc=5",
-  "clave": "cosam fortalece inversion millones nuevo ovalle",
-  "capturado": "2026-12-07",
-  "puntos": 6,
-  "prioridad": "A",
-  "categoria_auto": "deal",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "d3da0112ddd2",
-  "fecha": "2026-09-26",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Meganoticias.mx",
-  "titulo": "Importante la regulación del uso del celular para la salud mental infantil",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYVZpM2w3aGM5ZFFPRm1Uc29zRWxGTVllZVBkd3pLaGF1R2tUVTNwZzJiN1RZZElYUUdTRTc0eXA0RE94d0EwTWk0SllNV2tfb3ljRndxNER1YWpxTWZmei1zNHoxOTdtRTczUkRBa05KV3dYeFAxajctamxKbjh5R296aEJWWmZDZjh5dFVDVDlCY19GaXNzZmh0cU1VUEtBR3hlNDhVMVljdVNVNHZVLUt2S1AxTWZSRFFrYzhBYw?oc=5",
-  "clave": "celular importante infantil regulacion",
-  "capturado": "2026-09-26",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "dbceba7fd7c7",
-  "fecha": "2026-09-26",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Meganoticias.mx",
-  "titulo": "Nueva ley de salud mental obliga a reforzar atención y prevención",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWE9zdmNvX3ZtR0tnWUFXUzQwRGRhTGhYOHFtanlLZlJtbE9QMVpVd3kxLWJZQ0tIMG5DeWhlSmdKb05kRnFSQ0pQTkd4alNuUnJ6SGRUZmJ1UTdLYmxxYm5EY25uZXYwcVFvcmlFazBJV0toZWNaWDlPUWFvdkI1Mm9OaE54RU11SlRoc2VVaVBjczQtTGt6VFZEY0d3VW1sY1RiaDMwRWRYSm5Va0xnYTJaOA?oc=5",
-  "clave": "atencion nueva obliga prevencion reforzar",
-  "capturado": "2026-09-26",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "66031f11d978",
-  "fecha": "2026-09-26",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Folha de S.Paulo",
-  "titulo": "Senado aprova legislação sobre saúde mental para pilotos e controladores de tráfego aéreo dos EUA",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNGNmcnRuQThQcUtRNjZtN1pleTFQYXZlM3JGRm9LSG9XX0g2TFYwQ0VGLURkUzIxZkM4V3B1MXV2VWkyYTBOb3hVRlBDc2NXSllhLVRHdUp6eGt6UUpBWkRMYnRqNG9xQ29ZMWRwZi1KbC1zUVZwX09Ubkx5NkZycm9Cd294RDk1VjVOZXp2MjVjcnAzY2NfN3NRV2tQSWQ2X1lSZnpRZGhyRTR6dXYwcmI2M21iZ1JFdDJxWWJJSmxEWmdzVXo5YUllSUVic0g3RXluRVl0UzNYalhuTTlxS0RWTmlUWjhEcWpXNVZYVQ?oc=5",
-  "clave": "aereo aprova controladores legislacao pilotos senado trafego",
-  "capturado": "2026-09-26",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "b466a90c14c2",
-  "fecha": "2026-09-26",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "redeutv.com.br",
-  "titulo": "Senado aprova legislação sobre saúde mental para pilotos e controladores de tráfego aéreo dos EUA",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMlBWTVZFdHQtUk0yc2F1RWEzRUNXcUdXMS1DeDQwaEpOYVdPcHhRVEoydlQxZVBjUmlxTlRhRnBJWWpCYngwMWdxcWpEN2lRdHh0R1gzNFUwNGhhT2pSZEtyazBUQl9tWm0yQlgzY3E1c1NmcW1PNXFMRTNIQWNPTTBuaHB1SEM3RXRsbGNRZlM5V2N4akVnQm1GbDlIOUpBeEFRM1Nlam5ZRWo3YUhUcjhkZUNtREJIRkZJOA?oc=5",
-  "clave": "aereo aprova controladores legislacao pilotos senado trafego",
-  "capturado": "2026-09-26",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "90a4388d582c",
-  "fecha": "2026-09-26",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Infobae",
-  "titulo": "El Senado de Estados Unidos aprueba una ley para que los pilotos puedan pedir ayuda psicológica sin miedo",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTS1iSjJoU2hYVE1oRDVfQXAya2VhQnFYNTZpal9MaDQ1TnZiODRwQnZkbUp2dzZJbGpGZFNWanVzX3FJVEVaNVdZUXQ4WkVxYnlUYnF2cEM0ZFFiTEFIZjlUSXlkT2gzT3ZnWXFtdm5NTWFaMmI5ZFlQV1R4X3hXXzZLanBYNWR6dEo2Smdjek9jQklJczBpWEd4Q0FwR2xFWEdJU1h6bHR0dHNOZU9PVmRBWTJ1OXJmeDJ1Y3dxbU1BTEo0WU1DMXBhQlptbWlJNTNaQXJJdk1nNl90NG96UXdaMHhHVWd3SWtmeNIBhwJBVV95cUxNSzNjaHV3WWhJd2JYeGlyby1RZzhMNFlnN24tdG1HVWUwMkRfVXZycGVtNGFHZGNJZ1lTXzlwSU90ZGRvdFdLdGpXamQ3VmppdTd2Tkt1ZUhNWUQyREhEMGZKWVBNcHdHRWUzOE9YWTdjYjRJN3h4LUVrcTJUOVVRNFFldWtIYmk5RG12V3VsVTNZaHJHcG1STlA5M0Qxb3lvZlBMbEhkWms3LUV2QWRoTGhTeXhkNGJWR21XS3FtNDZDTWMtMGVkbmZMcDd0aDdNNnR0TEpfOW5xY0FiMkhvMG9mMlVxU0pCQS1XU1Q4b2RzaWk2N2xTX0xtbmdiUkU0T2JhWkdPbw?oc=5",
-  "clave": "aprueba ayuda estados miedo pedir pilotos psicologica puedan",
-  "capturado": "2026-09-27",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "71377c8657a8",
-  "fecha": "2026-09-26",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "ancora1.com",
-  "titulo": "Nova lei em Assis prevê mobilização de escolas, profissionais e instituições pela saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbXliYzVUUjNSNTVQcnFpMnM2cnFNaGpGODZkTThjY0N5SmdRaHRSV0VvZjNyeFJKazhGQTRLR1RvMlZHa0JEZUlNaTg3b3hFZWJhU05RdnJnWTJEQk1POFB1WlBTQVBmdmxWOWdwNU1tcHR0UFNMNERJS1hPY1FkUER2V000Ql9IcGFHWDN0MFdnSlB5RF9wd0xzWnhzQUxiWGV4UEp5STVfWldBMktWUlZmZllaR0U?oc=5",
-  "clave": "assis escolas instituicoes mobilizacao nova pela preve profissionais",
-  "capturado": "2026-09-27",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "aaa06d09f2b9",
-  "fecha": "2026-09-26",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Jornal Grande Bahia",
-  "titulo": "Câmara Municipal de Feira de Santana aprova programa de acolhimento silencioso para autistas e cobra mais profissionais de saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPX3JkUHBZeTBMc2wtanFJU21Vend1ZlQyT1VfRjAwQi1WZ1ZkUUZyR3MyLXI3ZjVKcVpBeDMxVG10UmhJbUZqcFRGdm0tb2g3ZXZYQU1EUHhQN0xaRnRXU00xUHBfWnFLdEV2end6Q3ZoUG9nX0ZKNEVSM0RXRldIZ252aU1sWGJTakhiY0N1THhwWnlyd0ViWTZ6YV9yeDY1MGhHbDBUZWZPNHJwakFtcVBvRXBjZUdXSzJ6X3pfRElxNU9PU1lxRFJHc0FrYm5iUzUxREw2aEY2YTY4U0trTUhSYXU3NVVMUTZ4S2FxSXNqUzRPUk9xSFJVa0pfWnZ6ZW1WNjE4dG0?oc=5",
-  "clave": "acolhimento aprova autistas camara cobra feira mais municipal",
-  "capturado": "2026-09-27",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental",
-   "autis"
-  ],
-  "ruido": []
- },
- {
-  "id": "504adf5d1cc8",
-  "fecha": "2026-09-26",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "Rafael Vicetto, fisioterapeuta: \"Cuando hay una diástasis abdominal importante, el hipopresivo la aumenta\"",
-  "resumen": "el especialista cuenta en redaccion medica el mito de los hipopresivos y como la ecografia da unos resultados que muchos desconocian, ademas del impacto que tiene la diastasis en la salud mental y emocional de la mujer. y ademas: guillermo pou, cirujano: \"la diastasis no es solo estetica, tambien dolor de espalda, hinchazon e incontinencia\"",
-  "url": "https://www.redaccionmedica.com/profesionales/medicina/20260926/rafael-vicetto-fisioterapeuta-cuando-hay-una-diastasis-abdominal-importante-el-hipopresivo-la-aumenta/353749_0.html",
-  "clave": "abdominal aumenta cuando diastasis fisioterapeuta hipopresivo importante rafael",
-  "capturado": "2026-09-27",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "mercado",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "8cd3d9d61765",
-  "fecha": "2026-09-26",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR deals",
-  "medio": "Classe Politica",
-  "titulo": "Santaluz recebe investimento para saúde mental e equipamentos para trabalhadores da pedra",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb0NCMmllNUJMSXoxTWhwNXdMbWNJbGMzYVMwdW9EOXFsb20zUnEzdG01bzZaVVBxWWJvWnd4ZDlNRUNOc3pjckNLYzBjQl9CbUVjb1ZRenNRT2xWZ01FNGhPSGpHUl9YWFBxRTA5SkFOOFRNOTdSdEg0RUpQQ0VGdElZaTg1Q0NUaDIyaEdnTldBUlM2RnY2WWI1TGwydHVsOGFvOUZSSHcwWk9lRmRFR1djQlRpUUJUUTlQZXRkZ1NXVnVPclE?oc=5",
-  "clave": "equipamentos investimento pedra recebe santaluz trabalhadores",
-  "capturado": "2026-09-27",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "b908fd7bac1f",
-  "fecha": "2026-09-26",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "Muere Aquilino Polaino-Lorente, psiquiatra y catedrático de Psicopatología",
-  "resumen": "la familia del docente ha confirmado su fallecimiento este viernes en la capital, donde desarrollo el grueso de su actividad academica e investigadora y ademas: sanidad encarga una evaluacion externa para fiscalizar los planes de salud mental del sns",
-  "url": "https://www.redaccionmedica.com/profesionales/medicina/20260926/muere-aquilino-polaino-lorente-psiquiatra-catedratico-de-psicopatologia/353984_0.html",
-  "clave": "aquilino catedratico lorente muere polaino psicopatologia psiquiatra",
-  "capturado": "2026-09-27",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental",
-   "psiquiatr"
-  ],
-  "ruido": []
- },
- {
-  "id": "373ecc18a2f1",
-  "fecha": "2026-09-26",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Argentino Diario",
-  "titulo": "Salud mental en la era Milei: el récord de suicidios avanza mientras el Estado recorta la prevención",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRU5zajJfN1pmVzZnbjV2M1dkaWdYVkdqNGpQaExzQk1tWnFBM3lYNm1LbWdpVDZkbzJfbkJkRnkwWHU3dkUtTG9KM2tNT09IZmROOGNXemFuekRqNHdSVVZ0Z2R1MGRib1lEUUJmTzcwdFFWbG1LS25PMHp6MVZMRDVwNUlSaERWejBaM2xPVkxMbUp5cmVZSmZ1cmhWNTBlRDVIMFpSNy1DRUxxakZocDZicFpIWmZhUjl6by1BOUN0M00?oc=5",
-  "clave": "avanza estado mientras milei prevencion record recorta suicidios",
-  "capturado": "2026-09-27",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental",
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "5f3a21002e66",
-  "fecha": "2026-09-26",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Diari ARA",
-  "titulo": "\"Llevamos a Paula al menos cien veces a urgencias antes de que se suicidase\"",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX3c0UHVuS213QlM3TF9pV0h1N29zVWJRUHhZWDZtZXdfREYyeVFnNWQ3ZjcxOEpGWlJDekl0bHE4Z2xsemh6amtFRUE1a1QzSXdIak9vbWkxT3VBclRwUlJEWnpjcmlaRHNwdHlEQkphb2JRVHE1VFozbWU5TXpZVFNZQ1Fha3FCc0ZLRXJ5cnJENFhUbF9OT282ZmlLd0HSAaQBQVVfeXFMTVFMcERicE9nelBOOUVmSkZjTVo5VDVGZWFRWVN4NXNXMWxtdVhKS3hsclJXMXNWa0hkMEhkbWNDZjV4cmVVRVZqNlQ4SUtsWFd4RVhPWERTRzI0VzJLWWI1czJZYUg1aUpDN1N3cFhkRGRiRXpBTnhGTW92UUhvMXZCSVRhQ3JMbUUyWmtrUWc3N2dvMVlEVml2V0R1YXEtMzd2MmI?oc=5",
-  "clave": "antes cien llevamos menos paula suicidase urgencias veces",
-  "capturado": "2026-09-28",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "579480b5a7f2",
-  "fecha": "2026-09-26",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura de Maricá",
-  "titulo": "Maricá reforça ações de conscientização sobre saúde mental e valorização da vida",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa1NIZExsVllualh6RmpSWEdQNk16cklxZkthLWNyNU0wZFJiTDVleGw4TWFnWWREblhrVk0xbjhNVHJ1VEQ3NUNiOEwzWUVJZ0NjNmEwLU5lVzdCd2tjdmxsaklDN19WSFJyVnJaQ1JjMV9tNzFPT29LX1JZVHRSYW03cmt4Wkp3S3Raa2F3cldpbC1hT3pfejFIUFdLNlFzNVRybHhhcWFlLXFqOHZwQ3d5Rndzcm9zalE?oc=5",
-  "clave": "acoes conscientizacao marica reforca valorizacao vida",
-  "capturado": "2026-12-05",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
  }
 ]
