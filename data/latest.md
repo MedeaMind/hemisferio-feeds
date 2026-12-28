@@ -1,22 +1,16 @@
-# Hemisferio — señales 2026-12-19 → 2026-12-27
-72 ítems con tema salud mental de 1197 leídos · 70 historias únicas · A=13 B=19 C=38
+# Hemisferio — señales 2026-12-20 → 2026-12-28
+70 ítems con tema salud mental de 1196 leídos · 67 historias únicas · A=10 B=19 C=38
 
 ## PRIORIDAD A — hechos con datos (leer artículo completo)
 - [2026-12-22] [03] **CNPJ Técnico: o que psicólogas e psicólogos precisam saber** — Conselho Federal de Psicologia · cat≈regulacion · 10 pts
   1- vou virar empresa? nao. o “cnpj tecnico” (nome oficial: cnpj da pessoa fisica com atividade economica) e so um cadastro na receita federal criado pela reforma tributaria. ✔ voce continua pessoa fisica. ✔ seu cpf, o ca
   https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas-2/
-- [2026-12-19] [05] **Saúde mental: STF adia até março multas da NR-1 a empresas** — Blog do Esmael · cat≈empleador_aseguradora · 9 pts
-  https://news.google.com/rss/articles/CBMigAFBVV95cUxQSEhjd0NFT0ZQbXhEUERsNXctYjN5ZzVEVVJ1aG5DMDQzdE11dlV5Sm15T3RkdGJySnBPUXhXd0hlY1ZaZFplREpjak9yTWEwdXRaaWRHZHBIUlg1blJHNHdXQlhCbFJxWnk0TnJjVFdoOFpEeWZsREltVU5zM3oxVA?oc=5
 - [2026-12-22] [03] **Befit fecha parceria global com o Wellhub e leva treino de força com IA a 19 países** — Startupi · cat≈producto · 8 pts
   startupi befit fecha parceria global com o wellhub e leva treino de forca com ia a 19 paises com mais de 4 milhoes de downloads e 130 mil assinantes ativos em menos de dois anos, aplicativo brasileiro integra rede de bem
   https://startupi.com.br/befit-chega-ao-wellhub-treino-de-forca-com-ia/
-- [2026-12-19] [05] **Sanidad presenta sus esfuerzos para mejorar los servicios de salud mental en el Foro «Galen Africa 2026»** — الهيئة العامة للاستعلامات · cat≈sistema_publico · 7 pts
-  https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVjloQjNVQ3RZRjFxOGtmUFk3NzQ1dVdBSzBOZFhzWVpWZWs0VEgxZ251aTd4UmhEWVdkdG53VzQ4R3lNdGVlQV9lWl9BU205S2MwYS14eGhpcDJPRlpYNVRBamRveUpNQmVrdzJjYTFlVGg2UkRzWWR5NVlFdmZ5RUJtZURMUHI4Ynp4SDZXaDlia1NmT1VObzlldGEtcXNiLXBDdHVnMzN2SDRnSkthQ05GUEJ2SzNJUmhfNzd1VWFELXJpd252NHpWcWZHOHlMZ0tNY0s0eWhtNmhLUWd6SllmaGxudy1TU3ZYWUx5MXlNYklmeFQ4dk1YOA?oc=5
 - [2026-12-21] [01] **Sanidad estima que hasta un tercio de los niños de entre 12 y 16 años se ha autolesionado** — infosalus.com · cat≈sistema_publico · 7 pts
   el ministerio de sanidad estima que las autolesiones afectan a un tercio de los ninos de entre 12 y 16 anos, aunque afirma que no existen cifras oficiales que permitan calcular la magnitud del problema, los estudios real
   https://www.infosalus.com/actualidad/noticia-sanidad-estima-tercio-ninos-12-16-anos-autolesionado-20261221125635.html
-- [2026-12-19] [05] **Lei nº 15.582 garante acesso de idosos a tecnologias de saúde mental** — Espaço do Povo · cat≈regulacion · 6 pts
-  https://news.google.com/rss/articles/CBMigwFBVV95cUxPQlQ0Yy1zdTNxZ0xzbUVoV3ZFQVgzOW9HSU9yemxTNlBMUW41NWJqNm5VUktOZnV0OGZzVkFWNFh5N3VscmZudEk1bTYwOG9jel9jcklpTEs2YmJraUk5TTRsV3M0UFFVcl9tc0tLcFhoYlFvS25LVVlzR0xtRDhaTFY1NA?oc=5
 - [2026-12-20] [05] **Rehabilitan Clínica de Salud Mental de Coatzacoalcos con inversión de 600 mil pesos** — Diario del Istmo · cat≈deal · 6 pts
   https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSzJadl91VDJZRUdtM1oxeElRa0FQU1FYbXhzYWFIal90N1JjZUJlLWhBaFBFNEM5T3VJQ2RTYlg4M1owY3pvVUlSQkxzV2ZtejBsMUk5amJ5dE4wQndmeDkyTEJXaWJwSmgyMUo2QXlrNm1TVTNQZWI2WGsyQldhaUN5ekFKRnYweWtLNnVXYTRFa2Q3MzE2ZklIU1lDRE1KaVNRTlZEelpfT1N1Z20wZ3ZtMlV5eHBJZHNCNGpZamFBOVpwQUdmQlJaaEwyaVN3TmtCX09zNXB0ckU?oc=5
 - [2026-12-21] [01] **El Congreso vota el 'plus' para médicos jubilados y nuevos permisos por eutanasia o cuidados paliativos en 2027** — Redacción Médica - Home · cat≈regulacion · 6 pts
@@ -84,8 +78,6 @@
   https://www.diariomedico.com/medicina/alergologia/nuevo-biomarcador-anafilaxia-mejora-diagnostico-abre-nueva-terapeutica.html
 
 ## PRIORIDAD C — probable ruido (solo títulos)
-- [2026-12-19] Salud mental: el presupuesto que refleja una promesa incumplida — Economis
-- [2026-12-19] Europa abrirá en enero de 2027 una nueva vía veterinaria con su primera vacuna terapéutica — Redacción Médica - Home
 - [2026-12-20] Así funciona la nueva gasa eléctrica que acelera la cicatrización — DiarioMedico - Plataforma de profesionales sanitarios
 - [2026-12-21] Sanidad publica una guía para abordar el malestar psicológico sin recurrir a la medicalización — https://www.infocop.es/
 - [2026-12-21] Sanidad publica dos guías para abordar las autolesiones en jóvenes — Servimedia
@@ -117,25 +109,27 @@
 - [2026-12-24] Classes for health workers and police officers in Ceuta to manage suicide attempts — Confidencial Digital
 - [2026-12-25] pacientes | Los adolescentes que más consumen alcohol y cannabis tienen mayor riesgo de sufrir depresión — https://www.consalud.es/rss
 - [2026-12-26] La salud mental: los responsables y la irresponsabilidad — The Objective
+- [2026-12-26] CHA reclama medidas urgentes para afrontar la saturación de la salud mental en Aragón y reducir la actual lista de espera — chunta.org
 - [2026-12-27] Depresión y dolor crónico: por qué es necesario tratar ambas patologías a la vez — DiarioMedico - Plataforma de profesionales sanitarios
 - [2026-12-27] Corte de Temuco ordena a Banmédica igualar cobertura de salud mental y física de afiliada y beneficiarios — Diario Constitucional
 - [2026-12-22] Antonio, deportista medalla de oro que compite por una plaza MIR 2027: "La presión y competitividad son inmensas" — Redacción Médica - Home
 - [2026-12-25] El último empujón al MIR en Navidad: una "inversión" de tiempo donde pesa más lo psicológico que lo académico — Redacción Médica - Home
-- [2026-12-24] Saúde mental no fim de ano: como reconhecer sinais de alerta e buscar ajuda neste período — GZH
+- [2026-12-24] Saúde mental no fim de ano: como reconhecer sinais de alerta e buscar ajuda neste período — GZH (+1 medios más)
+- [2026-12-28] El trauma navideño del Ozempic se supera con rectitud en la pauta terapéutica y el blindaje de la salud mental — Redacción Médica - Home
 
 ## Estado de los feeds (hoy)
-- 01 ESPAÑA · Redacción Médica - Home · leídos 30 · nuevos 0 · ok
+- 01 ESPAÑA · Redacción Médica - Home · leídos 30 · nuevos 1 · ok
 - 01 ESPAÑA · https://www.consalud.es/rss · leídos 1 · nuevos 0 · ok
 - 01 ESPAÑA · Gaceta Médica · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · infosalus.com · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · El Referente · leídos 10 · nuevos 0 · ok
-- 01 ESPAÑA · DiarioMedico - Plataforma de profesionales sanitarios · leídos 10 · nuevos 3 · ok
+- 01 ESPAÑA · DiarioMedico - Plataforma de profesionales sanitarios · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · Agencia Española de Medicamentos y Productos Sanitarios · leídos 30 · nuevos 0 · ok
 - 02 LATAM · https://www.contxto.com/en/feed/ · leídos 100 · nuevos 0 · ok
 - 02 LATAM · LatamList · leídos 10 · nuevos 0 · ok
 - 02 LATAM · LAVCA · leídos 10 · nuevos 0 · ok
 - 02 LATAM · Saludiario · leídos 10 · nuevos 0 · ok
-- 02 LATAM · iProUp.com - Últimas noticias sobre economía digital, c · leídos 5 · nuevos 0 · ok
+- 02 LATAM · iProUp.com - Últimas noticias sobre economía digital, c · leídos 6 · nuevos 0 · ok
 - 03 BRASIL · Saúde Business · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · https://futurodasaude.com.br/feed/ · leídos 0 · nuevos 0 · ERROR HTTPError
 - 03 BRASIL · Medicina S/A · leídos 10 · nuevos 0 · ok
@@ -146,12 +140,12 @@
 - 03 BRASIL · Portal Médico · leídos 1 · nuevos 0 · ok
 - 04 GLOBAL  · Fierce Healthcare · leídos 25 · nuevos 0 · ok
 - 05 GOOGLE  · Google News · ES deals · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES regulación · leídos 100 · nuevos 2 · ok
+- 05 GOOGLE  · Google News · ES regulación · leídos 100 · nuevos 1 · ok
 - 05 GOOGLE  · Google News · MX / LATAM · leídos 100 · nuevos 0 · ok
 - 05 GOOGLE  · Google News · BR deals · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · BR regulación · leídos 100 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · BR regulación · leídos 100 · nuevos 2 · ok
 - 05 GOOGLE  · Google News · PT Portugal · leídos 100 · nuevos 0 · ok
 - 05 GOOGLE  · Google News · ES deals (edición US, hl=en) · leídos 44 · nuevos 0 · ok
 - 05 GOOGLE  · Google News · ES regulación (edición US, hl=en) · leídos 51 · nuevos 0 · ok
 - 05 GOOGLE  · Google News · EN sobre nuestros mercados · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · BR ANVISA (sustituye al feed de gov.br, q · leídos 75 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · BR ANVISA (sustituye al feed de gov.br, q · leídos 73 · nuevos 1 · ok

@@ -1,5 +1,29 @@
 [
  {
+  "id": "98d2485d8922",
+  "fecha": "2026-12-28",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "El trauma navideño del Ozempic se supera con rectitud en la pauta terapéutica y el blindaje de la salud mental",
+  "resumen": "expertos de los ambitos de la endocrinologia y la psicologia abordan la dificultad de afrontar las fiestas navidenas por parte de los pacientes en tratamiento con este tipo de medicamentos. dieta, rutina y apoyo emocional resultan fundamentales para evitar situaciones comprometidas a nivel emocional y fisico. y ademas: la desnutricion amenaza a uno de cada cuatro pacientes al ingresar: el reto de ",
+  "url": "https://www.redaccionmedica.com/nutricion/20261228/el-trauma-navideno-del-ozempic-se-supera-con-rectitud-en-la-pauta-terapeutica-el-blindaje-de-salud-mental/369256_0.html",
+  "clave": "blindaje navideno ozempic pauta rectitud supera terapeutica trauma",
+  "capturado": "2026-12-28",
+  "puntos": -6,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental",
+   "psicolog",
+   "terapeut"
+  ],
+  "ruido": [
+   "rutina",
+   "dieta"
+  ]
+ },
+ {
   "id": "d9b599f5f010",
   "fecha": "2026-12-27",
   "carpeta": "01 ESPAÑA",
@@ -203,6 +227,25 @@
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcGwwSkhRVHExRGQtcFJCWUpsNEFpS2VvYnJuUWtUNWhjT1E5bHdoOGwwYTZRMTRrLVZiczU2clE3UWhieG5zZ0tMekQ2VlNkRW4wekxWR1pzSE1wVW1OUG5ZOWM2REltc2tyLVNsdFlGQmtPV1AxNmdkTWxoMWJOU3I2RHZxaTJpNDZGWVROd3ZNa3JPZmJLbElIQ1daMHPSAaQBQVVfeXFMTmdISk9NamtJSERfWXBQaVBDOVAwak5qaHJJWmVMb0t6MmUwNVJzMHZPb1lFS2hMSWtlOGdwdTBwS2hnTkVMaGt2YXY5cTFlRExOdUQ2bmU2b3JXQklnNzRqM0M0SWR3UXdlMFdzVWJDZ3Z0eUhTcGpHTWFuU1JvdUx4QUZjaXdlTzZoVF9TTmhhT0M4MHlfT0d5QXNoT042cGhLV2w?oc=5",
   "clave": "irresponsabilidad responsables",
   "capturado": "2026-12-26",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "b2cbe08b923a",
+  "fecha": "2026-12-26",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "chunta.org",
+  "titulo": "CHA reclama medidas urgentes para afrontar la saturación de la salud mental en Aragón y reducir la actual lista de espera",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdWdQRHZtaFlRckVwejZsSjc4QjVQSXpDNTFHTlhUVkRiemFUQ1ppQ2V2ZVFLSDFZWHdaRG83WFlRUE5Fcnlib2FNMzQ0dFczSXdtN0lmMGlFVGJwMWFEY2N1WU1HbUg1V2FlZjd0Z0FxdU50ZmhCQVdWeEY4dG05azFvOExkVVlHMlJBUXo5WU94ZnJKN1B4Y2I5YmRMZ3FVT0VsZDdGalBjQjVDVG5kZjRpSFJPc3hfam40TlF1N2RLMGtuaE9XOUZRemdsbXBpVFZzQXFNNmYweFE2TlE?oc=5",
+  "clave": "actual afrontar aragon espera lista medidas reclama reducir",
+  "capturado": "2026-12-28",
   "puntos": 0,
   "prioridad": "C",
   "categoria_auto": "otro",
@@ -544,6 +587,27 @@
    "salud mental"
   ],
   "ruido": []
+ },
+ {
+  "id": "261a6a9616de",
+  "fecha": "2026-12-23",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR ANVISA (sustituye al feed de gov.br, que rechaza conexiones)",
+  "medio": "Diário Gaúcho",
+  "titulo": "Saúde mental no fim de ano: como reconhecer sinais de alerta e buscar ajuda neste período",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNMG5iSS1NMjNQdnBrLUV4aUNwVkZjb2FxdnpNdXhlakhpSjUxdFZkSjVIX0JwNjhEQTNiU09oQmpkNXc3d2wxbEx2ZlU0YnNOMnBWYzNZaHo1NDRfYUh6TVBjYmdOT2FIYUFvYlYtU2lFVldpQ2tJM2NMdGx4Y3EtN2VGc1dQRUxqRDhPNkx3X3dOVGJsRTd4NV9Fc2V6aEJVTGVkNzdzWTUzZ3RxaEVFNnBLdDlOMUVtQ3NmbjVrU0RZTm9wQnVrcVlpRVNfMUJ5el9lU21icDNGOTNZalhwNElGSTVXbThIVnpwT3NiN3NhLVNwNzNubDhrZTh5SlhxRUVkUzdSLVMwcm5IMXc?oc=5",
+  "clave": "ajuda alerta buscar neste periodo reconhecer sinais",
+  "capturado": "2026-12-28",
+  "puntos": -3,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": [
+   "sinais de"
+  ]
  },
  {
   "id": "b144aafb5289",
@@ -3389,6 +3453,25 @@
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZUpxUXM3dWtRUllhOENpeXNMbVc4VUhYYTZJRWpsbjYyWFpibFpiclRCemJTZ1ZfS1BWRC1SMmViS29rMGoxdVd1V0RzQm0tR19XWDU2cVhhN2dXNU9UeTNpZ1V5c1liU0FJR2p4cGVFQXNFWVNvbDZBOFR1SnVnaW9ES0lQYVpwLUNxNDhDRjJwOFo0aXotOWtrVFF3UEpjVXQyNjlJd3pYTUk?oc=5",
   "clave": "acesso idosos inclui nova politica tecnologia",
   "capturado": "2026-12-19",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "8510f3b17c1c",
+  "fecha": "2026-12-15",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Ipê Brasília",
+  "titulo": "Lei promove acesso de idosos a tecnologias voltadas à saúde mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaHMxUGFObVVTX0p1M280Z1NORVlaZFJFMDZsQjZmWUxfYmFkTmF1d0Q3RlU0OUQ5a2pxcDhfajNxSTlIajk5M0lQTlU0N2toMHlhVkdGRUxiZVBRQTFsQ3B5TFJxRXJFVGhNMHE4NnpkdUFvTzdsSUo3U0YzZWtKYVRBMEJOM1ZJZEJnTUFOMGFYdU0yNUlUQ0NZTHB6VGJjNVNPZDg1NDNlU181aXdBLQ?oc=5",
+  "clave": "acesso idosos promove tecnologias voltadas",
+  "capturado": "2026-12-28",
   "puntos": 4,
   "prioridad": "B",
   "categoria_auto": "regulacion",
@@ -23953,6 +24036,25 @@
   "ruido": []
  },
  {
+  "id": "02e9d47287d0",
+  "fecha": "2026-10-23",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Portal da Câmara dos Deputados",
+  "titulo": "Projeto cria política de saúde mental na educação básica",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObDZJRXozREpUMG1ZbGxERDdVNzEya0VWQXEtUThzYTNkNmphX3RSS0x1dTJxNGJUQWtNMF9HWnJ4NXNMc2hsem5qRWp5YmM0VEFhNlh0aGxQNWk0TFMyQVRjc1JWdUtIaEV4dXZYZ3FPYnQ2c244VkhHRGRDRy1EV3d2d3R3T0QzVHVVaFZTR29vMFM3TnJpVS1nOUxsZVAy?oc=5",
+  "clave": "basica cria educacao politica projeto",
+  "capturado": "2026-12-28",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "a9c107846f69",
   "fecha": "2026-10-23",
   "carpeta": "01 ESPAÑA",
@@ -36324,448 +36426,6 @@
   ],
   "ruido": [
    "dia mundial"
-  ]
- },
- {
-  "id": "8046b76a2349",
-  "fecha": "2026-09-28",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "andaluciainformacion.es",
-  "titulo": "La Junta abre en Huelva una nueva unidad de salud mental con 13 consultas y más personal",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZ0QxNHhESFNiN3Z4Q0JhZkx5RzJ5T05CbVVnLXhHREVLYXFELVFTOWtsZkY4STA0Y1JjV1h1RHV3QnlxOXZIQjdlX3FPaml6OG40RWhJd1hLQWl0bjhMc19HYlZHZmthS3hIZXRidzBuMW1id1A4VW5DdGpxLWFLbzZkVEFJckpGS0NfVDB2TU5kY0ZyQ282UHpGYk0yV014ODk4ZDFJNGR6ZEpiQ0tVSTNkLVlOeldnQzFtcWlSTnE5SEhQQXZiZVl1MVRUMFRxUE44eHliZU5OLVZ5QjhHRVRXVURhM2NFdXhlMXp4amFUbFFDMHBEbW1LTFM4d9IBgwJBVV95cUxQNnkwd1NHMUtGbHFmNGhxVVJGRGs0VDRENDIzQ2R1RUR0eDItRG14SDd1Y0dyd1dqZExGbGEyWWllWHhZeWN6cklHcHBZNHhyckt4TUczSnpPU2NKYkdMVzRjQnFsd1JGRVFfWVRweG1tRm1aLTBPTnJ1cUp6cnZyT19pMHNvRXJLZGVldV81eUY0R0xTN2tmSlc1QTZiTHprQ2NlMWRQUzlESDI0YTBCZ1R3WXh6cFFyVmw0bFlKelhBU1g2Nk5oOThYNkFSOUhOa3BJbUhkQ2FBamZGbHVySks5X3dmV2o1cV9yUUNTNEY5Zl9uVXh0X1c5d3pOb1JxZHpZ?oc=5",
-  "clave": "abre consultas huelva junta nueva personal unidad",
-  "capturado": "2026-09-28",
-  "puntos": 10,
-  "prioridad": "A",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "0e552e886146",
-  "fecha": "2026-09-28",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Comentario",
-  "titulo": "Nueva Ley de Salud Mental no tendrá presupuesto adicional en 2027: Heredia",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLZ21talNKSTdNUVJaeEtiZDY5djFrMkExWDFid1RyNi1BR3V1ODF2SHd5RGI1LTdVOHFQd09QdlBtcWRFamxJckdweUNZdDg?oc=5",
-  "clave": "2027 adicional heredia nueva presupuesto tendra",
-  "capturado": "2026-09-29",
-  "puntos": 8,
-  "prioridad": "A",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "fe32bc3d353d",
-  "fecha": "2026-09-28",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES deals",
-  "medio": "Canal Sur",
-  "titulo": "SANIDAD: 13 nuevas consultas para la Unidad de Salud Mental de Huelva",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZVBQOVBlMnY5VU05UXJIeUhTNUZVVkZjbHBWSHdvbm52LXZzcnlzNlFReFVEaWJNR1VaaVA2eThVaHkzNWVXdnBCUGxlUFoyRVBIZkc1MGV3LXJCdVh0bHRxZnVPMi1xeWR2ak5qRFBmMmhRbEFqa282anV5T1VKNW1SMHVuZmRxM1lRc2NKNkRQdjN5NWE1ci00ZE9RQQ?oc=5",
-  "clave": "consultas huelva nuevas sanidad unidad",
-  "capturado": "2026-09-29",
-  "puntos": 7,
-  "prioridad": "A",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "7238c7c4d259",
-  "fecha": "2026-09-28",
-  "carpeta": "01 ESPAÑA",
-  "feed": "infosalus.com",
-  "medio": "infosalus.com",
-  "titulo": "Insomnio: dormir mal se relaciona con un 26% más de riesgo de ictus",
-  "resumen": "pasar una mala noche de vez en cuando puede parecer un problema menor, pero cuando las dificultades para dormir se mantienen en el tiempo, sus efectos pueden ir mucho mas alla del cansancio durante el dia. el sueno esta estrechamente relacionado con el funcionamiento del cerebro y con numerosos procesos del organismo.",
-  "url": "https://www.infosalus.com/salud-investigacion/noticia-insomnio-dormir-mal-relaciona-26-mas-riesgo-ictus-20260928082148.html",
-  "clave": "dormir ictus insomnio relaciona riesgo",
-  "capturado": "2026-09-28",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "insomni"
-  ],
-  "ruido": []
- },
- {
-  "id": "b46c080f87d7",
-  "fecha": "2026-09-28",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "Sanitarias acampadas en Sol para reivindicar el derecho a la vivienda: \"Esto no puede seguir así\"",
-  "resumen": "unas 1.000 personas, entre las que se incluyen profesionales y estudiantes del sector de la salud, han participado en la multitudinaria protesta que reclama un decreto ley que solucione la crisis de la vivienda en espana y ademas: el impacto psicologico tras un desahucio como el de maricarmen: \"perder su casa es perder su biografia\"",
-  "url": "https://www.redaccionmedica.com/politica/sanidad-hoy/20260928/sanitarias-acampadas-en-sol-para-reivindicar-el-derecho-la-vivienda-esto-no-puede-seguir-asi/354081_0.html",
-  "clave": "acampadas derecho esto puede reivindicar sanitarias seguir vivienda",
-  "capturado": "2026-09-29",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "9b2e004ba1ed",
-  "fecha": "2026-09-28",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Infocielo",
-  "titulo": "\"Se mintió descaradamente\": la palabra de una especialista sobre la Ley de Salud Mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQmdtSVh0ZE1nczRGcU5Uc1Z6RWRodXFnTzNhdlZ5dl9pekhPWGNrQTBxR1htUzdSZW56cjZnUzlick0wSC1VQVEyZWdEYjI5c1V5aDhISVdSQy1VLUNFa1ZkbXk0Ui1HbC1aV1BUMWxfUkppSzhKM1RXQ1UxUF9haXNQYk1POUN2OFhBazdEeUo0cF9Fang5OXZKdlVXb2R3UjNGZzcwaHRnc0owNUoyaS0zb1hZRFEzeGVZ?oc=5",
-  "clave": "descaradamente especialista mintio palabra",
-  "capturado": "2026-09-29",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "82b111c3bdf7",
-  "fecha": "2026-09-28",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Diario Constitucional",
-  "titulo": "Corte ordena a aseguradora equiparar cobertura de salud mental a prestaciones físicas",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOWQ4R2VITWIzUkJhbjBObUpSN2s4YkdwWlRfUjZ3ekgyTkRsc2tRQVdaTDNkOHAxLUQtblRfdHhnb0gyMGtnM3VHWEhhSWpESlBGMUZlOTdudTdKLWpsVnVkclpYYkhMajZpT1d4bG1Ed0I4cnQwdGYxclFwdzMwdENjWHhzZjRPNmU2SjJrZkEzSy00NTBQZVB0ajJkZUlWZ25OVW1SQmZ0YlljQ1RaeXhMR3kxdjJTbERmWXlLcktBdE43MURudWw0ekU0Zw?oc=5",
-  "clave": "aseguradora cobertura corte equiparar fisicas ordena prestaciones",
-  "capturado": "2026-09-28",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "8a321589415b",
-  "fecha": "2026-09-28",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "Las médicas registran 20 años más de vida potencial perdida por defunción que el resto de mujeres",
-  "resumen": "el cancer, las patologias cardiacas y el suicidio son las principales razones tras este escenario y ademas: el cancer y las patologias cardiovasculares se situan como las principales causas de muerte del medico",
-  "url": "https://www.redaccionmedica.com/profesionales/medicina/20260928/las-medicas-registran-anos-mas-de-vida-potencial-perdida-por-defuncion-que-el-resto-mujeres/353937_0.html",
-  "clave": "anos defuncion medicas mujeres perdida potencial registran resto",
-  "capturado": "2026-09-28",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "5a8dbbc4fe83",
-  "fecha": "2026-09-28",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "ESdiario",
-  "titulo": "Huelva está de estreno en sanidad: nueva unidad salud mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZkFaSkFlcmx6RVVsZFdNVmxVVHlyVWpNTkMxSGFEMzF5WmllcVM1Y3d2NnlaWklOTUZYcjlmWUE2N2piVVBzaWstVHhpRXdpdFRwT1dVYmNCOVJmVDR4OVpCdkw0WHhoaDhhY2hRSXRPTm4weHdsRkZINndFZmVZbXpicWh3TGViSllJSFRzZDVqa0FxM1lIOWFtU1N0SEJQWXhnaNIBqgFBVV95cUxQNWViTF92Vk9xSVdqUk1KMlZmNmFXaXVzNnQwYnlNckRreXlCbExPQjA5NUtsTnRwVkNLZmgyT0toMXFGOHMySXFKRDdrWURrbUZhUVlQbl9EbjREMU05QTIzck1lVWxLYk84OTZQZ3RGWXI2cW94bUVNQUpfdTZlTVJ1MUFsR1k3U19vMWZqQ3NXWm84RXZ0a3hSVm9hRFpfNmRvdXdoTDF1Zw?oc=5",
-  "clave": "esta estreno huelva nueva sanidad unidad",
-  "capturado": "2026-09-28",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "4bb828e88bfe",
-  "fecha": "2026-09-28",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "andaluciainformacion.es",
-  "titulo": "El Hospital Virgen de las Nieves extiende la terapia canina en Salud Mental Infantil",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNbFhHZC1fTF9wUmttX3VsQk42MndoYXQzTXpKN2EwMGNTdlNfMkgzRDNodU5jeHIwQl9DRzctWi1uTnNsRHgydlE0YmhiQU40TEJQOFRBM3pHeV90RF9YUFdZYVZzbFF2OFRGV3l2bFdSSUpFZnpxT3pBM1JpeUdjM3VaN3l2dUJDX3ZZc2ZPMW9YUlE2ZERKTEptQ0s5aUVtbE5ETUpVdWY0VDJKUjZaT29GanVwaVFIY0l6WWVUQ2hYUHlfM3VwVUt4Sm5JQTlkZU15VzBVa0VvbzYtbHEydC1qdUM5VjRWSUhzY3JtR3daMnY2Sll0LXAyRUhrYmlSaXdxWklLOWgzbUhEa3RF0gGUAkFVX3lxTE9wV2NWRlIwNnNRSXp3WnZ1cUJ5bzA2Zk1nRnl6RllPSndSS0FTV0pBMFJtczRGQUNiUGFPWTFxaWpsbElPZnltWmp0S1ZKS2dFdklEM0FSRktHOTRXZTRYSjlKeC1xaXB6QlVlT3pkbGxuU1laSHJJMDBrYl83emp3RkF6Smp4cFN0X3IwQzlaVEZLSG9zTzVXWUsyWF9leW9UY3VoQ283WU5OdjkzeFdEbDBJeWtJaVI5LWRMMlZWS1I0d1FZbzRrSXNoQ0VpcTFwTGFDRVE5SnQtRnZ5cUhVZ0M3RndxaFdJR3Ria01vamI2ZS1CRHNsSUhzdkNUaHl3MWJIMko2ZUdWZy05RzZncE4ycg?oc=5",
-  "clave": "canina extiende hospital infantil nieves terapia virgen",
-  "capturado": "2026-09-28",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "c935e5c50e7f",
-  "fecha": "2026-09-28",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Tribunal de Justiça do Estado da Bahia",
-  "titulo": "Podcast +Saúde aborda 10 Regras de Ouro para promover saúde mental no ambiente de trabalho",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONDJyTXpTaDRYdVU1ZDBNRG9xWjZDNVRXLWcwblp2UWc5T1ZPUmRRMzhpRWc4dFp5SGtyYk5tYmNrWkt2ZWtBazBLOUhXZ205ZjRHT1RFVWh2NG9jZGJMYWMzR0JpWTNWZlJlT0FObmdJUmk4N1NLN2dTOG45bEhSbnBtYU9yeTBYNGFwLVVEaFpSZUdnZ3lyUDFQXzVpVnJIOUcyUnRhM2RwZlp0ZE5kZ2IzdlplTHJYYXpOWnFR?oc=5",
-  "clave": "aborda ambiente ouro podcast promover regras trabalho",
-  "capturado": "2026-09-29",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "1f4ae28eb781",
-  "fecha": "2026-09-28",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES deals",
-  "medio": "Huelva Información",
-  "titulo": "Huelva estrena una nueva Unidad de Salud Mental tras más de una década de espera",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcTVUYjV2NkQ1S3dOSEptd0NBd1JqYmR0R1Q1bEx6eF9QU0g5dXo5M2lpbGhMNjRnWkZhcXlVM1FLd0tpUVJaanQ2cGFtcDE2SlRRRFlsMDRwV2ZIaUh1VUZ3UldyRklNcGQwYUhKdUh0dFpYQWRmX3ViWkU1Y1I2c3dqV1RxZ19aMmdOZDExVjlwZ00xRUHSAZsBQVVfeXFMTURKS1hPMVRwdnAtODctRFJUTXNhbkJLR2hIY204TzRpUXBpTWFpRm5LTFhpZnNrSjUwZGhNc2dPblFBUmJoeUkxMzVqTU9wdGVKLUtiM0lGTFFrc2lLcW9LSWFkeVRlZDRDSVVfakluQmpzdlVRZ0xVTUNYZ0NlWEp0VXhOZmJOMkp1SklUNEdfOERsNG5xSWpRRlE?oc=5",
-  "clave": "decada espera estrena huelva nueva tras unidad",
-  "capturado": "2026-11-01",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "4c0474aa7446",
-  "fecha": "2026-09-28",
-  "carpeta": "01 ESPAÑA",
-  "feed": "https://www.consalud.es/rss",
-  "medio": "https://www.consalud.es/rss",
-  "titulo": "profesionales | Una de cada cinco mujeres presenta algún problema de salud mental en el período de lactancia",
-  "resumen": "profesionales: una de cada cinco mujeres presenta algun problema de salud mental en el periodo de lactancia",
-  "url": "https://www.consalud.es/profesionales/una-de-cada-cinco-mujeres-presenta-algun-problema-de-salud-mental-en-el-periodo-de-lactancia.html",
-  "clave": "algun cada cinco lactancia mujeres periodo presenta problema",
-  "capturado": "2026-09-28",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "e79539a1f4e1",
-  "fecha": "2026-09-28",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "castellonaldia.elmundo.es",
-  "titulo": "Mamen Pastor: “La salud mental es una prioridad estratégica para las universidades”",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUnZNYWxpUGx6Tkh2ajctbnZCcDdDVEI0NW9LcUZpU2lWM21BZU9taVh1NWJvOWtMWlRfc18wS0kyck1kYjRiVUJPQzVMc203X0ZEZHJpVndlelVLa3ZlOWRHSEtaLVlGSXVPZVRHT1VCZGFRZjgwNWZ4ZHNWMXB4azZSMjVpS1JwRWJiaC1KRC16eWFGUkR4SVJPaGg0SHhhY0trdC03SWNETEFPOGNfWmhhdXZBWHJDRnRQUVh1bDJuNnE3Y2VWN2hyRm80a2JJZW5kem1RS1J4YUlha0E?oc=5",
-  "clave": "estrategica mamen pastor prioridad universidades",
-  "capturado": "2026-09-28",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "63f778e312f9",
-  "fecha": "2026-09-28",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Diario Constitucional",
-  "titulo": "Corte ordena a Nueva Masvida equiparar cobertura de salud mental con prestaciones físicas",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVG1xQVduMHF0NkhiT1g5YVNuZV82NFZDVWtISU9iWTVKUnpPTGZwR2FsYUhpUVU3a0ppNElQOFVuV0hwQjFMSnlLNGtONXdFVFlCMmxReTJyRTNBNjFhekxpOFFiakZoaHQtU243SkhYUll3NDY3aHpMWUdxWGYyaS1GMUNTdXl1U2tYMi1ILUwzQ1hGUkEtLTNndEdJYzV1c3plRVhxTTFpMTRNUFVqMXBxcWVkWk9tSEs5ZEFDUnp2RVN6N0F5QnRpQ2NHM2FIanc4?oc=5",
-  "clave": "cobertura corte equiparar fisicas masvida nueva ordena prestaciones",
-  "capturado": "2026-09-29",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "08a9af643752",
-  "fecha": "2026-09-28",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Diario Constitucional",
-  "titulo": "Corte Suprema ordena a Isapre Cruz Blanca igualar cobertura de salud mental con prestaciones físicas",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZXhVTWE0a2E3ZTg5LWRfMDZwZ2lkWGdJamtZMXpLUUd2WS1ralFHYmhmZ2Q4dUNpTTdQelUzNjI1R3g1VVNSREd4cThjRzd3WWN0RmVGcXRjLWNTNV9kSlpvS2tlYTkxSG8wWGVuMHM2TGlTdllHc3F1Y2NQcS1LRVRwbVVOMkEwSHJqTW13cHAwRURNdTJrSWtWZ3VvRnNmNEpSLTFoWTNYakVsNllOMGdaR2FfU05QWHBJVFBjejJjaWpOTklpZjZ3QVNVSkZwc05tTlctODkxU3J5LTVyRDF3?oc=5",
-  "clave": "blanca cobertura corte cruz fisicas igualar isapre ordena",
-  "capturado": "2026-09-29",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "7659807ef755",
-  "fecha": "2026-09-28",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Diario Constitucional",
-  "titulo": "Corte ordena a Isapre Cruz Blanca equiparar cobertura de salud mental con la de salud física",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMkxmbUptOGh1VjhQdjE5U1R5WTFBa1NlSDZ6aXgtQ3k2eXQ5YV9ldlV2a0FHellENDhoMzFZZFVXanRXN0pGMzdEWURBb0tHd09kTzRKVk9GZVQ5dXE2MjJWWEFZc3g3YjZielVyRkhCS3JPNEpHYXNjNE1ON1ZFcGlFczhobF9sblNaNUxKdTBhMHpud1Ffa256UVlEVlJTcWRNTzVqaF9oMWd0c2xfeG1EdjVITTJvRE5lVmd2d3VuUm1MX3luMk5rZUd0X2hqaVFnZVE5aw?oc=5",
-  "clave": "blanca cobertura corte cruz equiparar fisica isapre ordena",
-  "capturado": "2026-09-29",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "a8f62c7ea29b",
-  "fecha": "2026-09-28",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Câmara Municipal de São Luís",
-  "titulo": "Setembro Amarelo: Três leis ampliam diretrizes de saúde mental em São Luís",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORzlYWmhhbFkycUNORWZDZHZ1ekcwMEo3ekp1d05uRlloT29rd0tfeTM1Y0V5YUduMHNlNzhLQU1OYWNhRUNLUU9BbEFjQXdWbno1TnozODZRcXZwalg2bHU4emZsMkFHNm5Ec3ZIWXpBZ2lRWm9RbHUzZDhpandGWlBLV2lRaURING9SWVgwUmdpU29LTG1sRDJNVjBmb3lSNFhfbVprczBQdW1Selh0M0NQRnQwanBiS1E?oc=5",
-  "clave": "amarelo ampliam diretrizes leis luis setembro tres",
-  "capturado": "2026-09-29",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "36e9e071ba68",
-  "fecha": "2026-09-28",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación (edición US, hl=en)",
-  "medio": "La Voz Canaria",
-  "titulo": "Canarian Health Addresses Mental Health in Madrid",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbUJtSENtLUFSenIzLXBNNWYwaFY2S2FPRGd5WjBhT3RDbzRPRmNzU2tJa2ctaVpjMDVFNFFIazdEZW15R1hIR3NuVDEtUXNiclNxajdnRFhtdkkzUVFHdkdDMU9pczVJYmRFYXI3R0xsblFkcEpXZmdOQ2NERzVpcTlQbld1V04yZ1JpaHJ4WEJycVNDVm9WOU9KRTBaLTR1VHExb2Jib1VGX1RVMndxSzZYb08?oc=5",
-  "clave": "addresses canarian madrid",
-  "capturado": "2026-09-29",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "mental health"
-  ],
-  "ruido": []
- },
- {
-  "id": "1aa587b93e01",
-  "fecha": "2026-09-28",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura de São Pedro da Aldeia",
-  "titulo": "Secretaria de Saúde amplia diálogo sobre saúde mental com população LGBTQIA+ no Setembro Amarelo",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWloxY1dJa2g0d05IT056QldnS2tISlVHakgxUmg5eXZHLWltYWZXeVB4TVFJcnpOVE5PbWNfN1lQRWZraG1xNmtGc3JBYkVOQTNpOEhkZnB4b3ZQVW1ZWVltOVNFMEEtQ0JzdHpvY1dSS2dObnUyTGdsd2ltQ1h2cWVnbHphSDUzZWNPUnJfTVpsbnlQdTYtaXpGRGZjWkFySG9KaURkRWVjZzNhXzl5S09DVWhqV2dEdzJjXw?oc=5",
-  "clave": "amarelo amplia dialogo lgbtqia populacao secretaria setembro",
-  "capturado": "2026-10-28",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "0d6a08e19508",
-  "fecha": "2026-09-28",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Cofen",
-  "titulo": "Setembro Amarelo: Condições de trabalho afetam a saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbzdSb21mbm1TRDBjNXFJa3dvWFB4aTN2Z1k5RnR6VUxrVkh0Q2xHSXdVRVI2QXltNmtKVUFTRTFLLTlOTWFRTnY2cE9aMmJLV1F2OFdLNjU0UDJORjVxNGR4RmdDYXBBTTRhT2RNSzlNVHplTnpQcmN0Sm9sZlk4LVJQYVc3UWNsWlpUZlo3TQ?oc=5",
-  "clave": "afetam amarelo condicoes setembro trabalho",
-  "capturado": "2026-10-28",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "4de9e8577ae2",
-  "fecha": "2026-09-28",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "La Voz Canaria",
-  "titulo": "Sanidad Canaria participa en Jornadas sobre Salud Mental en Madrid",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd3hBRjlRQWEwVXZ2X3p1TGRyUC1XNXNSTTB1QXZrcFJ6eDYyYVJSeVV3TExLVGlFdVlLcjhhODd2bC1qdU1QdTBFZk11cGlRQ3puaFVrS1BVQ0xnd25lTURZQi1rWFBnU1VEZkpqd0FtZG1MWURDOXRHbTMtdTZjZTYxMjVPY2JuRWYtME5KSjU2RTg3RlFhODhYTTRhdGZzWkJKNmF1dVcwdWFxWklpNg?oc=5",
-  "clave": "canaria jornadas madrid participa sanidad",
-  "capturado": "2026-09-29",
-  "puntos": -1,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": [
-   "jornada"
-  ]
- },
- {
-  "id": "9f56ad633e0d",
-  "fecha": "2026-09-28",
-  "carpeta": "01 ESPAÑA",
-  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "titulo": "El psiquiatra y la media distancia entre la oscuridad y la luz",
-  "resumen": "opinion saradomingo obituario el psiquiatra aquilino polaino-lorente ha fallecido en madrid a los 81 anos. catedratico de psicopatologia y profesor universitario, dedico 45 anos a atender a personas con problemas de salud mental . converse con el durante cuatro mananas, poco despues de que cerrara su ultima consulta. de aquellas conversaciones nacio todos somos fragiles (tambien los psiquiatras) .",
-  "url": "https://www.diariomedico.com/medicina/opinion/psiquiatra-media-distancia-oscuridad-luz.html",
-  "clave": "distancia media oscuridad psiquiatra",
-  "capturado": "2026-09-28",
-  "puntos": -3,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental",
-   "psiquiatr"
-  ],
-  "ruido": [
-   "opinion"
   ]
  }
 ]
