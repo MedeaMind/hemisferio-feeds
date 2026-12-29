@@ -1,5 +1,64 @@
 [
  {
+  "id": "3578b8ac215a",
+  "fecha": "2026-12-29",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "Muere el cardenal Julián Herranz, el psiquiatra que legisló en el Vaticano",
+  "resumen": "el eclesiastico espanol, miembro del opus dei, sirvio durante mas de seis decadas en la curia romana a siete papas y dirigio la investigacion del caso vatileaks doctor en medicina y derecho canonico, presidio el consejo pontificio para los textos legislativos tras una prolifica labor juridica en la santa sede y ademas: \"marca espana\" en la operacion del papa leon xiv: el cirujano diego gonzalez ex",
+  "url": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261229/muere-el-cardenal-julian-herranz-psiquiatra-que-legislo-en-vaticano/369379_0.html",
+  "clave": "cardenal herranz julian legislo muere psiquiatra vaticano",
+  "capturado": "2026-12-29",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "research",
+  "topic": [
+   "psiquiatr"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "d2b329a8a3c9",
+  "fecha": "2026-12-29",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "El Constitucional anula un internamiento psiquiátrico involuntario por impedirse el acceso a un informe médico",
+  "resumen": "la sala primera estima el amparo de un varon de 24 anos ingresado en el hospital san pedro al concluir que se vulnero su libertad personal el alto tribunal critica que el juez aceptara \"acriticamente\" el dictamen pericial sin verificar en los autos el informe de urgencias del dia previo y ademas: sanidad aplica desde este viernes las nuevas garantias en las intervenciones involuntarias por salud m",
+  "url": "https://www.redaccionmedica.com/profesionales/derecho-sanitario/20261229/el-constitucional-anula-un-internamiento-psiquiatrico-involuntario-por-impedirse-el-acceso-informe-medico/369383_0.html",
+  "clave": "acceso anula constitucional impedirse informe internamiento involuntario medico",
+  "capturado": "2026-12-29",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "psiquiatr"
+  ],
+  "ruido": [
+   "tribuna"
+  ]
+ },
+ {
+  "id": "bd5596f5560b",
+  "fecha": "2026-12-29",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR deals",
+  "medio": "Saúde Digital News",
+  "titulo": "Saúde mental e atenção primária precisam ser tratadas como investimento, afirma executivo da Cogna",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNX2tiY0RzMHAtV2dTOW5DZnEyZXkxYUpHV3VIQmpNUURpdkdWM0FMQVJNVXRUN0VESUI2bXR6Y1lSeUdpSmRpLTRYNXpabHNaWW1GWlMyR2hFRWNvQkcwREhyQnZGcjg3X19PTkVCblI4TlQ1UFR6T0xZdmxQT2RkQllwMTVMR2k1VGRoTHVuSzRRaVpmVUFTZjhIZGo2SkM2TWlWMEtjNk5OaktBekYyWlB4Y0hiTk5qR0VmSE52Nk16S0FTUGZibVhwOUVOZndBd2NpTkRhWHZxTWs?oc=5",
+  "clave": "afirma atencao cogna executivo investimento precisam primaria tratadas",
+  "capturado": "2026-12-29",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "98d2485d8922",
   "fecha": "2026-12-28",
   "carpeta": "01 ESPAÑA",
@@ -312,6 +371,28 @@
   "ruido": [
    "consejos",
    "claves para"
+  ]
+ },
+ {
+  "id": "de1f5a6a2cf4",
+  "fecha": "2026-12-25",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR ANVISA (sustituye al feed de gov.br, que rechaza conexiones)",
+  "medio": "Portal SGC",
+  "titulo": "Psicóloga dá 5 dicas para quem deseja cuidar melhor da saúde mental em 2027",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaGtfdS1iZ2NaMjVWNUpvSGkwdjBVY0VSRGVTQTdWR2N6Skl5MTBNUVpuTnF0YXdIeU9LTGxkQ2RJbDZKdkNFbXNLdnRMNlhXdE9vNFZ3M01zX0pqZi1jTjBjNUR4MDdud2JYLXlvRUMxSFpOMzFGanM4RUZlT3VOSFpQcmZqS2RnR1FoNUg4ZjFObXAycEtiblhnRGY3NkM1NXI3TzZ0LXJfb1JpU1MzLQ?oc=5",
+  "clave": "2027 cuidar deseja dicas melhor psicologa quem",
+  "capturado": "2026-12-29",
+  "puntos": -1,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental",
+   "psicolog"
+  ],
+  "ruido": [
+   "dicas"
   ]
  },
  {
@@ -4800,6 +4881,25 @@
   "categoria_auto": "otro",
   "topic": [
    "caps "
+  ],
+  "ruido": []
+ },
+ {
+  "id": "790125385427",
+  "fecha": "2026-12-10",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR ANVISA (sustituye al feed de gov.br, que rechaza conexiones)",
+  "medio": "Folha de S.Paulo",
+  "titulo": "Opinião - Virada Psicodélica: Neurobióloga prepara teste com ibogaína para dependência química",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX2wxZ0VIemZ6cm41U2xmeUtNY0w4emUyb2ROTkdIMjRIcUVwSEZhYmRyckdqN1RadkJtM0V3aVY3bDF6QW1HZTVIdGVMREY3YUh0aFFMdkNsX1lzU2NtWkhaWnNJcEIzM0lPYTRGdFhhX3Jmdm9PY2V2QkpBeEJDbFJGaER1RUZ1MFNlTnkyUlBUQkxUZDFfelczMFl0ejVoSHFRSDkxNXNEZDFQR1VfNkVnZWEtYXFzWlFVTmZTMk1mOHJWSzFsQ3pMTnVrZw?oc=5",
+  "clave": "dependencia ibogaina neurobiologa opiniao prepara psicodelica quimica teste",
+  "capturado": "2026-12-29",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "psicodelic"
   ],
   "ruido": []
  },
@@ -35866,566 +35966,5 @@
    "saude mental"
   ],
   "ruido": []
- },
- {
-  "id": "333eefd1671d",
-  "fecha": "2026-09-29",
-  "carpeta": "03 BRASIL",
-  "feed": "Conselho Federal de Psicologia",
-  "medio": "Conselho Federal de Psicologia",
-  "titulo": "CFP Divulga: Coalizão Brasileira pelo Fim da Violência contra Crianças e Adolescentes lança Plataforma INSPIRE Brasil",
-  "resumen": "o conselho federal de psicologia (cfp) integra a coalizao brasileira pelo fim da violencia contra criancas e adolescentes, espaco articulado que reune cerca de 90 organizacoes, entidades, universidades, coletivos, movimentos e redes de atuacao nacional. a presenca do cfp na … o post cfp divulga: coalizao brasileira pelo fim da violencia contra criancas e adolescentes lanca plataforma inspire brasi",
-  "url": "https://site.cfp.org.br/cfp-divulga-coalizao-brasileira-pelo-fim-da-violencia-contra-criancas-e-adolescentes-lanca-plataforma-inspire-brasil/",
-  "clave": "adolescentes brasil brasileira coalizao criancas divulga inspire lanca",
-  "capturado": "2026-09-30",
-  "puntos": 11,
-  "prioridad": "A",
-  "categoria_auto": "producto",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "7eca74716426",
-  "fecha": "2026-09-29",
-  "carpeta": "03 BRASIL",
-  "feed": "Medicina S/A",
-  "medio": "Medicina S/A",
-  "titulo": "Novas regras do CFM exigem médico exclusivo para exames e procedimentos sob sedação",
-  "resumen": "exames e procedimentos medicos realizados fora do ambiente hospitalar passam a seguir novas exigencias de seguranca. o conselho federal de medicina (cfm) publicou a resolucao cfm nº 2.471/2026, que atualiza as regras para procedimentos diagnosticos e terapeuticos realizados sob sedacao em regime ambulatorial. a norma estabelece requisitos minimos de estrutura, equipamentos, monitoramento e assiste",
-  "url": "https://medicinasa.com.br/cfm-anestesiologista/",
-  "clave": "exames exclusivo exigem medico novas procedimentos regras sedacao",
-  "capturado": "2026-09-29",
-  "puntos": 9,
-  "prioridad": "A",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "terapeut"
-  ],
-  "ruido": []
- },
- {
-  "id": "b3ab60d3b2da",
-  "fecha": "2026-09-29",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "SMETAL",
-  "titulo": "Saúde mental em espera: STF prorroga suspensão de multas da NR-1",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNExRQUhNdkZEVUpLNXQ5Z3pYcmJJZV9jLXBLdm5WYndkcklMMkJPV2FnY3ZTWEJsVTlhaDZ0bDl2WnJ1bVlPNk5hWnh4T2otQmNsT1JPdnJHWWdVRzJlWUhyWFBySmRCdkV1OUwyNTF2dUtyRnR4NU9RenR2a1N6MU1KU0VWNDJqLWpUMi12SkM5eVRqdDlCZVlIZw?oc=5",
-  "clave": "espera multas prorroga suspensao",
-  "capturado": "2026-10-05",
-  "puntos": 9,
-  "prioridad": "A",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental",
-   "nr-1"
-  ],
-  "ruido": []
- },
- {
-  "id": "7e46c15e75f1",
-  "fecha": "2026-09-29",
-  "carpeta": "01 ESPAÑA",
-  "feed": "infosalus.com",
-  "medio": "infosalus.com",
-  "titulo": "La pérdida de bienestar asociada a insomnio subclínico supone casi 6.500 euros por persona y año, según estudio de Cigna",
-  "resumen": "la e-health manager de la compania aseguradora cigna healthcare, la doctora daniela silva, ha senalado que la perdida de bienestar asociada al insomnio subclinico o leve \"equivale a dejar de recibir 6.407 euros al ano\" por persona, lo que afecta al 37,65 por ciento de los espanoles, dato que ha extraido del estudio propio 'impacto socioeconomico del insomnio en espana'.",
-  "url": "https://www.infosalus.com/salud-investigacion/noticia-perdida-bienestar-asociada-insomnio-subclinico-supone-casi-6500-euros-persona-ano-estudio-cigna-20260929132418.html",
-  "clave": "asociada bienestar casi cigna estudio euros insomnio perdida",
-  "capturado": "2026-09-29",
-  "puntos": 8,
-  "prioridad": "A",
-  "categoria_auto": "research",
-  "topic": [
-   "insomni"
-  ],
-  "ruido": []
- },
- {
-  "id": "b09a5ef88107",
-  "fecha": "2026-09-29",
-  "carpeta": "03 BRASIL",
-  "feed": "Medicina S/A",
-  "medio": "Medicina S/A",
-  "titulo": "Unimed Porto Alegre amplia gestão do cuidado de crianças com TEA",
-  "resumen": "a unimed porto alegre firmou uma parceria estrategica com a neurosteps, empresa de coordenacao do cuidado e gestao de terapias para pessoas com transtorno do espectro autista (tea) e outras condicoes do neurodesenvolvimento. a iniciativa tem como objetivo aprimorar o acompanhamento terapeutico de criancas cuidadas pela cooperativa medica na casa tea. “esta parceria representa um […] the post unime",
-  "url": "https://medicinasa.com.br/unimed-casa-tea/",
-  "clave": "alegre amplia criancas cuidado gestao porto unimed",
-  "capturado": "2026-09-29",
-  "puntos": 6,
-  "prioridad": "A",
-  "categoria_auto": "partnership",
-  "topic": [
-   "terapeut",
-   "autis"
-  ],
-  "ruido": []
- },
- {
-  "id": "8a91d38db422",
-  "fecha": "2026-09-29",
-  "carpeta": "03 BRASIL",
-  "feed": "Conselho Federal de Psicologia",
-  "medio": "Conselho Federal de Psicologia",
-  "titulo": "GT de Solução Consensual de Conflitos avança na revisão da Resolução CFP nº 07/2016",
-  "resumen": "o grupo de trabalho (gt) de meios de solucao consensual de conflitos reuniu-se na sede do conselho federal de psicologia (cfp), nos dias 10 e 11 de agosto de 2026, para analisar as propostas enviadas pelos 24 conselhos regionais de … o post gt de solucao consensual de conflitos avanca na revisao da resolucao cfp nº 07/2016 apareceu primeiro em conselho federal de psicologia .",
-  "url": "https://site.cfp.org.br/gt-de-solucao-consensual-de-conflitos-avanca-na-revisao-da-resolucao-cfp-no-07-2016/",
-  "clave": "2016 avanca conflitos consensual resolucao revisao solucao",
-  "capturado": "2026-09-30",
-  "puntos": 6,
-  "prioridad": "A",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "2c448e76db4a",
-  "fecha": "2026-09-29",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "bra1.com.br",
-  "titulo": "Advogada lança livro 'Burnout tem lei' para orientar trabalhadores sobre saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNekFLTFgwTXB3RDVXQ0VDejM3YTRVZmZnNVFGVlZVWnJKZnlORkNoWjNOZ1lpRDFOdFc1MVpwanpOdDVtUzlCWFo0OW5UWFUzMl9HVnRlTm5FYU4wSWZ1cFdLd2xTUzVuYl92bk9GY2ZuZzlDNkVONVdTVFJ0QmkyT1FiOFY1Mmwtb0pHVWNoQWMwRnE1QnVXaE54UXpZR2NKLXRGR2dtTTRwNm5tY0RfTnYwc29TNzlvUEoxdnMxQTVIUFZZMzJRY09hcw?oc=5",
-  "clave": "advogada burnout lanca livro orientar trabalhadores",
-  "capturado": "2026-09-30",
-  "puntos": 6,
-  "prioridad": "A",
-  "categoria_auto": "producto",
-  "topic": [
-   "saude mental",
-   "burnout"
-  ],
-  "ruido": []
- },
- {
-  "id": "f1dec36d3ebf",
-  "fecha": "2026-09-29",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "diariojunio.com.ar",
-  "titulo": "Salud mental: el Municipio lleva dos meses sin responder un pedido de informes sobre sus programas y recursos",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUhiTVNsNGYtek03cFNJSG1IUXFxam9FTXVSaXBUVWZYVmR1QUgyMGEwQ01YUjNxaExYRGRsOVVuQjNTU2VHcHFLcnRVNW9NMGxtNXZQRkx4OUVFVTBfY2tmazZJVkFEbGZoUzE5VWs5S191Rko4TWdndl9CMFZiZnc3Z0VMTmRGUFVnWlBabFFSdUp6NUthRjBSZmxXaDdlWGNmVmpLLTdPWXFrZkxWcG5LeV82NWF6U3BkT0Rob1dtUlJyclhCQ25MVTJFVjlISENNRWJHUVZNdV9Kbi1KMQ?oc=5",
-  "clave": "informes lleva meses municipio pedido programas recursos responder",
-  "capturado": "2026-09-30",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "research",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "3c80b7d3c69a",
-  "fecha": "2026-09-29",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Federação das Indústrias do Estado do Ceará",
-  "titulo": "Sindialimentos realiza workshop sobre NR-1 e saúde mental no trabalho - FIEC",
-  "resumen": "sindialimentos realiza workshop sobre nr-1 e saude mental no trabalho fiec - federacao das industrias do estado do ceara",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQlRUTkVoMEJjUEZ0eTNpTUhJeEtYbDBqZlVHUGhRWlFaMGY3aS02dEczNDRTY0lST3plQ0Jnc2NaclFIbmZBZkZVcDVTa2lCYm5mbS1zRU1DQ0xKS2ZmVG1rU1ZhNXp0YUZQNDZ2TDcwOXVmWVNZR0N3V0ZPZnZkQXBnX1NVYXhLNEthQm5Qc1MzWWRtNndONzZpRThvSk53eTFqcHJLQk8ySkZaVWN4T2hmdHc3dE0?oc=5",
-  "clave": "realiza sindialimentos trabalho workshop",
-  "capturado": "2026-10-01",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "saude mental",
-   "nr-1"
-  ],
-  "ruido": []
- },
- {
-  "id": "89070bd82abc",
-  "fecha": "2026-09-29",
-  "carpeta": "03 BRASIL",
-  "feed": "Medicina S/A",
-  "medio": "Medicina S/A",
-  "titulo": "Hospital cria protocolo para diagnóstico do câncer de pâncreas em 72 horas",
-  "resumen": "curitiba ganhou um servico inedito voltado ao diagnostico rapido do cancer de pancreas, um dos tumores mais agressivos da medicina. o pancreas one-day clinic, programa de atendimento do hospital nossa senhora das gracas, em curitiba, e o primeiro do sul do brasil com protocolo acelerado para diagnostico e definicao do plano terapeutico de doencas pancreaticas […] the post hospital cria protocolo p",
-  "url": "https://medicinasa.com.br/pancreas-one-day-clinic/",
-  "clave": "cancer cria diagnostico horas hospital pancreas protocolo",
-  "capturado": "2026-09-29",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "terapeut"
-  ],
-  "ruido": []
- },
- {
-  "id": "218bccfe8538",
-  "fecha": "2026-09-29",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "Gemma, la estudiante de Enfermería que busca mejorar la salud mental en la profesión: \"Necesitamos tener comunidad\"",
-  "resumen": "durante sus primeras practicas, gemma fue testigo de los efectos que la carga asistencial tiene en los profesionales sanitarios. esto le ha llevado a impulsar un espacio para compartir experiencias y ademas: sara, la enfermera que entra a medicina desde un master: \"quiero hacerla en 4 anos\"",
-  "url": "https://www.redaccionmedica.com/formacion/estudiantes/20260929/gemma-la-estudiante-de-enfermeria-que-busca-mejorar-salud-mental-en-profesion-necesitamos-tener-comunidad/353489_0.html",
-  "clave": "busca comunidad enfermeria estudiante gemma mejorar necesitamos profesion",
-  "capturado": "2026-09-29",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "0bbcc6efdc8f",
-  "fecha": "2026-09-29",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES deals",
-  "medio": "Cope Ronda",
-  "titulo": "ARPEM convoca en Ronda su primera marcha por la salud mental el 18 de octubre",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdi1jRG92TWZFV1BlNUVvZHRaU1NWR2pTNzlVRW9XNkgzV0JGWmtZWklrM3pVd0plVUhsQ2k1T1lDbHFudFItOFpoR25OR3RZY252OENxWEduN21qTGpfMmlfTWhoTVRzMENFQU1nLUVPaS1kbjhOZUV3aXljTEtYaHNKVGFndw?oc=5",
-  "clave": "arpem convoca marcha octubre primera ronda",
-  "capturado": "2026-09-30",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "b568ab18dc55",
-  "fecha": "2026-09-29",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES deals",
-  "medio": "Nueva Rioja",
-  "titulo": "Más de 100 estudiantes participan de las Olimpiadas de Salud Mental en La Rioja",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcGZFWUEzUVMzRW5Bcm1fMzdDT3N3bTV0Yl9QUExSUVFLR0kzQmQxNzRoWXA5TE1SRFJ5c3BaXzRzb3NHc2JuZXZQY1ZyZVAtSWpZaUNwYjdycnVIWS1ueGtMcmlEUmJaOGdCZnprNlNnWWpVUmdyay1DTTRHTWhYN1VaQl9hd19pUFZRa3oyeXpYR1JZX3dNZl9sNHMyWlJFQVk4aHNPM2h2M3ZlSksyQ3lRQdIBswFBVV95cUxOcGZFWUEzUVMzRW5Bcm1fMzdDT3N3bTV0Yl9QUExSUVFLR0kzQmQxNzRoWXA5TE1SRFJ5c3BaXzRzb3NHc2JuZXZQY1ZyZVAtSWpZaUNwYjdycnVIWS1ueGtMcmlEUmJaOGdCZnprNlNnWWpVUmdyay1DTTRHTWhYN1VaQl9hd19pUFZRa3oyeXpYR1JZX3dNZl9sNHMyWlJFQVk4aHNPM2h2M3ZlSksyQ3lRQQ?oc=5",
-  "clave": "estudiantes olimpiadas participan rioja",
-  "capturado": "2026-09-30",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "fa7d4478ca23",
-  "fecha": "2026-09-29",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "eldesconcierto.cl",
-  "titulo": "Colegio de psicólogos exige no recortar presupuesto de salud mental ante crisis que vive Chile",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZkFHLWRlMUJiazl5SFhxaWJqdC1qMUNYbURrMld5cGllNXJpbnc1NkJpRC13ZXJDLTVWQzZFS3Zrbl9ZSEtSaWhIbjdLbDN1bmtnd1VtdmpYY1VldXAydDdUU1pEMDc2a1pUYVlQWDNrYzc0cnN2R21DNkR5VVVKNlh0ODhFRDVucElGUEhiZlZIYzJVcWZGTmNkU2NLSDJIQjdTRjJNbV8zczlUaEE5eTBhN1pHM0FxNmstQm1WNHRjcTc2a09QMQ?oc=5",
-  "clave": "ante chile colegio crisis exige presupuesto psicologos recortar",
-  "capturado": "2026-09-30",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental",
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "c956ded3c8a7",
-  "fecha": "2026-09-29",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES deals",
-  "medio": "Ronda Directo",
-  "titulo": "ARPEM convoca en Ronda su primera marcha por la salud mental el 18 de octubre",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVGFHemtUVkM4cDlBeTJWV0J4N1hPSTAxV3I3NWY3eldodlFEYkdNc01pOEVuZEw4NFpyNlJCYkxYdkNqX1VqWUx4QjVfQW05ZDd5OF9YUEJFanI1WFBPVnRsS0VKd0F0QlptZUJ1QXVsMXp2SnJOM0NENXpkanVTZ0RqOUJiWWNqZFlr?oc=5",
-  "clave": "arpem convoca marcha octubre primera ronda",
-  "capturado": "2026-10-01",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "94289f03b5c3",
-  "fecha": "2026-09-29",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "El protocolo pionero de un psiquiatra español contra la depresión: \"La neuromodulación ya está desplazando a la farmacología\"",
-  "resumen": "alvaro moleon, director medico del instituto andaluz de salud cerebral, ha desarrollado una serie de recomendaciones basadas en el uso de la estimulacion bilateral secuencial",
-  "url": "https://www.redaccionmedica.com/innovacion/20260929/el-protocolo-pionero-de-un-psiquiatra-espanol-contra-la-depresion-la-neuromodulacion-ya-esta-desplazando-farmacologia/354055_0.html",
-  "clave": "depresion desplazando espanol esta farmacologia neuromodulacion pionero protocolo",
-  "capturado": "2026-09-29",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "psiquiatr",
-   "depres"
-  ],
-  "ruido": []
- },
- {
-  "id": "05c0f3f1eabf",
-  "fecha": "2026-09-29",
-  "carpeta": "01 ESPAÑA",
-  "feed": "https://www.consalud.es/rss",
-  "medio": "https://www.consalud.es/rss",
-  "titulo": "avances | Investigadores del CNIO descubren una diana terapéutica que abre la puerta a prevenir metástasis cerebral y evitar recaídas",
-  "resumen": "avances: investigadores del cnio descubren una diana terapeutica que abre la puerta a prevenir metastasis cerebral y evitar recaidas",
-  "url": "https://www.consalud.es/pacientes/pacientes-avances/investigadores-del-cnio-descubren-una-diana-terapeutica-que-abre-la-puerta-a-prevenir-metastasis-cerebral-y-evitar-recaidas.html",
-  "clave": "abre avances cerebral cnio descubren diana evitar investigadores",
-  "capturado": "2026-09-29",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "terapeut"
-  ],
-  "ruido": []
- },
- {
-  "id": "3bd0e297d040",
-  "fecha": "2026-09-29",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES deals",
-  "medio": "Medios Provincia",
-  "titulo": "Comenzaron las Olimpiadas de Salud Mental para promover la prevención y acercar espacios de ayuda a los adolescentes",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWlJXeDJaSGNFTzBLbFRQMlo1UFhyVFhwY3Z1WWNKWjZ4R0xCMElzNUhuLVpXdkRyQzNNODhUZW9SMC0zekxUQUZEVjExMkhGRENCVHhaX0I1RVNOQWtqamg3X3prYnppMHVNS2R4MXJ3V0phckNwX3JMMFR4RmZVUnpQWEloWEd4Vnhhb3hLVkNhc3ZCY2piMmdWVVNtR0ptNk1BYlE2OWVFSHJaNFljYXFRdFA3eU8tc0VvSC13Q25HWE5CRi01S055TElkeE0teWZDX1NFVGpuSGhTVjRLaDVOZlI5MS1fRkl2OFFZZ3gzcU0?oc=5",
-  "clave": "acercar adolescentes ayuda comenzaron espacios olimpiadas prevencion promover",
-  "capturado": "2026-09-29",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "d93f0a7ba7d8",
-  "fecha": "2026-09-29",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES deals",
-  "medio": "Medios Rioja",
-  "titulo": "Comenzaron las Olimpiadas de Salud Mental para promover la prevención y acercar espacios de ayuda a los adolescentes",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTkpBR1F4UkZCNEI5Z0x5N0RUbXB6ZGREcG9TdVRac3hIYkNaTjRjMHMxcHQ1UHpsd0o2QUlLd2lTdDFzNEg4S0dMOVFOYXFPa1BvMGQ5ZENONDlCX0U5QXlwRG93ZUZKeGdLb0Z3aXdxcWZkbFc5NHZJU2NFUldzVXJNMTFmM29sVWxVMW9YOGFtWlJUMWpmV2pvN0RvQmlGU2V5TjBWZ0lLSDZJUjZNajBIU09GeUVHWHFDWjZFZmxLdEhoeXNQTU9VWUtkVndNbGt1VFRjeVBjU1BQ?oc=5",
-  "clave": "acercar adolescentes ayuda comenzaron espacios olimpiadas prevencion promover",
-  "capturado": "2026-09-30",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "8764af5b22b0",
-  "fecha": "2026-09-29",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Sindicato Médico del Uruguay (SMU)",
-  "titulo": "Recibimos y publicamos: Comunicado de la Comisión Nacional de Contralor de la Atención en Salud Mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUWo4ZzF2RnV0MzlOdExIUWo0azdGak9aWkhSTk9aNmdaZ2oyTFZfdGg3ZFpOYS1XdkhURE1iSDBqSEhVRE5YeFh0b1I0M0UtSHFhckUyZTdYV0U4bElpYnhFXzZwd3plelpCNzVyUHNzc2Y1Q1VFOGlXQlFSOUtwZ1RYeWdJQ1ZfN29qMm00N3pzaEhSdm1jWDhLMTRDR3FzdDJ2M3cxQ1U?oc=5",
-  "clave": "atencion comision comunicado contralor nacional publicamos recibimos",
-  "capturado": "2026-09-30",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "a2b18b7dd6d9",
-  "fecha": "2026-09-29",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Gobierno de Tierra del Fuego",
-  "titulo": "EL ÓRGANO DE REVISIÓN DE SALUD MENTAL REALIZÓ UN NUEVO PLENARIO EN LA PROVINCIA",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPczFmVHJ0T3hTYnFxNVlZRkdrb05ZZ2tlODVfSXg5RmdTdFZ0Q25TMElndlBTaWtYX2xsa0x6NXFKS1dxYndPT3NMdEtTLU4tZnJUcnZUSUk2aG1DMERiSkdMV19QR2V5NEVtM2w2bmVsanFRTTZ5WVc2RUk5RDNJaEt5Yl9vWUhtUVl4eGhKYXlFdWkxYm5hNVVadm1Hb3Y5ZjJKTE9XcjNKUlJkWkhBLUZac28tZ0laN0M5M1ZNX0JvOFEwdmxxSHpn?oc=5",
-  "clave": "nuevo organo plenario provincia realizo revision",
-  "capturado": "2026-09-30",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "739d7d8936ff",
-  "fecha": "2026-09-29",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Tabasco HOY",
-  "titulo": "Proponen reforzar la atención de salud mental en menores de Tabasco",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRmJ6Tk5OUEJQa3I1TVR1WHd1SWtDUXdwVFpfZnEwQmhyWE5yS0hhclRPUl80R3RFNGh4VzJjVjBhVGY5Xy05R0ZKU293ZVMxbEJJN3F1SklHb3VOUmRMY2dyZVFkUXhMX0VsN0NvMnBScnVoYTNQQUVnNHlqWXVSU0JIVnBncjRrZ3lWTDZhVDRpX2JCd0Z3N01UTQ?oc=5",
-  "clave": "atencion menores proponen reforzar tabasco",
-  "capturado": "2026-09-30",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "d5e840dd91fc",
-  "fecha": "2026-09-29",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura de Lorena",
-  "titulo": "Prefeitura promove palestra sobre Saúde Mental voltada para as mulheres",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa1dFRF9ham5sNlY1Z0dROUhwbmFvb1pXblN4RzZZTVJIemliaUdzM0FfdnVIaTdqZEdZeFdHaU02S1YtS1R0NWhDTXJlYjdHR0s0VlRwMXhQYjNNYmdfWHFweUJTaHpiUnRDaENubFkxMDZOMTVQMFNIVWxDNm9fRTJYWXdlbzdqNlpEVXIxSHpzUkYzMWtOOURpb2dWbE9aWWctSGxqLVRCbG0yRXZnT2ozcXRTN0hadHdLSTNmREtUNTZtdlp6MngwOFg?oc=5",
-  "clave": "mulheres palestra prefeitura promove voltada",
-  "capturado": "2026-10-28",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "028bf4a2378b",
-  "fecha": "2026-09-29",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura de Maricá",
-  "titulo": "Maricá amplia ações de conscientização sobre saúde mental no Setembro Amarelo",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY3dyZ3NFNmR6dUZkTEdoVWRwSUlPaEptY0wwYmQ3bExxSDZTeFJ2UE9tU2p6YmxtNWNMUEVMTklaRnRfblZHdkNTYnQ4Q1kxa1NkVkpTaWxmeHNQYW5XOWNfVjhSYmdnNWdHMEpiTVl2emhwWU1nV2M2SE9lbU9OTnZ5dXFLMjhSVGE1Rnl1R3NiTzNMYXNsQVBjdXN4LWVRX1h5M2Z6S3pKSkpTS2J5dWs0d1lMQQ?oc=5",
-  "clave": "acoes amarelo amplia conscientizacao marica setembro",
-  "capturado": "2026-10-28",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "fb23062c2bf2",
-  "fecha": "2026-09-29",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura de Maricá",
-  "titulo": "Maricá promove atividade sobre saúde mental e valorização da vida no CRAS São José",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMDZ2WWNLd2loQzhnSGFWWm96MW4ydUFKMUtvc1hKVWZHZGh4T1BXRVVDOTloM1E3S1RPZ1NaZFVIdWpJNmVRaWxXRDc5TjNtczZSajRkcW82WTBSNEUxdXByeGpEaThGRUJIV0dXSnVRZ2ZKWnRTMXB4U2NvTTNMNFFfUERQbEJxbHREZmlCeEY3ZThTa25TaGd5anJvM3hNQ3VrcTZuSzFHdlVCRHZYdmktS1dSTHJ5RHo1Yw?oc=5",
-  "clave": "atividade cras jose marica promove valorizacao vida",
-  "capturado": "2026-10-29",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "fa6532d5f014",
-  "fecha": "2026-09-29",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura de Palmas",
-  "titulo": "Alunos da Escola de Música da Guarda Metropolitana participam de sessão de cinema e dinâmica sobre saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRjFoZ2J0ckRzbHdlcU5kbG9sS3M4QndPRDRmbHJ1bW5SU2dfYXVYdEpGYy1FVUNEb25tSWFvb0NZeG9TOUUyRVhxYk1Pa3p4eGR2Tzh6clVmVWd1UTA4Q1FEU3lvWTVBTWI1bVBvX1dGeW5NOXhlVUZEQ0kycHRwN1h2WFFXQzV2bkMwR0NHRGstdTd4QThCV0xmZUpZdFo1dGxVT0YzNVI3eXZkME5ycWVtS253YTBZSU9PVlRlQWRvdFpGWG9DYXpuZ3A2TUZDVFZOQl95bFRCdG44Z2xsNTZKcHVFMDA?oc=5",
-  "clave": "alunos cinema dinamica escola guarda metropolitana musica participam",
-  "capturado": "2026-11-20",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "ee77ecfce776",
-  "fecha": "2026-09-29",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura de Lorena",
-  "titulo": "Prefeitura promove palestra sobre Saúde Mental voltada para as mulheres",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdERYYXhJWHdWanZLVGpseHhUQ1NIdDRmeHFfU19hejdZMFk1S0p5V1U0Nk11NS1sUHhVM1NIMlhTZHA2TWxza1BTNjZ1MWRQQVRna19BaEhBTUpEZERtMnBnazFFbWxaaEh5eERtMkFzUng2bWF5c3dhR01iUWU4NFFxZ1R3OTF5c1o4eHFYX2VaOFlqcFNXbXp5M0N4NWg0UHJvYUJYMTBLdFliUV9wYm1zNTJ2cDVtSG1TRF85VTdGSkNIMWhyek9uUQ?oc=5",
-  "clave": "mulheres palestra prefeitura promove voltada",
-  "capturado": "2026-12-05",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "8dd1b49bd000",
-  "fecha": "2026-09-29",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES deals",
-  "medio": "Andalucía Información",
-  "titulo": "ARPEM y FAISEM presentan la I Marcha por el Día Mundial de la Salud Mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSnVpR2dvMXp6LW9jclVndHZwX0s3c3NrT1gzUHJteERqX3BSanAxSmtZbWJObkFPOEFDMGhuT0RDY1JZLVhkUjBIWml1SWpaaXlFWHB3cFJnMmt6VGNCY1dONFA3MFNpNDB0SEVBdkNQbmZEamdNa2w5WExCQVpWTW9hNGVIRDB1a0xhbVFSdG13VExNRFlvWnNFVmNNM0h2ZUMzdy1pbzhJdHRfOVdUSFVoMFRJQ25aNDdmQmxMZjVXeU9TRG1ybEVYdm9sRUHSAdQBQVVfeXFMTVVtcjFwbXRrcGZMbk13OG5iMmVXS1JyVHB2ZTV5VzlLOEhaOFpLRmtzTDVVREpRQ2tYUU16Z3p0TjFqMEpRSVZLTXZOTWtTSXhmZFRzeExBaEZrcWYweHlST2JTN19TeUt5NDg3QUNseGxvYzJfNWdmNmc0bHRLN0ZaRkxkcXdCbkFYbkdwc1o1ZEhObVZzZlNhcG1EWEtxbHY1SXJXM1JTNHZFQzZ5SjctU3FpVDNTSXZUM2lGQ08zcm5nYjlZZFFEVVFkaW4wY0J2MXI?oc=5",
-  "clave": "arpem faisem marcha mundial presentan",
-  "capturado": "2026-09-30",
-  "puntos": -3,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": [
-   "dia mundial"
-  ]
- },
- {
-  "id": "cb4b75f96236",
-  "fecha": "2026-09-29",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES deals",
-  "medio": "Andalucía Información",
-  "titulo": "ARPEM y FAISEM presentan la I Marcha por el Día Mundial de la Salud Mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaHBWYllFcTJodE5sZ3ZnRjltWXRDckoyUTBmZ3g4XzN6cW91UEhpNHc2QloxekdDN2RjRFJKckNxZ0xpcWlydmxoaHZ6bWZzeEVaZnVLNm1vUXQ4WTZWUTNKaHdpbVZPNENrUjZzRU9NaFVOaEhGTjV4RVlKZC1yRWpCWWpBNV8wanRXYjVrS05FSURnMWM2eGZSLXdiUUt6QTl0TGZaLVhta0Q4MmJTLTBPT0kxNzI2dnBLOV9HNGdySTjSAcgBQVVfeXFMTjZkMS0zdkx2S2g5QmlQWVBPRjl3SkNaSnBXQWlIZHQzR21lYmpBRTJnMDRXdXNQbHhFREhVZUZENEpEOEs2Ny16VFRlSHNCaXBMano0dWJzejBjWW1Xd2dxQ1l6M3NXSEs4c0dZaGdfNEhTRzZ6bzd3VkNfeWRjVHFMTG1wRzA0WHBIQ0Z0WF93azQ0dWdNVVFrTVRlTC1pQzJLTlRpbHNCZW54N09wWGtCbTVtZEpiUFR1b0EtVVYxN25kUnF0OVc?oc=5",
-  "clave": "arpem faisem marcha mundial presentan",
-  "capturado": "2026-11-26",
-  "puntos": -3,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": [
-   "dia mundial"
-  ]
  }
 ]

@@ -1,5 +1,5 @@
-# Hemisferio — señales 2026-12-20 → 2026-12-28
-70 ítems con tema salud mental de 1196 leídos · 67 historias únicas · A=10 B=19 C=38
+# Hemisferio — señales 2026-12-21 → 2026-12-29
+65 ítems con tema salud mental de 899 leídos · 63 historias únicas · A=9 B=16 C=38
 
 ## PRIORIDAD A — hechos con datos (leer artículo completo)
 - [2026-12-22] [03] **CNPJ Técnico: o que psicólogas e psicólogos precisam saber** — Conselho Federal de Psicologia · cat≈regulacion · 10 pts
@@ -11,8 +11,6 @@
 - [2026-12-21] [01] **Sanidad estima que hasta un tercio de los niños de entre 12 y 16 años se ha autolesionado** — infosalus.com · cat≈sistema_publico · 7 pts
   el ministerio de sanidad estima que las autolesiones afectan a un tercio de los ninos de entre 12 y 16 anos, aunque afirma que no existen cifras oficiales que permitan calcular la magnitud del problema, los estudios real
   https://www.infosalus.com/actualidad/noticia-sanidad-estima-tercio-ninos-12-16-anos-autolesionado-20261221125635.html
-- [2026-12-20] [05] **Rehabilitan Clínica de Salud Mental de Coatzacoalcos con inversión de 600 mil pesos** — Diario del Istmo · cat≈deal · 6 pts
-  https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSzJadl91VDJZRUdtM1oxeElRa0FQU1FYbXhzYWFIal90N1JjZUJlLWhBaFBFNEM5T3VJQ2RTYlg4M1owY3pvVUlSQkxzV2ZtejBsMUk5amJ5dE4wQndmeDkyTEJXaWJwSmgyMUo2QXlrNm1TVTNQZWI2WGsyQldhaUN5ekFKRnYweWtLNnVXYTRFa2Q3MzE2ZklIU1lDRE1KaVNRTlZEelpfT1N1Z20wZ3ZtMlV5eHBJZHNCNGpZamFBOVpwQUdmQlJaaEwyaVN3TmtCX09zNXB0ckU?oc=5
 - [2026-12-21] [01] **El Congreso vota el 'plus' para médicos jubilados y nuevos permisos por eutanasia o cuidados paliativos en 2027** — Redacción Médica - Home · cat≈regulacion · 6 pts
   los parlamentarios debatiran estas medidas este martes 22 de diciembre se trata de la ultima sesion del hemiciclo antes de la constitucion de las cortes generales y ademas: farmacia, enfermeria y psicologia: el peso sani
   https://www.redaccionmedica.com/politica/20261221/el-congreso-vota-el-plus-para-medicos-jubilados-nuevos-permisos-por-eutanasia-cuidados-paliativos-en/368939_0.html
@@ -29,9 +27,6 @@
   https://news.google.com/rss/articles/CBMikwJBVV95cUxOaWg2NkdaOWczTnFaNGoxdU1tVVc4Y0dLaF9hUGlvYndvZjBDb2dfb2pRNmg2Y1ZWOUxFRzd5TlBfRjlJbHN4TG1NTF9FZ3lwdFJaVFQ4bzJnNmdtbWdjVlJHclItYm5VME5qYTV0QVhtVzZrVVU3blBsLVBoY0RHYy02WWdjQnVCUUEyZllEQkZRcl9WNERxTHY4NDktNUpoOE41UTktWVlIODJKa183amJQVm5EbEVqUmxVenRKV25nLUJaOFJmQnlQNjgwS1pIZjRLcDRtMUlHTWhmRDZZUGhKWkZvUnpZemtNZGVodWRXeWExQzBoODlXdjZfZnN5QkN5dFNzengzMWtqcjJwaUVBa9IBmAJBVV95cUxQZF9FLUQtSlQ2MjRmNWQwSC13UmJvUTAwVDZRZi1NdTdyQnk1VjFBbzZ0bnNBUjVQSWRkZWgxN0xWSGVBYmVXQVpEX05Ob1pNMl9xUDB5VFZxSEh3ZC1MOFV0eF8yTi1tck4zZ21ZY0ZUN1cwVjEyeEsxLVZiY29LOFYtZ3J3d3dnbUFBLWYzeTF1TW1qMThCRlBWUERLYmVNdkN6QVNQTzFNci1XdGxLR1FhZWxQN2FldHd4ai13SHpIUGhsVmpwMVNSX1ZNUlAxbHYxY2FxTlNtQllPQk82VjQ2dWl2ellMZWQzNGxXMVJHekxzS0l5RlFoMldXR2NjSWU3WWxwTnBDRHdSeWZWY2xySmhvOV85?oc=5
 
 ## PRIORIDAD B — contexto útil
-- [2026-12-20] [01] **El inesperado hábito de los estudiantes de Medicina con una enfermedad grave** — Redacción Médica - Home · cat≈research · 5 pts
-  un estudio publicado en bmc medical education revela que el 30,1 por ciento de los futuros medicos adopta un perfil evitador cuando una patologia severa afecta a su entorno o a si mismos aunque la mayoria busca informaci
-  https://www.redaccionmedica.com/formacion/estudiantes/20261220/el-inesperado-habito-de-los-estudiantes-medicina-con-una-enfermedad-grave/368892_0.html
 - [2026-12-21] [01] **Sanidad publica dos guías para abordar las autolesiones en jóvenes y facilitar el acompañamiento desde su entorno** — Gaceta Médica (+1 medios más) · cat≈research · 5 pts
   estudios nacionales estiman que las autolesiones afectan al 12-15% de las personas de entre 18 y 30 anos y hasta a uno de cada tres adolescentes de 12 a 16 anos the post sanidad publica dos guias para abordar las autoles
   https://gacetamedica.com/politica/sanidad-guias-autolesiones-jovenes-acompanamiento/
@@ -58,14 +53,6 @@
 - [2026-12-26] [01] **Sanidad anuncia 3 meses de desabastecimiento para este medicamento usado en hipertensión** — Redacción Médica - Home · cat≈sistema_publico · 4 pts
   las autoridades sanitarias preven que las tensiones en la cadena de distribucion se prolonguen al menos durante los proximos tres meses. sanidad aclara que existen alternativas terapeuticas autorizadas y disponibles en f
   https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261226/sanidad-anuncia-meses-de-desabastecimiento-para-este-medicamento-usado-en-hipertension/369232_0.html
-- [2026-12-20] [01] **Eccema crónico de manos: retos diagnósticos y nuevas perspectivas terapéuticas** — DiarioMedico - Plataforma de profesionales sanitarios · cat≈research · 3 pts
-  dermatologia francisco-sanchez avances terapeuticos un a enfermedad dolorosa, que no tiene cura y que no se puede ocultar. un trastorno que provoca un picor continuo y deja marcas que causan verguenza, visibles para todo
-  https://www.diariomedico.com/medicina/dermatologia/eccema-cronico-manos-retos-diagnosticos-nuevas-perspectivas-terapeuticas.html
-- [2026-12-20] [03] **‘Attention Is All You Need’: o artigo obscuro que pariu a AI** — Brazil Journal - Latest news · cat≈producto · 3 pts
-  em 1890, o filosofo e psicologo americano william james escreveu que a nossa experiencia e aquilo em que concordamos prestar atencao. o resto e ruido. mais de um seculo depois, em junho de 2017, oito pesquisadores do goo
-  https://braziljournal.com/attention-is-all-you-need-o-artigo-obscuro-que-pariu-a-ai
-- [2026-12-20] [05] **Seguros de gastos médicos excluyen salud mental, dice Ontiveros** — Milenio · cat≈empleador_aseguradora · 3 pts
-  https://news.google.com/rss/articles/CBMipwFBVV95cUxOb2lvLWJxV01UTEhuQTBJWmRqaFp4WWlmeklBdXkwR1VtNUpibzN5UDZuemRNM3cybUpENEtlSGptaU0wWThKSDJLTFFwdE9DU2VhOWp3a3VGN2p3WWNvYjhac2ZDS0lsME02eXhFcVU1cGotUUNIdF81X0ZuN0VtczB3X3RYOVMzb3MxRXU5SXc1XzRuU1NWM3dEcGFMeEloT25MQ05QWdIBpwFBVV95cUxQVE44UE4zcDJXdS1FMmo3QTVGUmlmRmdUYXoyX3ZXSll5MFRDa1M2S3pEWGNpOG50TUdKWnd6RENuMXdaei10NG9mYUc5OUFlS0s3X3RqdWFOWEQwU19uUjVvWWtSQXFyU1RMdzFwb3pFNjFzb1BUc0NWM3VxVVBISWp4UWVSeGxqUllwZWlVeW03ZEMwbW1vaWgxWHZmT09jLVQzZEFjOA?oc=5
 - [2026-12-22] [05] **Alianza para blindar la salud mental de los más jóvenes en la provincia** — Tribuna de Ávila. · cat≈partnership · 3 pts
   https://news.google.com/rss/articles/CBMitwFBVV95cUxNbE02cGJBT2pIRTZTbE01QW1HblhVZFlUaW5CV25wekVLMzFvMUxrQ000U3lGUV9maXI3dEo4cDdZRml5UXI2UFRDYmdSVGdGb2pUbmotMjBsekVmbXY5ck9QUFpSYWNYY3pIS0FiU0FZaVhYYTk5VGxId2FadU9nSUZjMUNsVnBwN0xwRjloRUFyVmhqNVNhakI5MWk5MDhOVUZxcmxYZFo3WHdpZTMzLTI5SmVtTVU?oc=5
 - [2026-12-23] [01] **La FDA autoriza un ensayo con dióxido de cloro en cáncer y da alas a las pseudoterapias** — DiarioMedico - Plataforma de profesionales sanitarios · cat≈research · 3 pts
@@ -76,9 +63,11 @@
 - [2026-12-27] [01] **Un nuevo biomarcador en anafilaxia mejora el diagnóstico y abre una nueva vía terapéutica** — DiarioMedico - Plataforma de profesionales sanitarios · cat≈research · 3 pts
   alergologia raquelserrano potencial herramienta la anafilaxia es la reaccion alergica mas grave y rapida que existe. se trata de una respuesta sistemica fulminante en la que los vasos sanguineos pierden su capacidad de c
   https://www.diariomedico.com/medicina/alergologia/nuevo-biomarcador-anafilaxia-mejora-diagnostico-abre-nueva-terapeutica.html
+- [2026-12-29] [01] **Muere el cardenal Julián Herranz, el psiquiatra que legisló en el Vaticano** — Redacción Médica - Home · cat≈research · 3 pts
+  el eclesiastico espanol, miembro del opus dei, sirvio durante mas de seis decadas en la curia romana a siete papas y dirigio la investigacion del caso vatileaks doctor en medicina y derecho canonico, presidio el consejo 
+  https://www.redaccionmedica.com/politica/sanidad-hoy/20261229/muere-el-cardenal-julian-herranz-psiquiatra-que-legislo-en-vaticano/369379_0.html
 
 ## PRIORIDAD C — probable ruido (solo títulos)
-- [2026-12-20] Así funciona la nueva gasa eléctrica que acelera la cicatrización — DiarioMedico - Plataforma de profesionales sanitarios
 - [2026-12-21] Sanidad publica una guía para abordar el malestar psicológico sin recurrir a la medicalización — https://www.infocop.es/
 - [2026-12-21] Sanidad publica dos guías para abordar las autolesiones en jóvenes — Servimedia
 - [2026-12-21] Línea de la Vida ofrece apoyo emocional gratuito en Navidad 2026 — Saludiario
@@ -92,10 +81,10 @@
 - [2026-12-26] Anjara, la técnica de emergencias que estudia Medicina con 42 años: "Me quiero jubilar en Urgencias" — Redacción Médica - Home
 - [2026-12-26] CHA cuestiona las derivaciones de pacientes a la sanidad privada y reclama refuerzos urgentes en salud mental — AraInfo
 - [2026-12-27] Reconstruir huesos destruidos por el cáncer sin cirugía abierta sí es posible — DiarioMedico - Plataforma de profesionales sanitarios
+- [2026-12-29] El Constitucional anula un internamiento psiquiátrico involuntario por impedirse el acceso a un informe médico — Redacción Médica - Home
+- [2026-12-29] Saúde mental e atenção primária precisam ser tratadas como investimento, afirma executivo da Cogna — Saúde Digital News
 - [2026-12-22] Llevarse el estrés del trabajo a casa, un problema enquistado en Veterinaria: "Hay que desconectar mentalmente" — Redacción Médica - Home
 - [2026-12-23] Homicidio en el Vilardebó: cruces políticos en redes y reclamos por la Ley de Salud Mental — Diario La R
-- [2026-12-20] Telemedicina revoluciona salud mental en México — Mexico Business News
-- [2026-12-20] Seguimiento epidemiológico de la salud mental en la zona DANA (SEDANA-SM) — Ministerio de Sanidad (+1 medios más)
 - [2026-12-21] El Órgano de Revisión de Salud Mental recibió al Consejo Consultivo Honorario — Análisis Digital
 - [2026-12-21] Isapre debe igualar cobertura de salud mental en contratos — Diario Constitucional
 - [2026-12-21] Criadores de conteúdo digital Paraíba terão política de saúde mental contra ansiedade, depressão e burnout digital — WSCOM
@@ -114,11 +103,12 @@
 - [2026-12-27] Corte de Temuco ordena a Banmédica igualar cobertura de salud mental y física de afiliada y beneficiarios — Diario Constitucional
 - [2026-12-22] Antonio, deportista medalla de oro que compite por una plaza MIR 2027: "La presión y competitividad son inmensas" — Redacción Médica - Home
 - [2026-12-25] El último empujón al MIR en Navidad: una "inversión" de tiempo donde pesa más lo psicológico que lo académico — Redacción Médica - Home
+- [2026-12-25] Psicóloga dá 5 dicas para quem deseja cuidar melhor da saúde mental em 2027 — Portal SGC
 - [2026-12-24] Saúde mental no fim de ano: como reconhecer sinais de alerta e buscar ajuda neste período — GZH (+1 medios más)
 - [2026-12-28] El trauma navideño del Ozempic se supera con rectitud en la pauta terapéutica y el blindaje de la salud mental — Redacción Médica - Home
 
 ## Estado de los feeds (hoy)
-- 01 ESPAÑA · Redacción Médica - Home · leídos 30 · nuevos 1 · ok
+- 01 ESPAÑA · Redacción Médica - Home · leídos 30 · nuevos 2 · ok
 - 01 ESPAÑA · https://www.consalud.es/rss · leídos 1 · nuevos 0 · ok
 - 01 ESPAÑA · Gaceta Médica · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · infosalus.com · leídos 10 · nuevos 0 · ok
@@ -139,13 +129,13 @@
 - 03 BRASIL · Conselho Federal de Psicologia · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Portal Médico · leídos 1 · nuevos 0 · ok
 - 04 GLOBAL  · Fierce Healthcare · leídos 25 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES deals · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES regulación · leídos 100 · nuevos 1 · ok
+- 05 GOOGLE  · ES deals · leídos 0 · nuevos 0 · ERROR HTTPError
+- 05 GOOGLE  · ES regulación · leídos 0 · nuevos 0 · ERROR HTTPError
 - 05 GOOGLE  · Google News · MX / LATAM · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · BR deals · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · BR regulación · leídos 100 · nuevos 2 · ok
+- 05 GOOGLE  · Google News · BR deals · leídos 100 · nuevos 1 · ok
+- 05 GOOGLE  · BR regulación · leídos 0 · nuevos 0 · ERROR HTTPError
 - 05 GOOGLE  · Google News · PT Portugal · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES deals (edición US, hl=en) · leídos 44 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · ES deals (edición US, hl=en) · leídos 42 · nuevos 0 · ok
 - 05 GOOGLE  · Google News · ES regulación (edición US, hl=en) · leídos 51 · nuevos 0 · ok
 - 05 GOOGLE  · Google News · EN sobre nuestros mercados · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · BR ANVISA (sustituye al feed de gov.br, q · leídos 73 · nuevos 1 · ok
+- 05 GOOGLE  · Google News · BR ANVISA (sustituye al feed de gov.br, q · leídos 78 · nuevos 2 · ok
