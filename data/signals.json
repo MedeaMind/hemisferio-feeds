@@ -1,5 +1,159 @@
 [
  {
+  "id": "435c3311d0be",
+  "fecha": "2026-12-30",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Gaceta Médica",
+  "medio": "Gaceta Médica",
+  "titulo": "Un estudio del IACS asocia la infección por VIH con una aparición prematura de patologías crónicas",
+  "resumen": "un analisis del grupo epichron a mas de 24.500 pacientes en aragon muestra un aumento significativo de problemas de salud mental y afecciones cardiovasculares the post un estudio del iacs asocia la infeccion por vih con una aparicion prematura de patologias cronicas appeared first on gaceta medica .",
+  "url": "https://gacetamedica.com/investigacion/iacs-asocia-vih-aparicion-prematura-patologias-cronicas/",
+  "clave": "aparicion asocia cronicas estudio iacs infeccion patologias prematura",
+  "capturado": "2026-12-30",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "research",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "501b0e26c180",
+  "fecha": "2026-12-30",
+  "carpeta": "03 BRASIL",
+  "feed": "Medicina S/A",
+  "medio": "Medicina S/A",
+  "titulo": "Sofrimento mental prejudica jovens antes mesmo do diagnóstico",
+  "resumen": "o sofrimento psiquico ja provoca impactos concretos na vida de adolescentes e jovens adultos antes mesmo de evoluir para um transtorno mental formalmente diagnosticado. e o que aponta um estudo brasileiro publicado na revista cientifica early intervention in psychiatry, conduzido com 1.288 participantes acompanhados desde a infancia em sao paulo (sp) e porto alegre (rs). […] the post sofrimento me",
+  "url": "https://medicinasa.com.br/sofrimento-mental-jovens/",
+  "clave": "antes diagnostico jovens mesmo prejudica sofrimento",
+  "capturado": "2026-12-30",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "research",
+  "topic": [
+   "psychiatr"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "0c0627771254",
+  "fecha": "2026-12-30",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "PostaMx",
+  "titulo": "Congreso de Durango aprueba nueva Ley de Salud Mental; ¿qué contempla?",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjduaG1pZ05yd0c2SjB1a0VVR1NWMXRXc1FkblhhNnBJbmRERVE5QkNFT0s2bXpDaEhzTjczaDEwMDZmSHFpQlFtRm0yNlpOdTIyUWpsT1VYVVRzekRxYVJkRXpDT2VYSWVXa01QUmY1NWwzUDAyTWRZbk5KVEpEeDV0ZWJ6VEN5Z1p4elp6ZGJuVi05N1A4TkYyMEpDYU1zYWFiRVhOWjM4YmthcnZn0gG0AUFVX3lxTE92ajNkSjhDY2tUdGdfWlZMUXIwUUhaQ0sxLTRTM3dmaEZ5bFNZVGhmdjNUekNoekhlMDVVTHU1LXU2a2xBODdWQ2pBTlNpVTNJbF9HRzdXRnExMnBQU1VlN3REaHctQzJlU2ZjeXlDRUJlVzdnLW1VUllTa29Ga1RzWDNwaDR4LWtyaG5hNlFYX2VlLU1qOHF6dVh5NW9GeWxDMWpGWFdWVmFBLUQtLWQtcUVPcA?oc=5",
+  "clave": "aprueba congreso contempla durango nueva",
+  "capturado": "2026-12-30",
+  "puntos": 1,
+  "prioridad": "C",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": [
+   "congreso de"
+  ]
+ },
+ {
+  "id": "4c2f93dfc237",
+  "fecha": "2026-12-30",
+  "carpeta": "01 ESPAÑA",
+  "feed": "infosalus.com",
+  "medio": "infosalus.com",
+  "titulo": "¿Y si lo más saludable fuera irse a la cama enfadado con tu pareja? Un psicólogo explica por qué",
+  "resumen": "seguramente hayas escuchado en mas de una ocasion que nunca debes irte a la cama enfadado con tu pareja. sin embargo, en contra de lo que popularmente se aconseja, intentar resolver una discusion antes de acostarnos puede ser contraproducente. y es que, cuando nuestro organismo alcanza un determinado nivel de activacion fisiologica, disminuye nuestra capacidad para gestionar el conflicto de forma ",
+  "url": "https://www.infosalus.com/salud-investigacion/noticia-si-mas-saludable-fuera-irse-cama-enfadado-pareja-psicologo-explica-20261230082948.html",
+  "clave": "cama enfadado explica fuera irse pareja psicologo saludable",
+  "capturado": "2026-12-30",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "psicolog"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "90dc6f0f0022",
+  "fecha": "2026-12-29",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Rádio Cidade 99.7 FM",
+  "titulo": "Empresas terão mais 90 dias sem multas por descumprimento de regras sobre saúde mental no trabalho",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUGNYclBCVlRKOUotNXM1OWxMRmMtVVdROWxUanN6Q09FTmRuY2pnQ0NyNHNHYTVuUDVFcW5sbFREVnhCaHl1ZHlRV3JyRzZOMHlSNzBoU2tWX3hzUkZQMm0zZEFKNnJFcTFJN2liQzYyV3RrVjRWeXBWYkpQb2M1VTJqVURoWmIyaldhVGhGbTZBeGIzWXpTSnJVZURGaHVvY2lQc0k1akc1NFJ2OV9QNm9STzVFalZnRVRfZFhieXN2QQ?oc=5",
+  "clave": "descumprimento dias empresas mais multas regras terao trabalho",
+  "capturado": "2026-12-30",
+  "puntos": 9,
+  "prioridad": "A",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "f7edeb870ae5",
+  "fecha": "2026-12-29",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES deals",
+  "medio": "Jornada",
+  "titulo": "Construcción de Hospital Oncológico y Salud Mental requiere una inversión de 465 millones de soles",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMHBWek8yT20teDNZZGh1ZFVGaTdnbWNudlNteU1RMThINHBic3B1Yl9ub2N6ZUc1eDRTTEpuN2Q2a1F6SnNiQjNydE83ZFdCeUthTTd5SmhBZUhIREJ0NVk2bjhDeWJnRGFlcmRSb1N2U1M4ZGlVbGhUaTZMelREWUZYX1lrOGRJaDAyWno1VGs3M0NhNUZkcnVSNm02TkVsaVQzZXdwRHpES1FoRmpLZW1NZmNaVG9Ec1NycGUtSQ?oc=5",
+  "clave": "construccion hospital inversion millones oncologico requiere soles",
+  "capturado": "2026-12-30",
+  "puntos": 8,
+  "prioridad": "A",
+  "categoria_auto": "deal",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "a0215e8f6578",
+  "fecha": "2026-12-29",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Tiempo Argentino",
+  "titulo": "Desde la ONU cuestionaron la reforma de la Ley de Salud Mental que promueve Milei",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUVRxSHVnQkhKRWJ0Wnl3dG5zRDhWb2tKV0E2Ri1EWFNLQy04S25KRjhvak9fLU1yOWoyRUtTZktEbl9hekZGRW9iOHc1OTBoTVlZbndlTjlsTUlaVWs3SVptcHlpTlpaaVl0Yk0zUnJ0VFJndlVhR1hvSGZONlRNOS1EUVpOZVdhVENUTC04OWxnRWpEMFdDc0RkYWMtS2pfd2p0YUx2c1JKZzRfMmdocC12QV96RVVCN3dncVZ30gHDAUFVX3lxTFBMTW4ybTVSUER0UlBWR2owRElPd1A1TUYwUlh2U1oxUW5BS3ZhaHFVSWNjaml4ckhkVDBEek9CZVd6Q0RpcElmblJjMHhDNkI4MzJ5OE1hNTFDM3JCZmlCZ3BBWGxXcTBFZ3RmOHNyVW5VTFJESk9xSS1hN1FQdUZ5SlJXWm1fVUVJVXNSS2tvSVAxbmhjbXdvTWZkT0E2cEtrTk5BSnA2QjNfS2M4SVlLN1ZUbGpxcWdVZG5aSEtIZVc4aw?oc=5",
+  "clave": "cuestionaron milei promueve reforma",
+  "capturado": "2026-12-30",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "b678765ee079",
+  "fecha": "2026-12-29",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Agencia NOVA",
+  "titulo": "VIDEO | Libertad para el mercado, encierro para los pacientes: la ONU cruzó al Gobierno por su reforma de Salud Mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94T1VrTjhIUmFFZTdfdmlrVUs4V2V0dDh1Sy1fLTBFRjBISUlXeXd5NGdzSXVHX2F4LVR2R3YydUdOenM4RFBDMmNnaHFkWjJCNzJZTC1jWXFaWENIQUhFSU1YLWxITzFqY2Z6Mlptb0JqNGx3YTdMXzU0dDMwdjg?oc=5",
+  "clave": "cruzo encierro gobierno libertad mercado pacientes reforma video",
+  "capturado": "2026-12-30",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "3578b8ac215a",
   "fecha": "2026-12-29",
   "carpeta": "01 ESPAÑA",
@@ -53,6 +207,101 @@
   "puntos": 2,
   "prioridad": "C",
   "categoria_auto": "sistema_publico",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "16c935bb8145",
+  "fecha": "2026-12-29",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · MX / LATAM",
+  "medio": "El Diario Vasco",
+  "titulo": "Donostia elaborará un mapa por género, edad y barrio para tratar la salud mental de sus jóvenes",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObkZMU2w2a1ZqUTFxbGFYNkliNVIzOVhwZUpZNkNuMWhsUjBzTXVqbThlcmhidUpEVWRENU5paks1QnI5ZDA3RTBIOHUtQmo4Zi1qc3pnYWhpMmdTZmJEc01FQkRVXzFjYTNPZ2UteWlobmlUQVFlazlQMjV1aW5xYWRRRmhXdDFzY2NPTlViSDVYSXlpUUhiTDZ0NXcwSngtamVLakM3TnZIN3BrYUt6cWZLWDnSAboBQVVfeXFMTmpGdC1KWk1QOG1HcDJPSnFUTXFMeDZEazFTdEpMUy1tUU5fYnJGNlljSUs4S0pveUZMY25nT2RvNDNSSGltcnI3OXFMM3QwdVhDYUdJUTZqdnFoNnhpLTNIR05nMWxLMEVzbGM0Ti1pYUVJZm9SSWpLYTBqcjlkSWpjbWU5WkVkS3JSbFZhdTcyWnFYdlloS0YybzZTdTlnc1otYjd0SnVOVHZta2p0X2FESWo1ZUNxemlB?oc=5",
+  "clave": "barrio donostia edad elaborara genero jovenes mapa tratar",
+  "capturado": "2026-12-30",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "bfb3ff0c06a4",
+  "fecha": "2026-12-29",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Agência Brasília",
+  "titulo": "Atendimento em saúde mental ganha reforço nas sete regiões de saúde do DF",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQWszZUgzZjEyM1lRSkVKVnA0OGNIR291THBTQkFwb0pxUko4V1U1MnYyeEtYQVltd0xqUVM2MWFSeXlIN2ZuOEVGN3VBVmtxUjRjekdkWHU2czd1SVllRkctMVhadWN3cGRDSmxkc28wTFNYTmtDcjVBd3NOWU1ES0RMMFFubzVlekZxamtzcHJXc1hIZDFiWXJWSkhreUJYdDRTM3NETzFWdnZxeHI0d0xPYw?oc=5",
+  "clave": "atendimento ganha reforco regioes sete",
+  "capturado": "2026-12-30",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "c22469536e1a",
+  "fecha": "2026-12-29",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Secretaria de Saúde do Distrito Federal",
+  "titulo": "DF fortalece atendimento em saúde mental nas sete regiões de saúde",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnM0TlV1VmtCUGVPS2dJR2NNdEF2NWFMZGxtUTVXMFZzUXgwV2NWTkNQZFRIMTliRXNOSFZsZTR5U0FTSEJzb0V5R0ppR3FyeDhfZk1WaEdrOTNtcE90TFFhUjZSeTBYdmdPSTFiZHdTdWlIUUx0QTBoZUNsbVhUNzh1VnJiZUdNZ0ZsaEM2dzYteUxfSGVRbWY2Vmw?oc=5",
+  "clave": "atendimento fortalece regioes sete",
+  "capturado": "2026-12-30",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "50ead54e781c",
+  "fecha": "2026-12-29",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Jornal da Paraíba",
+  "titulo": "Juíza defende audiências de custódia presenciais e cita presos com problemas de saúde mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeExmQTRrcUQ2ektBWHl0eEpSWWRRYkZNWUdkY2ZkNS0zZTJUdkNGSEdReUNXTnZLR2NSMUFtOEpDTnZiVHVEVVk4LU5seWVzdS1ZbzN0aW9TX01KaVplelFUUkVVYllEQy02ZjV6ZXA5bW93M2drWkhENmNnMy1XbUNUSTYwYTUwTUg2Q0JYVXFsM0NmbFNSY2c0UkxoYzBKbGd3dGNic0JpYzJzVlNMMVZSaUJCUmkyaGNpSjd1X0FuNUhXYVRQUU55SVPSAdQBQVVfeXFMTTdBTHZaWF91bmluQWRPb1RjaUhwRTRXWWxQYmdpQ1NwY3l1bjJLLUo0U2w3QmI0WG5RWnFBSUNCajE2SGhzejVoczRmdmx0VzJqdEJiNVctT3NjQi1SVFU1akY4SEpkbXQtMjNIYk5hRUtsMDJobW0ybVZlNXo5VVFDcWVLQmNNTHJIejQtcHY5WEpKNWloSFRPTHNXVHVMb0YwSmRyQjd1SEVDZHVtWkdnaEwwOTR4dUVWNGoyd2owV3FjazJKc05VdTIwSjRsQTdUcGE?oc=5",
+  "clave": "audiencias cita custodia defende juiza presenciais presos problemas",
+  "capturado": "2026-12-30",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "1e732c35b7ac",
+  "fecha": "2026-12-29",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Terra",
+  "titulo": "Novas regras sobre poeira mineral e saúde mental expõem o custo de tratar segurança e meio ambiente como áreas separadas na indústria",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOTngzS0hXTThtdFAtRHJJaUwxQ3FZdGhyLWtkS3VJRm1NQkxIUE40cml5eXhnSll0XzA5NEI2YUZKWGMxYl9HOWxlbktSZ19MWnJwd3k2YmhvREdRVjNpOENhc2RDTTFoblpJdDJxUF90YjRMWlB6YUZrbi11THVoR3dRdGwtTlRYWkJCOEF3UFY0Rjgxbm5SMTdBdzNDQmZuRktsNlBMLXRwZ3FCLXFfTU9PVGlKZHJtb1dpdDJ5aHlaLWhGMzNSajFGT1VUTmtuYlNiNGRZSXFpQzBVbHdzb21KVmlKYlBzSnl1NUJzd1JHSEVRYXlXbGduZTJpeU50TG5rZFgxSjgxcHJRMGNIR0tGd2hOa2hkSTZkTmZQU2VnMkwxVGhPTnI3TWVvUy1lSWlzUkFOZ3k?oc=5",
+  "clave": "ambiente areas custo expoem industria meio mineral novas",
+  "capturado": "2026-12-30",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
   "topic": [
    "saude mental"
   ],
@@ -3966,6 +4215,25 @@
   "ruido": []
  },
  {
+  "id": "6d9b953d0904",
+  "fecha": "2026-12-13",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR deals",
+  "medio": "Instagram",
+  "titulo": "O governo federal gastou em 2025 cerca de 63 vezes mais pagando benefícios do que com políticas de prevenção e promoção da saúde mental. Os auxílios, aposentadorias e BPCs (Benefício de Prestação Continuada) que o INSS pagou por diagnósticos c",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lNzNJTFV5UzczbDJjeGVNd0pTUDZmOUVrNVczVGpad3Q2dTU4X3E4b0VvSHFkV0F5TlVOeUpOZ0NOMUo0bERoSmFBbjVRWjJWd0E?oc=5",
+  "clave": "2025 aposentadorias auxilios beneficio beneficios bpcs cerca continuada",
+  "capturado": "2026-12-30",
+  "puntos": 5,
+  "prioridad": "B",
+  "categoria_auto": "research",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "7fc89a90fe4d",
   "fecha": "2026-12-13",
   "carpeta": "05 GOOGLE NEWS",
@@ -4821,6 +5089,26 @@
   "categoria_auto": "otro",
   "topic": [
    "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "8806e9c8f7c9",
+  "fecha": "2026-12-10",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "ba.gov.br",
+  "titulo": "Estado constrói novo Caps 24 horas em Feira de Santana e transfere atendimento do Lopes Rodrigues para a rede de saúde mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN2FQQVBxakNtTmdqa3MtdGhmWnhFaldud3FhNk5OdjNnaFp3TmFiZUJJLW1KRHVKdEZPcnRTRmh6Um1uUWVaSGNCU1VXZGhPaUFFeGt0eTdXTE1ZOUVxSUVISHhYR1g4bmtrZHg2Vm1lMUJCSVJ0dkRVWDF2dUJLVjlSOFprVnRIRDVHSTBGTDBfS2JGNlo5M25fRXlWUzVIMEFwbHoyY01IaE1NNS1mOURMUENXLXU3?oc=5",
+  "clave": "atendimento caps constroi estado feira horas lopes novo",
+  "capturado": "2026-12-30",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental",
+   "caps "
   ],
   "ruido": []
  },
@@ -6105,6 +6393,25 @@
   "topic": [
    "saude mental",
    "nr-1"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "14cc1b6ba827",
+  "fecha": "2026-12-04",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Conselho Federal de Psicologia",
+  "titulo": "Mobilização abre caminho no Senado Federal para projeto de lei que regulamenta atendimentos psicológicos em planos de saúde e aplicativos",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOb1RBa1BNTklWNWh5QkpQS2hiVHplTERLUWJGYU5JaWhpMFdqenZlUENYdUZvdVpXMEo3TGhOTmhpNUE5QjcxYnExUFhwNGlWSVh5NlRidzZYQzYxYjJCMThPSzljX2Z1dWdVeTJ5ckdlelJHM2dvZnFyR1EtRkhmX0ZDd29UOHN6MUFsLVdBYlU2Z21qalMtbWhYaWZxcm84UEZHOVFZWVVYM2FZNkx4X05sd09JSWtfZmNtNFRsRGYySFdUUkFXM2M4Zm5rUmJIQVRyRTBKajItQ0o0UGxGWlpfbWhCX05qRVRzNGJsUTZyVkti?oc=5",
+  "clave": "abre aplicativos atendimentos caminho federal mobilizacao planos projeto",
+  "capturado": "2026-12-30",
+  "puntos": 7,
+  "prioridad": "A",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "psicolog"
   ],
   "ruido": []
  },
@@ -35539,432 +35846,5 @@
   "ruido": [
    "roda de conversa"
   ]
- },
- {
-  "id": "ca9f317aa803",
-  "fecha": "2026-09-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "bra1.com.br",
-  "titulo": "Adoecimento mental no trabalho vira assunto de lei e advogada lança livro para guiar vítimas de burnout",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYVg5LXRoWl8wdlJxelBqNGZjdFpFTm1Ib2JwTnlzZExqWTJ0Z1Nqd0hnVW1OMTcyVWx0OUI2cnctVUNYR3U5ZmxqNWVkQ0ZXSWlWblRvS2NXSXNDSGRITmtfSWdSeEpZNEFwQlN5cExFb2RucHh2VE1vMDI1YklKNlUxUDJBMlpNQ0VncTlkUjVSYXU2LW4zcDFzUzFNVzVmaDg5cDhEdDlha2RnY2w1bmh0cGNNM3BZd2s5Vll2SGF5azQyck9PSU1uY2FYSmJKeUR6NzZ1OUlLaUk?oc=5",
-  "clave": "adoecimento advogada assunto burnout guiar lanca livro trabalho",
-  "capturado": "2026-10-01",
-  "puntos": 7,
-  "prioridad": "A",
-  "categoria_auto": "producto",
-  "topic": [
-   "burnout"
-  ],
-  "ruido": []
- },
- {
-  "id": "4c00d54a86a3",
-  "fecha": "2026-09-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Sur Acapulco suracapulco I Noticias Acapulco Guerrero",
-  "titulo": "Propone Beatriz Vélez crear una ley de salud mental; es un derecho fundamental, dice",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ1pzNGZFSmk4cWh3am5oSGV4aDNlNm9RdFhIb21VeFFYcWk5U0E3LUotLU5vOXBqdkJTX1N4akZGTEs5S0tTa1ZCUTI2VzZyUTYxZk95T1V4WnFjd3VtRzJrSlRHdTFQZzloWFNNV25pOTJnLWRhLTVSbHJhUmwtVDFDUW03bHM0dlZVdy1GaGllZW9Rb2JHb2dHdGx5dGtVbzhGMEpLek5hdw?oc=5",
-  "clave": "beatriz crear derecho dice fundamental propone velez",
-  "capturado": "2026-09-30",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "611f33813005",
-  "fecha": "2026-09-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Sol de Chilpancingo",
-  "titulo": "\"No es un lujo, es un derecho\": propone Beatriz Vélez Ley de Salud Mental Gratuita y Universal en Guerrero",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZGF2eW1tU2NCVWtuSmNrdkw5QWlIMnFCdGxrc0dJSEtZWjE5X3k0ZGt4NGlOcjJON0VkYWVBYmprR3k1dW40WklIVlN0YmxNZG5lalJWM1BqSURmRWlDOTl0aGhKZEYyS3M5cjhZaEFySWM4SWpSbjB6XzNyOExNOERsT0JUaXNLNWYyckdYa1lpQWFTb3FuYmwwVnh4M19ocGFsd19NSWU3OFV3TjZvVE9CNVhVa3ZJRkdzOVdoQjQ5dmdNZlF2MmZWVElpbXJWbVFiSFljZXBGWl80bXpqTS1VMA?oc=5",
-  "clave": "beatriz derecho gratuita guerrero lujo propone universal velez",
-  "capturado": "2026-09-30",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "fd0242cc096b",
-  "fecha": "2026-09-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "AFmedios Noticias",
-  "titulo": "Por gestión del PT, se logra aprobación de ley de salud mental y adicciones: Diputada Andrea Heredia",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSzBFZ2VIN2xLQ0VYQ0JZNGlMb1lZbHFsc0tvckRvUVNOT3dFbnZrYlhtWXlFMDZrRXJDZ3FsY2lyZFdxMWNQVmpueUZIQlJmN2gwcDZNYl9CSElFbUtPbC1yRTVqa0NnM3M4bWF5dURKcm82RUU4RU9rc3BuUUxEQk1xRjBYYzNZSWVPOHg0amtTeU1XQzBFZzFtQm5GU3RBckFPWGhOUzVqX3FEcUlrbWxINldDdTJZTE5nTmhGZXBZdw?oc=5",
-  "clave": "adicciones andrea aprobacion diputada gestion heredia logra",
-  "capturado": "2026-09-30",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental",
-   "adicci"
-  ],
-  "ruido": []
- },
- {
-  "id": "a92fdc6fb8a4",
-  "fecha": "2026-09-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "AFmedios Noticias",
-  "titulo": "Colima da un paso histórico: una nueva Ley para cuidar nuestra salud mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZyaGlWUHl1YjA4OWQ0cEdSTGNBMk5TdF9iMUYxeU1DMVphSzhnVVJNNGFrVXZ3TWRGMG0taUFYcGxFWmk1aUdFYXp0c053ek9tRE5GdWJEMFMxRVB6WlMzREF3cUU3TUViWWFOX3ItR3VSUzlpVW5ndmZfWkxWWGNoaTBPMUhXOHBnRl94clNRMU8xZDhNZ3RWakxrZ055TEE?oc=5",
-  "clave": "colima cuidar historico nuestra nueva paso",
-  "capturado": "2026-10-01",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "6e2575a2669d",
-  "fecha": "2026-09-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Crónica",
-  "titulo": "Abogado de Pity Álvarez en Crónica: \"Hay un problema enorme con la Ley de Salud mental\"",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OZEhwTm5nWnB5UjJQdzAtQzZ5dkFTRV9OZHRtVlp4aFNkakJaTm9fQnBxbjR6dV90eFg0ODZUR0xfR2QyNHdsaVRucVJHR1NiSTU1cGVKTzlUcjBrcFBBZjNQN21KekRMUDBSRk15b1V6RkZoSGVzWnhOUm1OUdIBgwFBVV95cUxNUUlDQndtcTRRbWJ6OVFGTHdzRTRlSXhGNUZuclA2MEVkWHdRUkxBOXFEYXJlbjE4cUFrZkZwb2VSYjRCU3ZqRGxCOG5kcWRUNEFkS0tZRUtSQjFMY0ZHcU1VcGc2UFRsQjA4R3BOTkk2d3hiWnNlMk1BS2F1YVE3Qm8xUQ?oc=5",
-  "clave": "abogado alvarez cronica enorme pity problema",
-  "capturado": "2026-10-01",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "89f7706d3d36",
-  "fecha": "2026-09-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "jacarei.sp.leg.br",
-  "titulo": "Câmara Municipal aprova lei sobre abordagem humanizada em saúde mental e mais um projeto (anexo)",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNamZBaGhkRC1iODhjb1doRlR4Vm9hTHV0bEw3QzRDd0FSTVQwOVZpWUlsR0hXVGNyRVp5ZF9GTHFxNHg3bG1aamJyVU5fZ01xeDBnbXRSaUN3b2MwM0RrdXBjMlpDUDdtZTd1anVhcmo4b00xaTdGeVl4N01JV2lUX1ZxRHNfV08tOGktOGNQd1pxV0xsRHVqemVRQndIRm9JWHRvME16OVB4MlpsZHlHR1hsVGdNX0dNRklJaTJYQ1pXYzhmdi1zU0YzcGliTWFhY0pMa1duRUxkSGJfWFZKaXBtdnAzTXVLR01JSE05UV93WktjZDk5MHhOOHhhNHVRY1ptaG1lV1NURC1RR1g1ZmtWbXhNWEtQeDNDQzlRT2dFN3ZCaXJOb1AyRUh1OTltS3BnMDYzTWU5X3NEY1lOVDR6OEx6azBSZjU0?oc=5",
-  "clave": "abordagem anexo aprova camara humanizada mais municipal projeto",
-  "capturado": "2026-10-02",
-  "puntos": 4,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "1825dae91dc3",
-  "fecha": "2026-09-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES deals",
-  "medio": "Cooperativa Ciencia",
-  "titulo": "MÜUD: La startup chilena que utiliza IA para detectar alertas de salud mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcmhpengwajQxRlBlV3RCaWFJTi1Tdkx1ejcxZmpNc01SalkyM1lxaFF2U1FJb05mX0gxN05oOF9hVS1ncUN3Q3o5d05PS2c1MnF1SGdwZW9qQXVYbGlMWFNJaElMTXVBUG1ibk5ESUtYMFpXcnRZbVVOcUgxVHE2OGFpc1NUbHJFX1Fva2lDeEFXcWVfT042UUtEd0dscktrNEhsUVZpeEE2dE1QamNxR1k0WXJLMFRwSEw5dmxyUG1DdVBfV1RjRGtfTFBycXFR?oc=5",
-  "clave": "alertas chilena detectar muud startup utiliza",
-  "capturado": "2026-10-01",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "producto",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "221b787608f2",
-  "fecha": "2026-09-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "emisorasunidas.com",
-  "titulo": "Muere hija de actor de La ley y el orden tras “problemas de salud mental”; apenas tenía 13 años",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaGllVy1oYjlyN1RhckZ1Zno2aGpZWDNSVnI4QnBCOXk2dFRWdjhxSTF0OUdpMGpwVy1TUGV0eEFVcFUyZzNOa1c2RHl1aXhVVTJUTUQ0QmF5VlJzb0JFbGRkSjNvSXZmVjYxZTNjakpCVkF4OWtXRFQ5TUlvQkViMzl4a3U3bnVzN0Q4aGt6M2FSQkZoVF9oQ29fQkdtdFZXaFFNMFhR?oc=5",
-  "clave": "actor anos apenas hija muere orden problemas tenia",
-  "capturado": "2026-10-01",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": [
-   "actor"
-  ]
- },
- {
-  "id": "363943dbde46",
-  "fecha": "2026-09-30",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "La frustración con el liderazgo y el burnout empujan al 40% de cirujanos a meditar su renuncia a la profesión",
-  "resumen": "cada baja tiene un coste medio de mas de medio millon de dolares y un retraso de ocho meses para encontrar otro profesional e incorporarlo y ademas : andrea, la medica que deja su contrato en cardiologia por burnout: \"estaba perdiendo la ilusion\"",
-  "url": "https://www.redaccionmedica.com/politica/internacional/20260930/la-frustracion-con-el-liderazgo-burnout-empujan-al-de-cirujanos-meditar-su-renuncia-la-profesion/354118_0.html",
-  "clave": "burnout cirujanos empujan frustracion liderazgo meditar profesion renuncia",
-  "capturado": "2026-09-30",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "burnout"
-  ],
-  "ruido": []
- },
- {
-  "id": "9d68d76e21ba",
-  "fecha": "2026-09-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "El Diario de Madrid",
-  "titulo": "Madrid Salud atendió a 24.000 personas en programas de salud mental y duelo complicado durante 2025",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOa3pTcTM1bEZfcEJUOFA2Y2kwdFlTYWxvOVEyNWZEYllXY2pZdjlfTmpJaS0tWElRZGJDa1dpMG5NU28yeU1fN2xzMUZvQkxXNG1ZVEFoaXpyYTZ5dEhBU3BraFlZWXZyVzFXTFhKU2xQZkxFblNPV1ZfaEFKVm1kWFBZVEp3Z1JWQWxTSGN2cE9kVTR5YVVwSHQ4TGMtZm1Bc0xYdlNja3RVVGVpRTdubUx2RHlfeTVPdERGM1gxeC1HOC1XeTFfek4yb2ZGRTlYWmFabW1ucHVXdWRKb0Vz0gHkAUFVX3lxTFBJSUNuaEJvaDJyb0VUTFNmSENaaWhQTkFzM1ZmdHNibmRnT3lWY09RRW1PTTdxWW1naTl5WU04cVhfaG1Kc2F2SVo0WTRZejBlTVplT2ZRZ2tqRURsem1vWmU4MVdiWElhMExFT1YxN3lfMEFYUlUzREV6dTViWC1venlvQWhGQUQzdVBQczJ2c0JBTnZENEZuMnl1czA5TWVPaDd3ampyNGFCUGl5d19nTThRYjVQN3RablpNanR3YjYyN0VRMTRXTno3VUhpOW9qSjkyVkVydDB4ZG0ydk13d041Uw?oc=5",
-  "clave": "2025 atendio complicado duelo durante madrid personas programas",
-  "capturado": "2026-09-30",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "e81b4984f902",
-  "fecha": "2026-09-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Câmara Municipal de São Luís",
-  "titulo": "Câmara de São Luís promove roda de conversa sobre saúde mental em alusão ao Setembro Amarelo",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHQyV2h0Z1NaWkpOX2lJaVZJeGd0d3g3bTIzcl9TUHhKeGVLb3BqVjRFNTZNZVUzWXdKSGZodmpEbjBzYjBVMWR1TzhRZFdxSEZUcWY0bnl4aEYzZW4xQnVTb3l4MnVuc1M3QmF6X28wNVhEV01rWEo2N1ZvaGM5Y2lmYWxaUVdETU1FRGZMaTNhVk5ra09EM2o0b2s1cTFpT2pyTlFRajFJZjhJaVJaZjl0UkN6QnBfeGxfSDRXRzlZUnFGeWZtSFlqS2stQjhRT1dR?oc=5",
-  "clave": "alusao amarelo camara conversa luis promove roda setembro",
-  "capturado": "2026-12-05",
-  "puntos": 1,
-  "prioridad": "C",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": [
-   "roda de conversa"
-  ]
- },
- {
-  "id": "42d67eb56710",
-  "fecha": "2026-09-30",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "El nuevo RD de Vivienda exime de 'castigos' fiscales a quienes dejen su casa por motivos de salud",
-  "resumen": "la normativa aprobada en consejo de ministros impide que las entidades adquieran vivienda por debajo del 70% de precio de mercado salvo para fines sociosanitarios y ademas: el impacto psicologico tras un desahucio como el de maricarmen: \"perder su casa es perder su biografia\"",
-  "url": "https://www.redaccionmedica.com/politica/servicios-sociales/20260930/el-nuevo-rd-de-vivienda-exime-castigos-fiscales-quienes-dejen-su-casa-por-motivos-salud/354300_0.html",
-  "clave": "casa castigos dejen exime fiscales motivos nuevo quienes",
-  "capturado": "2026-09-30",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "889c12999ab5",
-  "fecha": "2026-09-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Diario Constitucional",
-  "titulo": "Corte acoge protección y ordena a Nueva Masvida igualar cobertura de prestaciones de salud mental y física",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcEpNWC1sSHNFbkpHUFR4S0RLN3RxSGl6VTY3T3NlY095N1U0YlQtampISG1LWmstZE1FdU5KZ1Zpb19sZVZTRHBpMmhWN3d5RG9JN2pEXzAwWEh2REtWTTJsdW1KTk9HRUFXMEtJbkdfdnFUQ3kxZmZjcEJJcnh2Vlk0VHlmR1Jmb0NlY21fYlR2aktOaGVOVTZMM2ZRakViZ0dPV0VFNHlmbFJNeXdwMkxwTEpacUpxcGFJYWVSeHNhU3c2LWxCUHA3ZVpZOWdpbUQyVHNIZ0EyWkhFR1QxYm1USWVLNjI4aWc?oc=5",
-  "clave": "acoge cobertura corte fisica igualar masvida nueva ordena",
-  "capturado": "2026-09-30",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "4e20c6daf1a4",
-  "fecha": "2026-09-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · EN sobre nuestros mercados",
-  "medio": "Euronews.com",
-  "titulo": "Mental health under strain: Spain lags Europe in access to psychologists",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUzhyNktuVUdSMUVFRlBKRkRRRjRpbDlhaTZnOFFkN1FuYWZDVjRNRkRkRG1NZk5ONnBjbWstcnVLLWZWSWFEYy12blg0cmVXYi1xSnRVdlc2SkFVaFBwd1Vvd3ZRU2tJUHlZTjhyWEpCdk41eWxJU2E0MG82ZzJrWnJqcW1CVk1pZ0xqRWcxaEcyeW1WcjhNR0tuMUdiZjBBZ3VBc3JZRUZNVWJnZml3Ug?oc=5",
-  "clave": "access europe lags psychologists spain strain under",
-  "capturado": "2026-09-30",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "mental health",
-   "psycholog"
-  ],
-  "ruido": []
- },
- {
-  "id": "4487ac74b52f",
-  "fecha": "2026-09-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "senado entre ríos",
-  "titulo": "En comisión continuó el análisis de un proyecto sobre salud mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVGxpUWxqb0M0WTFNbmdXeVNpUnJNRlBRZmltTTdhMTQtY1AxQkN0d1VwY0JUQzZaLUlWWVBFSlVnR2RRUjc2YUlMRDFuazZqYUxWaWtZNWhua3JtMjJpdmt5SU1LaEJzZC05eFh4YXN2T0FBNTZyVUFzSGttamVTYU4xb2NRRjF1ODZGTTF2eG1tTWo3OU5qb3ZULW1TSzJrVkRjdTZB?oc=5",
-  "clave": "analisis comision continuo proyecto",
-  "capturado": "2026-10-01",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "71bf652d29a5",
-  "fecha": "2026-09-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · EN sobre nuestros mercados",
-  "medio": "IndexBox",
-  "titulo": "Spain Mental Health: Psychologist Shortage and Two-Tier Care Crisis - News and Statistics",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVEV0YVhqSjFMQ3kzeUxVXzdQVU9UY0w3dnJMWF94UGtoRG1qZ0VaTWRmX3VFUW1nX256NmtnV1BTTGhvN2ZCZ1U3MnBpeEpOSVN6QjNxTmthaFZkWTVMVWhIV0swS3FDb2ZHd05kbUR6UWs2bDQtOGU0cFFQWXc0azJQY1Fub0NRQURhQlR0cVJDTmZIRTNrVzJVR0ptbVU?oc=5",
-  "clave": "care crisis psychologist shortage spain tier",
-  "capturado": "2026-10-04",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "mental health",
-   "psycholog"
-  ],
-  "ruido": []
- },
- {
-  "id": "f06df3ea3126",
-  "fecha": "2026-09-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · EN sobre nuestros mercados",
-  "medio": "BBC",
-  "titulo": "How empty chairs are helping people's mental health",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fbC10MDl6cU0zMklNZzhVSzJ5RjRPRU55R2N2Q3dldkJkUGVZWFZUbVhwcmsxUV93U1FJdUdBU3g5cm5EQmpzNGhDN2VjeG5wSHNIZVFrTm5JdUk?oc=5",
-  "clave": "chairs empty helping people",
-  "capturado": "2026-10-05",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "mental health"
-  ],
-  "ruido": []
- },
- {
-  "id": "2fd937e526be",
-  "fecha": "2026-09-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Euronews.com",
-  "titulo": "La salud mental, bajo lupa: España, a la cola de Europa en psicólogos, se debate entre pagar o esperar",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ2NwMm1Rblg2WUJTUzNEdDE0MWptN21YRXJ1N2VnczB1Wmd2ODdDengwSEZoZFhadTNBSmFoQlRVcTNXaFRjM3l0QzNLeXZ4WnNrM3ljVlZiZlp2MVN3c0VPdlB4LS1zUTlTemZQQ3B2WnI1V2NqekpKNlZ1NnRVVlVlUm1nUkVtZ0lQTmt0M3haeEc3elpNeFpQS05kZlJKckxlcnp6WQ?oc=5",
-  "clave": "bajo cola debate espana esperar europa lupa pagar",
-  "capturado": "2026-10-22",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental",
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "cb3a79175afa",
-  "fecha": "2026-09-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura de Maricá",
-  "titulo": "Maricá promove reflexão sobre saúde mental durante Setembro Amarelo",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORm4wUFRqRjJuWnRxcHRZNldVa2xzTFlIR2dpUlVIUks0RklYM2xOTVBuY2R2M05lWThsWko4WXdGVllyNThxdFY0c1hNLXNsWTBvVGNxT0pqWXJkOGpNLVNIbUluZjZISDR5Tkd2Q1k3S29LaG1rRks4NHd3WjM2cDB2eEprVGNGVk8yN1p0akt2eEZReFRkekdBTktQRVVoS0lzOWtfNnU?oc=5",
-  "clave": "amarelo durante marica promove reflexao setembro",
-  "capturado": "2026-10-28",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "c55bb8f23b68",
-  "fecha": "2026-09-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · EN sobre nuestros mercados",
-  "medio": "Yahoo News Singapore",
-  "titulo": "Mental health under strain: Spain lags Europe in access to psychologists",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcEc5d1VHYjJHMDdZc3BkanpRWUJ3eFRaS283eXd3R1NEMjgzTUs1SjNoZkMwZnZIeFM3bWVTYlI2N3ZTd205N0ViMUtETEF3Q09hWEFCZHQ1OHVORUI5aUZTR2VqamU1Tmt0VmRTaEN3Zy1JamZKVGVFYVRmZm5hdQ?oc=5",
-  "clave": "access europe lags psychologists spain strain under",
-  "capturado": "2026-10-30",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "mental health",
-   "psycholog"
-  ],
-  "ruido": []
- },
- {
-  "id": "5bf04122ad48",
-  "fecha": "2026-09-30",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR ANVISA (sustituye al feed de gov.br, que rechaza conexiones)",
-  "medio": "G1",
-  "titulo": "Setembro Amarelo reforça cuidado com a saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY1VBdmk4S0lwYWJuNm5UeHpVci1INGlXOC1TNUw0WlRJRUdMaDFCX0lJWjlDSGI5WFQ2c0VNdE5MejB6N0phNTlRSkJRTFlPS1pKVWt2WUJUeVNEVXB4cFpNbG94VGpsOXpFNEhlWkY3NFJ3WnJ4c0pMelQtSENfUHBFLUUzNmV6QTF2VDJZa0hPal9lNmFzNkNtQllyMDY1bG9VS0ViME1QaWZMX21JWUxRbXdtZl9tZFdUSGJNZG5aWGPSAdIBQVVfeXFMT1UwMXVBTkZIWGk5NlBGNk5HcTYzbUlKWVhlR292emduNDV5ckdYUWpYakhfVW5Vd1YzZ05sdU9Td3d0dkp2d0liRDhTRHEyaWNXUlc4eDM3SmVmSzJnREdESEc1QXkxemRmNTRidC04a2k5eVFFMXZsYkIwRU0zTy1vMWE0Y29Od2FzaU9EelM3Z19XVGtfdHRGdjVJbUpmZGpyZzBwWjBmNGtuR19nWkl1dGZzVW9kT29tejNsZmduRmRfS3V6RUhPNXBTVzdIYUdn?oc=5",
-  "clave": "amarelo cuidado reforca setembro",
-  "capturado": "2026-12-12",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
  }
 ]
