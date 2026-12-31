@@ -1,5 +1,62 @@
 [
  {
+  "id": "75174d4d5358",
+  "fecha": "2026-12-31",
+  "carpeta": "01 ESPAÑA",
+  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "titulo": "Urticaria crónica: hacia el control total en 2027",
+  "resumen": "alergologia mariasanchezmonge avances terapeuticos el objetivo terapeutico de los especialistas en alergologia para 2027 en lo que al abordaje de la urticaria cronica se refiere es alcanzar el control completo de la enfermedad y normalizar la calidad de vida de los pacientes. \"debemos tratar hasta conseguir la ausencia de sintomas y mantener el tratamiento mientras persista la actividad de la enfe",
+  "url": "https://www.diariomedico.com/medicina/alergologia/urticaria-cronica-control-total-2027.html",
+  "clave": "2027 control cronica hacia total urticaria",
+  "capturado": "2026-12-31",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "terapeut"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "fecf7615089f",
+  "fecha": "2026-12-30",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "Psiquiatría tilda de \"torpe\" la resolución sobre internamientos involuntarios pero descarta cambios en la práctica clínica",
+  "resumen": "alfredo calcedo, experto en psiquiatria legal y secretario de la sepc, analiza el impacto de la sentencia del constitucional la justificacion de un ingreso urgente responde siempre al cuadro clinico del paciente y ademas : ni el diagnostico psiquiatrico ni el informe forense sustituyen el derecho a defenderse en un ingreso",
+  "url": "https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261230/psiquiatria-tilda-de-torpe-la-resolucion-sobre-internamientos-involuntarios-pero-descarta-cambios-en-practica-clinica/369487_0.html",
+  "clave": "cambios clinica descarta internamientos involuntarios pero practica psiquiatria",
+  "capturado": "2026-12-31",
+  "puntos": 7,
+  "prioridad": "A",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "psiquiatr"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "e6ec291ae675",
+  "fecha": "2026-12-30",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "somosciclico.com",
+  "titulo": "Reforma de la ley de salud mental: la ONU pide retirarla y advierte por las internaciones involuntarias",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcGNZcy1FZ0padm1zNXBCVmZlMU5zdVVJRkhaczBqV01CNE5QcXJWXzNYWm9lNlBxcGFaMlE3eEl0dUZnMDBvOVdFdjN2clFNR0d3NG5NMmlfeUJoOEhfTmRNMnZoWkFBcDRGUmUyOFJFeEFjb0ExMGdJZHA4NlFjT2JFYw?oc=5",
+  "clave": "advierte internaciones involuntarias pide reforma retirarla",
+  "capturado": "2026-12-31",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "435c3311d0be",
   "fecha": "2026-12-30",
   "carpeta": "01 ESPAÑA",
@@ -704,6 +761,25 @@
   "ruido": []
  },
  {
+  "id": "0cd136b8fb5d",
+  "fecha": "2026-12-24",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR deals",
+  "medio": "Terra",
+  "titulo": "Saúde mental na empresa: mais do que estratégia, é investimento",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWm13VS1KbTNSS0MzQ3NWcXgzRzVsdDByYjJtYlhnUUphemIxSUlUM01tNmxSTDdwSHY2WHFCeDBINXlfTFBUMmhYWmtHc1lUTUlleGszR2t4U3I1U0dJU3RLQUgxcnc1QmVsNFItMnBOcE9XTENfUHJQQ3FDNTJyTjRiNnliZVd1UkFFUGxJY2IybUxwb21Jcy1WTTJrRE10cDBhVGpqZXVXcFVqVjdsSEJvb0d1NzRRWmZWNDh4OTcwOHpDTXM0Rlh5a2NSS29XdXJHQTFFRXlTMWdSSXpOanBoTWpFSnNHdHlnZXc4OVozUUc2elVXMHYzTDBFdzA?oc=5",
+  "clave": "empresa estrategia investimento mais",
+  "capturado": "2026-12-31",
+  "puntos": 3,
+  "prioridad": "B",
+  "categoria_auto": "empleador_aseguradora",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "ac15fb912cfe",
   "fecha": "2026-12-24",
   "carpeta": "05 GOOGLE NEWS",
@@ -1282,6 +1358,26 @@
   "categoria_auto": "regulacion",
   "topic": [
    "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "9ad4ea8633c1",
+  "fecha": "2026-12-21",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Porque a informação não para!",
+  "titulo": "Câmara publica lei que cria política de atenção à saúde mental para pessoas com ludopatia - Portal SCDN",
+  "resumen": "camara publica lei que cria politica de atencao a saude mental para pessoas com ludopatia portal scdn - porque a informacao nao para!",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOUtrZWJFVWViUHFCQlFTcUU5eEhGNm40RHZzQmNmRUF3aFJqZzVhSDdYQ3poLVFXeUVtdnlKOTBPYnJMV1gtZzJiYlczU2VwT0dNY1FWdUpSUnpfWlpOZ2ptdHpjZmlsY1dZd3VkbGtnMFdvdV80SGFTbHpmWWN2d1paN0NOeVhab3psQXhHeXpiQ3lRMEN4VlViQ1gtV2U3b25fVHZoNWs2QjRSNzFUQkZlR1k3RkFvU2VTdlRn?oc=5",
+  "clave": "atencao camara cria ludopatia pessoas politica publica",
+  "capturado": "2026-12-31",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "saude mental",
+   "ludopat"
   ],
   "ruido": []
  },
@@ -31528,6 +31624,25 @@
   "ruido": []
  },
  {
+  "id": "e8c14658bbea",
+  "fecha": "2026-10-10",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "www.gov.br",
+  "titulo": "Esporte também é conexão: como a atividade física pode contribuir para a saúde mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdFdhOXN0M1hPZFRtSnJqOFlNd0IzbW1VUjVUamxWc19Rb3RsYVo3ZXBHS2hndHFybWZRRmQyQ3FFOEpUbzFZWXFWTWd0QzBoYUYzbHoya3NEUkV2djNjcllDY2FKRDI5ZmZkTW1jeExFM2pDQl9SekZBN3Z2dGNnX3VXY1RFVGI0STJMYlpoSWQ0ZEJ1YjhCWHZidzVPWF9SNm1tZUluaWl4VXJsTEIzNUhRM1ZndENGcGctbUpXYTR0NTc0Y0ZZ?oc=5",
+  "clave": "atividade conexao contribuir esporte fisica pode tambem",
+  "capturado": "2026-12-31",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "7e0124a465a4",
   "fecha": "2026-10-10",
   "carpeta": "05 GOOGLE NEWS",
@@ -35625,226 +35740,6 @@
   ],
   "ruido": [
    "jornada"
-  ]
- },
- {
-  "id": "8241a96e8a1b",
-  "fecha": "2026-10-01",
-  "carpeta": "03 BRASIL",
-  "feed": "Startups",
-  "medio": "Startups",
-  "titulo": "Wellhub amplia FIDC em R$ 100M e libera mais crédito para parceiros",
-  "resumen": "wellhub | foto: shutterstock um ano apos entrar em servicos financeiros com r$ 100m em credito, empresa injeta mais capital para apoiar academias parceiras o post wellhub amplia fidc em r$ 100m e libera mais credito para parceiros apareceu primeiro em startups .",
-  "url": "https://startups.com.br/negocios/estrategia/wellhub-amplia-fidc-em-r-100m-e-libera-mais-credito-para-parceiros/",
-  "clave": "100m amplia credito fidc libera mais parceiros wellhub",
-  "capturado": "2026-10-01",
-  "puntos": 8,
-  "prioridad": "A",
-  "categoria_auto": "producto",
-  "topic": [
-   "wellhub"
-  ],
-  "ruido": []
- },
- {
-  "id": "45b9ea75c58d",
-  "fecha": "2026-10-01",
-  "carpeta": "03 BRASIL",
-  "feed": "Conselho Federal de Psicologia",
-  "medio": "Conselho Federal de Psicologia",
-  "titulo": "Planos de saúde e plataformas digitais: Conselho Federal de Psicologia promove diálogo com ANS sobre remuneração decente às profissionais psicólogas",
-  "resumen": "a sugestao legislativa nº 12/2025 (sug nº 12/2025), em tramitacao na comissao de direitos humanos e legislacao participativa (cdh) do senado federal, sob a relatoria da senadora ivete da silveira (mdb/sc), propoe a instituicao de remuneracao minima por atendimento psicologico … o post planos de saude e plataformas digitais: conselho federal de psicologia promove dialogo com ans sobre remuneracao d",
-  "url": "https://site.cfp.org.br/planos-de-saude-e-plataformas-digitais-conselho-federal-de-psicologia-promove-dialogo-com-ans-sobre-remuneracao-decente-as-profissionais-psicologas/",
-  "clave": "conselho decente dialogo digitais federal planos plataformas profissionais",
-  "capturado": "2026-10-02",
-  "puntos": 7,
-  "prioridad": "A",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "0f50e3ddf37b",
-  "fecha": "2026-10-01",
-  "carpeta": "01 ESPAÑA",
-  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "titulo": "No todas las depresiones son iguales: el diagnóstico debe personalizarse",
-  "resumen": "psiquiatria carmenfernandez investigacion cientificos del instituto de investigacion sant pau ( ir sant pau , vinculado al hospital del mismo nombre) de barcelona proponen un cambio de paradigma en la forma de estudiar y abordar clinicamente la depresion . el trabajo, una revision de la evidencia disponible, plantea la necesidad de superar los diagnosticos psiquiatricos tradicionales basados en ca",
-  "url": "https://www.diariomedico.com/medicina/psiquiatria/depresiones-son-iguales-diagnostico-debe-personalizarse.html",
-  "clave": "debe depresiones diagnostico iguales personalizarse todas",
-  "capturado": "2026-10-01",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "research",
-  "topic": [
-   "psiquiatr",
-   "depres"
-  ],
-  "ruido": []
- },
- {
-  "id": "82f1fcc92e39",
-  "fecha": "2026-10-01",
-  "carpeta": "01 ESPAÑA",
-  "feed": "infosalus.com",
-  "medio": "infosalus.com",
-  "titulo": "La infección activa de hepatitis C es cuatro veces más prevalente en trastorno mental grave, según SEPSM, SEPD y AEEH",
-  "resumen": "la asociacion espanola para el estudio del higado (aeeh) y las sociedades espanolas de psiquiatria y salud mental (sepsm) y de patologia dual (sepd) han elaborado un documento a traves del que han expuesto que la infeccion activa por el virus de la hepatitis c \"es aproximadamente cuatro veces mas prevalente en las personas con trastorno mental grave que en la poblacion general\".",
-  "url": "https://www.infosalus.com/salud-investigacion/noticia-infeccion-activa-hepatitis-cuatro-veces-mas-prevalente-trastorno-mental-grave-sepsm-sepd-aeeh-20261001114249.html",
-  "clave": "activa aeeh cuatro grave hepatitis infeccion prevalente segun",
-  "capturado": "2026-10-01",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "research",
-  "topic": [
-   "salud mental",
-   "psiquiatr"
-  ],
-  "ruido": []
- },
- {
-  "id": "ee11426e0884",
-  "fecha": "2026-10-01",
-  "carpeta": "04 GLOBAL (solo con ángulo local)",
-  "feed": "Fierce Healthcare",
-  "medio": "Fierce Healthcare",
-  "titulo": "<a href=\"https://www.fiercehealthcare.com/regulatory/state-officials-weigh-behavioral-health-policy-issues-bht-2026\" hreflang=\"en\">Crisis responses, H.R. 1 fallout are challenging states' mental health delivery</a>",
-  "resumen": "state officials spoke frankly about the challenges they face in delivering equitable mental healthcare during policy sessions at the annual behavioral health tech conference last week, held in nashville.",
-  "url": "https://www.fiercehealthcare.com/regulatory/state-officials-weigh-behavioral-health-policy-issues-bht-2026",
-  "clave": "challenging crisis delivery fallout responses states",
-  "capturado": "2026-10-01",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "mental health",
-   "behavioral health"
-  ],
-  "ruido": []
- },
- {
-  "id": "57ee6b555ce7",
-  "fecha": "2026-10-01",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Análisis Digital",
-  "titulo": "La salud mental y la trampa del espejo: cuando el relato reemplaza al Estado",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZHluMVUzanotWjFwX0huSmE4VE9peXJWdWRvU3BLTnJHVmV0UEZ1am1lUXBQYmQwNktRUEVQMEd6MTVkSDNudW0tN2RxUHpsaGtqN0ZqMzNGN0dNTFpoTmU2WWttQkdWdDF1YWtSck5LX2tWVDRSME5kcnVkOGQ0NEFPSHYtMXQ0eGpsUlo5TmlyRDJtcnRCZDNZQWw1ZFpXVVhfM3BXY0ttMEx4bU9pZk1WdzdIM0VlajlPREt4Uzd5MVR5M29WcQ?oc=5",
-  "clave": "cuando espejo estado reemplaza relato trampa",
-  "capturado": "2026-10-02",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "592c7092cdb5",
-  "fecha": "2026-10-01",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Tempo Real",
-  "titulo": "Após norma federal que proibiu bets, Alerj discute criação de núcleos de saúde mental para pessoas com vício em jogos de azar no Rio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5VUtkZjVBSDZNUGhZMU5GNVpndVB5LUlXZDlRUExuY2ozTDItRzRlbkQ4eUZGTDQwYnA4Z1RfN3ZtWjVIWmZaVmFhaFdNM3RVTWJpZGEwaE9oNDU1NzVrcnloODVtSU9RN0Ita3lyeDdCVUJjajNUVTN3MA?oc=5",
-  "clave": "alerj apos azar bets criacao discute federal jogos",
-  "capturado": "2026-10-02",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "c2e79f0fa215",
-  "fecha": "2026-10-01",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Diari ARA",
-  "titulo": "\"Llevamos a Paula al menos cien veces a urgencias antes de que se suicidara\"",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX3c0UHVuS213QlM3TF9pV0h1N29zVWJRUHhZWDZtZXdfREYyeVFnNWQ3ZjcxOEpGWlJDekl0bHE4Z2xsemh6amtFRUE1a1QzSXdIak9vbWkxT3VBclRwUlJEWnpjcmlaRHNwdHlEQkphb2JRVHE1VFozbWU5TXpZVFNZQ1Fha3FCc0ZLRXJ5cnJENFhUbF9OT282ZmlLd0E?oc=5",
-  "clave": "antes cien llevamos menos paula suicidara urgencias veces",
-  "capturado": "2026-10-15",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "suicid"
-  ],
-  "ruido": []
- },
- {
-  "id": "57ca8d16896d",
-  "fecha": "2026-10-01",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "La Razón",
-  "titulo": "Zamora reunirá más de 500 personas para conmemorar el Día Mundial de la Salud Mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVjgxYndHa2Joa0ZXRnRKWWgtdmtZSFpHbWZRQlZEX01nZjBUVUJ4N0lFcDFnTTJxSV80Wk5qRTQ4LVVFbHlXUTBqeVkyZWUxVWhfaUpxVGU2cTl4aVRRR0hDUmltNjgyQXNPbEQ4RzF1N3lMRUN3WDJRSVhvWkkxVE9aTEJRdmxtSFVqNWo3QjhaY3JtS1cteDBmUHRBOFljdFh6VTFyUGlrZWI2bzRxdUFseENFeGVrTVFkbXRXOUd0czF4cFlqdVA5bG5oQmtfSWs1RlAzZHlBbERf0gHwAUFVX3lxTE0xSG9LNDB3aXlib3drNHY3d3J3WGk1dzlHUlR2RTllQVE2YzJUSGdfWXNON2JNcnFOM2tzak5iczBCc3RtWm9wZllKM2t3Umw4cFR0WGtZVFBPX2VDVEVMTVA5SVZiaXNVOVR5Y2JUV0lEbDBqTFFzM3ZFVzJJTnFIWUJ1UDBtZ1BlaW90MGFHR2QtUjZ0RjMxQ091cmhqVUJVaUJhTFZzYlQyOVQ1OHdmY1JIVURlbU9TZWN2ZmpkTUV2Tm1wNmw5UjJWSVYycE5NV0FFMDFXRWtwMTdnYmxKLWFEckpuZ2JLSEpxTlhxRQ?oc=5",
-  "clave": "conmemorar mundial personas reunira zamora",
-  "capturado": "2026-10-01",
-  "puntos": -1,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": [
-   "dia mundial"
-  ]
- },
- {
-  "id": "67f481b420da",
-  "fecha": "2026-10-01",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura de Maricá",
-  "titulo": "Maricá realiza roda de conversa sobre saúde mental e ansiedade para jovens de Itaipuaçu",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNXzBOVE96U3p0WkJkMW02NllYUzBORE9HM2EzeElhLUxWblN1ZmlTTWxQMU9MYlFlc2pyVWNVVm80dnRBWVdST0ZoRGNWbmEwUjJvbFI4Yy1Bc1E5RUJuWGdSS0dmbDVsYnVQRnJiNi1VdkZGOWVHVUxDZVlaOXMtaXBsQkI2TUlqR1FkSDFUNDBnaXdCVjNvVlZReXk4VUVXSVN5UXl2LXAzekFiMVdrOXE5WGpkUEdoc0ViS2lVU2dlY0k?oc=5",
-  "clave": "ansiedade conversa itaipuacu jovens marica realiza roda",
-  "capturado": "2026-10-28",
-  "puntos": -3,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental",
-   "ansiedad",
-   "ansiedade"
-  ],
-  "ruido": [
-   "roda de conversa"
-  ]
- },
- {
-  "id": "227b37b8a0e4",
-  "fecha": "2026-10-01",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura Municipal de Barra dos Coqueiros",
-  "titulo": "Grupo Mulheres Mais participa de roda de conversa sobre saúde mental na aposentadoria",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSVNsZUhrQU9LYV9GYU9sWnE5cVAyTTNXWHdrUld1b0ZXMkMyUVNMWGVTNkxiMGU1cmxZOWR5OURjaVhfVzFVbzRzTnA0bHVFb3FwRkNKN19YcW0xd1lvdDNUUlZzMlFXaWtpWmpLVnFuekRTbFJVbTBrb3VoVFRZR252SDVibEZib0QwRjFDZmw5M1dRckhmMVIzT1VyUzNFUS00TUFPaDQ0ZF9faHB5aHlLdFZMSUt0d3pDRWl5ejgyS2JaYzQ1ZnJ1YXl6WFN2bXlQRHpB?oc=5",
-  "clave": "aposentadoria conversa grupo mais mulheres participa roda",
-  "capturado": "2026-11-27",
-  "puntos": -3,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": [
-   "roda de conversa"
   ]
  }
 ]
