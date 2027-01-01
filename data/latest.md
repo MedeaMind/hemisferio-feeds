@@ -1,5 +1,5 @@
-# Hemisferio — señales 2026-12-23 → 2026-12-31
-52 ítems con tema salud mental de 1197 leídos · 51 historias únicas · A=7 B=16 C=28
+# Hemisferio — señales 2026-12-24 → 2027-01-01
+50 ítems con tema salud mental de 1200 leídos · 50 historias únicas · A=6 B=15 C=29
 
 ## PRIORIDAD A — hechos con datos (leer artículo completo)
 - [2026-12-29] [05] **Empresas terão mais 90 dias sem multas por descumprimento de regras sobre saúde mental no trabalho** — Rádio Cidade 99.7 FM · cat≈regulacion · 9 pts
@@ -9,8 +9,6 @@
 - [2026-12-30] [01] **Psiquiatría tilda de "torpe" la resolución sobre internamientos involuntarios pero descarta cambios en la práctica clínica** — Redacción Médica - Home · cat≈regulacion · 7 pts
   alfredo calcedo, experto en psiquiatria legal y secretario de la sepc, analiza el impacto de la sentencia del constitucional la justificacion de un ingreso urgente responde siempre al cuadro clinico del paciente y ademas
   https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261230/psiquiatria-tilda-de-torpe-la-resolucion-sobre-internamientos-involuntarios-pero-descarta-cambios-en-practica-clinica/369487_0.html
-- [2026-12-23] [05] **Académica UACh expuso sobre Ley 21.331 de salud mental** — veredictum.cl · cat≈regulacion · 6 pts
-  https://news.google.com/rss/articles/CBMilgFBVV95cUxObjJCZmp0anhJTUhvSG5NT01OR0hRNndIRWtvSGt3dVdrRl84a1Rlb2ppcW92S3BXRS1qVDY0V1p0MDkyVUJTQVo3Tm1wT1U1bVRqck1yZEtrQmR2SjIxNmpTNjdtSnRPSFhlLWRlYVVlRk1ZUWlpendBaWtqb3AwLWZ0UlNYMVR1TUV6VE1jbGZfdzdjRXc?oc=5
 - [2026-12-24] [05] **Lei de reforma da saúde mental na aviação é sancionada e dá 18 meses à FAA para revisar as regras médicas** — Avi-Go · cat≈regulacion · 6 pts
   https://news.google.com/rss/articles/CBMifkFVX3lxTE5Va25RUUFhbkdBNXU1VEVuR2kwQUN0M0hHWTlpUGhtdEdQemhJc25USHdoTC1TNU5kTmxDR1pCREpJS0t5SXJpcTd1ZXV2WlhOR01DOGR3N2s2SEdacDdRYS05bUNidE1GaWlGekZWQXdYVmd0Um5RZGJIVHVDUQ?oc=5
 - [2026-12-26] [05] **Ley de Salud Mental: los 6 cambios más polémicos que expertas de la ONU piden frenar** — NewsDigitales · cat≈regulacion · 6 pts
@@ -19,13 +17,14 @@
   https://news.google.com/rss/articles/CBMikwJBVV95cUxOaWg2NkdaOWczTnFaNGoxdU1tVVc4Y0dLaF9hUGlvYndvZjBDb2dfb2pRNmg2Y1ZWOUxFRzd5TlBfRjlJbHN4TG1NTF9FZ3lwdFJaVFQ4bzJnNmdtbWdjVlJHclItYm5VME5qYTV0QVhtVzZrVVU3blBsLVBoY0RHYy02WWdjQnVCUUEyZllEQkZRcl9WNERxTHY4NDktNUpoOE41UTktWVlIODJKa183amJQVm5EbEVqUmxVenRKV25nLUJaOFJmQnlQNjgwS1pIZjRLcDRtMUlHTWhmRDZZUGhKWkZvUnpZemtNZGVodWRXeWExQzBoODlXdjZfZnN5QkN5dFNzengzMWtqcjJwaUVBa9IBmAJBVV95cUxQZF9FLUQtSlQ2MjRmNWQwSC13UmJvUTAwVDZRZi1NdTdyQnk1VjFBbzZ0bnNBUjVQSWRkZWgxN0xWSGVBYmVXQVpEX05Ob1pNMl9xUDB5VFZxSEh3ZC1MOFV0eF8yTi1tck4zZ21ZY0ZUN1cwVjEyeEsxLVZiY29LOFYtZ3J3d3dnbUFBLWYzeTF1TW1qMThCRlBWUERLYmVNdkN6QVNQTzFNci1XdGxLR1FhZWxQN2FldHd4ai13SHpIUGhsVmpwMVNSX1ZNUlAxbHYxY2FxTlNtQllPQk82VjQ2dWl2ellMZWQzNGxXMVJHekxzS0l5RlFoMldXR2NjSWU3WWxwTnBDRHdSeWZWY2xySmhvOV85?oc=5
 
 ## PRIORIDAD B — contexto útil
-- [2026-12-23] [05] **NR-1 e riscos psicossociais: Responsabilidades na proteção da saúde mental** — Contadores.cnt.br · cat≈empleador_aseguradora · 5 pts
-  https://news.google.com/rss/articles/CBMi0wFBVV95cUxORVNwM3VvQnVTUERlRVp6Z3daSHdqQTI0RHJ5RjRKTUF5MFhacVQwU0h1cF9HbXJxb0VBT0xqWHdfR3ZlMkFENV9Qd1NRZG9uVUR4Y0RhWTlkVEhLVU1BRmZBT0N6UnFYUk4yVVpTaU4yZG9zRGl4N2h3emxYSmdIN292cWtsQWtheW1lNk9DdWhBNUo5Y0NCYU41eWV3MExJQXZyVXI0bDdGTC1ob1FMbXJMRThpR3hVT2RuUHVzekw1MldoM2gzUFA4QmpfRnoxdEVr?oc=5
 - [2026-12-25] [01] **La "polémica" unificación de los trastornos de la personalidad: riesgo de sobrediagnóstico y 30 años de investigación en juego** — Redacción Médica - Home · cat≈research · 5 pts
   la asociacion americana de psiquiatria ha propuesto unificar los diez trastornos de la personalidad actuales en un unico diagnostico, pasando de un modelo categorial a uno dimensional los profesionales citan sobrediagnos
   https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261225/la-polemica-unificacion-de-los-trastornos-la-personalidad-riesgo-sobrediagnostico-anos-investigacion-en-juego/369001_0.html
 - [2026-12-26] [05] **Banksyastur lanza su calendario solidario en defensa de la sanidad pública y la salud mental** — Radiotelevisión del Principado de Asturias · cat≈producto · 5 pts
   https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTTNTbTZxMDVhaUhqVE8ta1kzaG9jdWpmVnFVc0pqaFBrOUZXTTF1RXFqRzhrRTR3d19yX1lVNGpVQXhXYlhWREFGVFdkRk9xemg5YUotVzFnMWtSb3ZOZUxLUDY5VUtOeHlsTW93Yi1KRW1nU1JnWTUxdXgxRHJVcUItV0J2dm84VGE4dl9vTFNjVEFEcGJGYlBTd3c1NU1CUWViWVJkdGtVMmxzV3NzclRpU2hIQndsRGZ5eVBiakI5dElUeVlxNU1TRHlCUmRIblNJUzIyMEFnUFZ5LVFUaEZzWElPZEtnTGNwNWhqV0LSAfYBQVVfeXFMUGlxU3Y3VzVwVmVZakJSWksxaEYwdF9Hc2NscURnYlFVaWJmdzcxWUJ1UlA0WG8ybGVncUhDanNUMmwyYnRwSWpQdjkwNkdaRXJ1eHVfUThaYVl0VVVGRldGNzBTTnN2dHBQT0V5WGtMNFpTMXNvckF6aFN5dTVxV0ZMdVlkendSdzhVTzl3czZjVVYzOXVCbHgyajRFQmNPQVJOLWFCakZEUnpuVWFCNGpYcDZ2VWFTc21oS29IdkVFYlZJdy1vWjEyaXVrbFpobEdYRXdHbFJiTHhUeDNuOC0yQ3hXYUhTckJVM09HR2ZGQm1WOThR?oc=5
+- [2027-01-01] [01] **El 'trabajo invisible' de los MIR: así afecta la carga oculta de los hospitales a su formación y a su salud mental** — Redacción Médica - Home · cat≈research · 5 pts
+  un estudio cientifico pone el foco en los efectos de la burocracia, los turnos prolongados y 'el peso del silencio' entre los residentes los investigadores reclaman una mejora de los programas formativos y un cambio cult
+  https://www.redaccionmedica.com/formacion/mir/20270101/el-trabajo-invisible-de-los-mir-asi-afecta-la-carga-oculta-hospitales-su-formacion-salud-mental/369510_0.html
 - [2026-12-24] [03] **Câmara aprova medidas de prevenção à depressão e ao suicídio em autistas** — Medicina S/A · cat≈regulacion · 4 pts
   a camara dos deputados aprovou projeto de lei que inclui a prevencao da depressao, da automutilacao e do suicidio entre as diretrizes da politica nacional de protecao dos direitos da pessoa com transtorno do espectro aut
   https://medicinasa.com.br/depressao-suicidio-tea/
@@ -40,11 +39,9 @@
   https://news.google.com/rss/articles/CBMif0FVX3lxTE94T1VrTjhIUmFFZTdfdmlrVUs4V2V0dDh1Sy1fLTBFRjBISUlXeXd5NGdzSXVHX2F4LVR2R3YydUdOenM4RFBDMmNnaHFkWjJCNzJZTC1jWXFaWENIQUhFSU1YLWxITzFqY2Z6Mlptb0JqNGx3YTdMXzU0dDMwdjg?oc=5
 - [2026-12-30] [05] **Reforma de la ley de salud mental: la ONU pide retirarla y advierte por las internaciones involuntarias** — somosciclico.com · cat≈regulacion · 4 pts
   https://news.google.com/rss/articles/CBMigwFBVV95cUxNcGNZcy1FZ0padm1zNXBCVmZlMU5zdVVJRkhaczBqV01CNE5QcXJWXzNYWm9lNlBxcGFaMlE3eEl0dUZnMDBvOVdFdjN2clFNR0d3NG5NMmlfeUJoOEhfTmRNMnZoWkFBcDRGUmUyOFJFeEFjb0ExMGdJZHA4NlFjT2JFYw?oc=5
-- [2026-12-23] [01] **La FDA autoriza un ensayo con dióxido de cloro en cáncer y da alas a las pseudoterapias** — DiarioMedico - Plataforma de profesionales sanitarios · cat≈research · 3 pts
-  oncologia naiarabrocal polemica el dioxido de cloro, un potente agente oxidante utilizado como desinfectante y blanqueante y al que durante anos se han atribuido propiedades terapeuticas sin aval cientifico, se va a inve
-  https://www.diariomedico.com/medicina/oncologia/fda-autoriza-ensayo-dioxido-cloro-cancer-da-alas-pseudoterapias.html
-- [2026-12-23] [05] **Em parceria com o MDHC, Fiocruz realiza oficina sobre saúde mental e bucal para pessoas LGBTQIA+** — www.gov.br · cat≈partnership · 3 pts
-  https://news.google.com/rss/articles/CBMi6wFBVV95cUxONFlvLThkT3hucjdCYVRIc0tQcFQ3ZmpPb0tBak9PUmk1R1BpSlVKNVpMSzQxakQ0MVlieGtiWjY1Y0lTVE9pSUlPWXVHNURTd1FUZnp6cWFIc3Qyb2JoRVY5M1R2Wmo5eXlSaVZ2VWxpMlJYemw3bmNJLUxpeUhhZ041NkVYOEtlV1BuaFdod1U4Xzh3T01OenVTaU5wd283ZTZzUUl2TnNpTUJSWmtaZDFzV09wY2lsZGhmV3MxaVpXUlFZY0F2VXNtZld0RUtJWjE5d1dKTFAxVGRZWWpQQXV0U2dySERDUXo0?oc=5
+- [2026-12-31] [01] **Cuidar sin romperse: la profesión sanitaria reclama mejores plantillas, más especialidades y mayor estabilidad para 2027** — Redacción Médica - Home · cat≈sistema_publico · 4 pts
+  de la medicina rural a la salud mental: ocho profesionales analizan los retos del sistema publico y la necesidad de conciliar el colectivo sanitario exige a las administraciones mas plazas, estabilidad laboral y el recon
+  https://www.redaccionmedica.com/profesionales/20261231/cuidar-sin-romperse-la-profesion-sanitaria-reclama-mejores-plantillas-mas-especialidades-mayor-estabilidad-para/368922_0.html
 - [2026-12-24] [05] **Saúde mental na empresa: mais do que estratégia, é investimento** — Terra · cat≈empleador_aseguradora · 3 pts
   https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWm13VS1KbTNSS0MzQ3NWcXgzRzVsdDByYjJtYlhnUUphemIxSUlUM01tNmxSTDdwSHY2WHFCeDBINXlfTFBUMmhYWmtHc1lUTUlleGszR2t4U3I1U0dJU3RLQUgxcnc1QmVsNFItMnBOcE9XTENfUHJQQ3FDNTJyTjRiNnliZVd1UkFFUGxJY2IybUxwb21Jcy1WTTJrRE10cDBhVGpqZXVXcFVqVjdsSEJvb0d1NzRRWmZWNDh4OTcwOHpDTXM0Rlh5a2NSS29XdXJHQTFFRXlTMWdSSXpOanBoTWpFSnNHdHlnZXc4OVozUUc2elVXMHYzTDBFdzA?oc=5
 - [2026-12-27] [01] **Un nuevo biomarcador en anafilaxia mejora el diagnóstico y abre una nueva vía terapéutica** — DiarioMedico - Plataforma de profesionales sanitarios · cat≈research · 3 pts
@@ -68,12 +65,8 @@
 - [2026-12-29] Saúde mental e atenção primária precisam ser tratadas como investimento, afirma executivo da Cogna — Saúde Digital News
 - [2026-12-29] Donostia elaborará un mapa por género, edad y barrio para tratar la salud mental de sus jóvenes — El Diario Vasco
 - [2026-12-31] Urticaria crónica: hacia el control total en 2027 — DiarioMedico - Plataforma de profesionales sanitarios
-- [2026-12-23] Homicidio en el Vilardebó: cruces políticos en redes y reclamos por la Ley de Salud Mental — Diario La R
+- [2027-01-01] Janeiro Branco 2027 começa com alerta para responsabilidade coletiva pela saúde mental — Tribuna do Sertão
 - [2026-12-30] Congreso de Durango aprueba nueva Ley de Salud Mental; ¿qué contempla? — PostaMx
-- [2026-12-23] Úrsula Perona, psicóloga experta en alta sensibilidad (PAS): "En nuestra sociedad no está bien visto ser sensible" — infosalus.com
-- [2026-12-23] SOS: no me acuerdo de nada de lo estudiado para el MIR — DiarioMedico - Plataforma de profesionales sanitarios
-- [2026-12-23] Cómo responder a las preguntas incómodas en Navidad sobre pareja, hijos y trabajo sin generar conflictos — infosalus.com
-- [2026-12-23] La soledad en personas con problemas de salud mental grave — La Casa Encendida
 - [2026-12-24] Classes for health workers and police officers in Ceuta to manage suicide attempts — Confidencial Digital
 - [2026-12-25] pacientes | Los adolescentes que más consumen alcohol y cannabis tienen mayor riesgo de sufrir depresión — https://www.consalud.es/rss
 - [2026-12-26] La salud mental: los responsables y la irresponsabilidad — The Objective
@@ -84,19 +77,24 @@
 - [2026-12-29] DF fortalece atendimento em saúde mental nas sete regiões de saúde — Secretaria de Saúde do Distrito Federal
 - [2026-12-29] Juíza defende audiências de custódia presenciais e cita presos com problemas de saúde mental — Jornal da Paraíba
 - [2026-12-29] Novas regras sobre poeira mineral e saúde mental expõem o custo de tratar segurança e meio ambiente como áreas separadas na indústria — Terra
+- [2026-12-29] Donostiarra, nola zaude?, un proyecto para preservar el bienestar emocional de los jóvenes — donostia.eus
 - [2026-12-30] ¿Y si lo más saludable fuera irse a la cama enfadado con tu pareja? Un psicólogo explica por qué — infosalus.com
+- [2027-01-01] Seguimiento epidemiológico de la salud mental en la zona DANA (SEDANA-SM) — Ministerio de Sanidad
+- [2027-01-01] Rio das Ostras cria política de saúde mental para servidores da educação — O Fluminense
 - [2026-12-25] El último empujón al MIR en Navidad: una "inversión" de tiempo donde pesa más lo psicológico que lo académico — Redacción Médica - Home
 - [2026-12-25] Psicóloga dá 5 dicas para quem deseja cuidar melhor da saúde mental em 2027 — Portal SGC
-- [2026-12-24] Saúde mental no fim de ano: como reconhecer sinais de alerta e buscar ajuda neste período — GZH (+1 medios más)
+- [2026-12-30] Libertad e ingreso en Salud Mental para el hombre de 86 años detenido en Villacarrillo — upday News
+- [2026-12-24] Saúde mental no fim de ano: como reconhecer sinais de alerta e buscar ajuda neste período — GZH
+- [2027-01-01] Janeiro Branco: campanha alerta para importância dos cuidados com a saúde mental — CNN Brasil
 - [2026-12-28] El trauma navideño del Ozempic se supera con rectitud en la pauta terapéutica y el blindaje de la salud mental — Redacción Médica - Home
 
 ## Estado de los feeds (hoy)
-- 01 ESPAÑA · Redacción Médica - Home · leídos 30 · nuevos 1 · ok
+- 01 ESPAÑA · Redacción Médica - Home · leídos 30 · nuevos 2 · ok
 - 01 ESPAÑA · https://www.consalud.es/rss · leídos 0 · nuevos 0 · ok
 - 01 ESPAÑA · Gaceta Médica · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · infosalus.com · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · El Referente · leídos 10 · nuevos 0 · ok
-- 01 ESPAÑA · DiarioMedico - Plataforma de profesionales sanitarios · leídos 10 · nuevos 1 · ok
+- 01 ESPAÑA · DiarioMedico - Plataforma de profesionales sanitarios · leídos 10 · nuevos 0 · ok
 - 01 ESPAÑA · Agencia Española de Medicamentos y Productos Sanitarios · leídos 30 · nuevos 0 · ok
 - 02 LATAM · https://www.contxto.com/en/feed/ · leídos 100 · nuevos 0 · ok
 - 02 LATAM · LatamList · leídos 10 · nuevos 0 · ok
@@ -112,13 +110,13 @@
 - 03 BRASIL · Conselho Federal de Psicologia · leídos 10 · nuevos 0 · ok
 - 03 BRASIL · Portal Médico · leídos 1 · nuevos 0 · ok
 - 04 GLOBAL  · Fierce Healthcare · leídos 25 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES deals · leídos 100 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · ES deals · leídos 100 · nuevos 1 · ok
 - 05 GOOGLE  · Google News · ES regulación · leídos 100 · nuevos 1 · ok
-- 05 GOOGLE  · Google News · MX / LATAM · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · BR deals · leídos 100 · nuevos 1 · ok
-- 05 GOOGLE  · Google News · BR regulación · leídos 100 · nuevos 2 · ok
+- 05 GOOGLE  · Google News · MX / LATAM · leídos 100 · nuevos 1 · ok
+- 05 GOOGLE  · Google News · BR deals · leídos 100 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · BR regulación · leídos 100 · nuevos 4 · ok
 - 05 GOOGLE  · Google News · PT Portugal · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES deals (edición US, hl=en) · leídos 42 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · ES regulación (edición US, hl=en) · leídos 51 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · ES deals (edición US, hl=en) · leídos 45 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · ES regulación (edición US, hl=en) · leídos 50 · nuevos 0 · ok
 - 05 GOOGLE  · Google News · EN sobre nuestros mercados · leídos 100 · nuevos 0 · ok
-- 05 GOOGLE  · Google News · BR ANVISA (sustituye al feed de gov.br, q · leídos 77 · nuevos 0 · ok
+- 05 GOOGLE  · Google News · BR ANVISA (sustituye al feed de gov.br, q · leídos 78 · nuevos 0 · ok

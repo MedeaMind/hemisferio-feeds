@@ -1,5 +1,121 @@
 [
  {
+  "id": "e7c0fc82842a",
+  "fecha": "2027-01-01",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "El 'trabajo invisible' de los MIR: así afecta la carga oculta de los hospitales a su formación y a su salud mental",
+  "resumen": "un estudio cientifico pone el foco en los efectos de la burocracia, los turnos prolongados y 'el peso del silencio' entre los residentes los investigadores reclaman una mejora de los programas formativos y un cambio cultural profundo para evitar el desgaste de los mir y ademas: los medicos temen los \"efectos negativos\" de limitarles las horas extra",
+  "url": "https://www.redaccionmedica.com/formacion/mir/20270101/el-trabajo-invisible-de-los-mir-asi-afecta-la-carga-oculta-hospitales-su-formacion-salud-mental/369510_0.html",
+  "clave": "afecta carga formacion hospitales invisible oculta trabajo",
+  "capturado": "2027-01-01",
+  "puntos": 5,
+  "prioridad": "B",
+  "categoria_auto": "research",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "20741681d54a",
+  "fecha": "2027-01-01",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Tribuna do Sertão",
+  "titulo": "Janeiro Branco 2027 começa com alerta para responsabilidade coletiva pela saúde mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNXJUM0RGbEE5T1B3a2Jld21YbEg1UThQbF9paFpOMHFNOTB4bEhYX0FtU1lDNWRIN0V0dmd6OWVrakNrQlZvRUNUVlZoUUdmSjVvNDVlWFRLMG0zT3N2UWxQMkYwcGdQZnNyeXpUSDlDaGFSSHd1NjJFdWgwRkN4THJTdlo1YloxWVcwRE16ZHJ6VVBhVVMtbmxLMVE0Q2RQbUtza01PaVdmcDBsVWc4Tzd0ZEFERkMtZndoWEhSQXZqZWNqNUxIUVdUU3k5cXNLczdDVWtsWXVyMGs4NTh4Y1B2bTc1MjVn?oc=5",
+  "clave": "2027 alerta branco coletiva comeca janeiro pela responsabilidade",
+  "capturado": "2027-01-01",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "f977480856d4",
+  "fecha": "2027-01-01",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Ministerio de Sanidad",
+  "titulo": "Seguimiento epidemiológico de la salud mental en la zona DANA (SEDANA-SM)",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSHVmSVJiMWdvckpFMkFYSk1ubTlRYVdna3hpRWktamZCbFB6aklZS0s4ZV9aN0EzS0VIRzY4dk9OMmd0aEdVMENzeDk4a3lLSEtJUUhnRUNwdVhuLWVxdGJwNGUzZm5nUGVFTmJyd1A5WlFGdm1ncmFZY2xsQm12bk5OZDdkdkxhLW1pNjZmbWtJWEwwS2o3STBGNlFyZw?oc=5",
+  "clave": "dana epidemiologico sedana seguimiento zona",
+  "capturado": "2027-01-01",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "562141cceb07",
+  "fecha": "2027-01-01",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "O Fluminense",
+  "titulo": "Rio das Ostras cria política de saúde mental para servidores da educação",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ1EyY1pFempEX3JTZEF1ODQ0OUZ0b29YOVhQVmtRX1prdnhYNi1CMXpMSGZzcDUxRWFTWmphdTl1SXJDMXRySERMZDJMbEpYaTk4U0RNblRlZUN6ZkNCN01yUlg3LTVrdEVkNWpRcE5BVDJXTzZMUVNsMWsyYnBFNzBGSnd1RldqLWNSbVBiSFJWSGJWbGFjNw?oc=5",
+  "clave": "cria educacao ostras politica servidores",
+  "capturado": "2027-01-01",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "68173f47045b",
+  "fecha": "2027-01-01",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "CNN Brasil",
+  "titulo": "Janeiro Branco: campanha alerta para importância dos cuidados com a saúde mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMUV0WTBlTmJwTlVYUy1xS3B3Rmw1cHNONE9kTFU0RXJkaE9HQmNzem5nUUpORWZMUVhTSlk3dmJ1VEF3VnhkWkdFY3RvLXN2cG85aFc5LTA0ZmQwdkpYSGZzMDB2QVhMTWNTVnQ3RVl6TzZTdXZ5R2dVZjd4a2o4UnZzNXNOR3dTdE9PemRVQ3pqYlNHaUV5YzZFWkQ5S1pUSF9oMXNJZGtsZjZPN2FmcUMxVGRKZw?oc=5",
+  "clave": "alerta branco campanha cuidados importancia janeiro",
+  "capturado": "2027-01-01",
+  "puntos": -3,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": [
+   "campanha"
+  ]
+ },
+ {
+  "id": "b14a1f87088e",
+  "fecha": "2026-12-31",
+  "carpeta": "01 ESPAÑA",
+  "feed": "Redacción Médica - Home",
+  "medio": "Redacción Médica - Home",
+  "titulo": "Cuidar sin romperse: la profesión sanitaria reclama mejores plantillas, más especialidades y mayor estabilidad para 2027",
+  "resumen": "de la medicina rural a la salud mental: ocho profesionales analizan los retos del sistema publico y la necesidad de conciliar el colectivo sanitario exige a las administraciones mas plazas, estabilidad laboral y el reconocimiento definitivo de sus especialidades y ademas: el gobierno garantiza la subida salarial del 5% para los profesionales sanitarios en 2027",
+  "url": "https://www.redaccionmedica.com/profesionales/20261231/cuidar-sin-romperse-la-profesion-sanitaria-reclama-mejores-plantillas-mas-especialidades-mayor-estabilidad-para/368922_0.html",
+  "clave": "2027 cuidar especialidades estabilidad mayor mejores plantillas profesion",
+  "capturado": "2027-01-01",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
   "id": "75174d4d5358",
   "fecha": "2026-12-31",
   "carpeta": "01 ESPAÑA",
@@ -133,6 +249,27 @@
    "psicolog"
   ],
   "ruido": []
+ },
+ {
+  "id": "ef8d79ce79d9",
+  "fecha": "2026-12-30",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · MX / LATAM",
+  "medio": "upday News",
+  "titulo": "Libertad e ingreso en Salud Mental para el hombre de 86 años detenido en Villacarrillo",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTTdSamJkTG9ENHpWY09PR1ROZTd3NXFMcWJfTFlvR3VfM3h2aWc2aV95SlY5U2luY1M5V1VRRE81d005ckFjT09MNjBMVEpIY0hJdlRlWkdnREJ0cFpRMUpSLV9nMVFpM0FmektKbWx3T0VfWk84Mm9tU2lWRVZaajhDQkdPaG1YLXB0akhqd2tiSHVRdU9KTm92aWRVS2xnLUZ6dnJhYV8tbk4xNDNreFkyYVRoRDg?oc=5",
+  "clave": "anos detenido hombre ingreso libertad villacarrillo",
+  "capturado": "2027-01-01",
+  "puntos": -1,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": [
+   "detenid"
+  ]
  },
  {
   "id": "90dc6f0f0022",
@@ -361,6 +498,25 @@
   "categoria_auto": "otro",
   "topic": [
    "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "7eebea172eb8",
+  "fecha": "2026-12-29",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES deals",
+  "medio": "donostia.eus",
+  "titulo": "Donostiarra, nola zaude?, un proyecto para preservar el bienestar emocional de los jóvenes",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4VXVUSjBmTTBGN1duTG1wRFY1a2NCX2R4NDBQQVVKVkU3bkllNlgwTXF0enNuT25SS1JRVFZWMl9ydEVJVHJvMUktdnZ3bXJ4bm43Vk1heTdHM3Y4UmI3ZjF3dm52UFdPZk5DcEhBdjFadWtxY00taC1ub1lNOTg?oc=5",
+  "clave": "bienestar donostiarra emocional jovenes nola preservar proyecto zaude",
+  "capturado": "2027-01-01",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "bienestar emocional"
   ],
   "ruido": []
  },
@@ -3898,6 +4054,25 @@
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaHMxUGFObVVTX0p1M280Z1NORVlaZFJFMDZsQjZmWUxfYmFkTmF1d0Q3RlU0OUQ5a2pxcDhfajNxSTlIajk5M0lQTlU0N2toMHlhVkdGRUxiZVBRQTFsQ3B5TFJxRXJFVGhNMHE4NnpkdUFvTzdsSUo3U0YzZWtKYVRBMEJOM1ZJZEJnTUFOMGFYdU0yNUlUQ0NZTHB6VGJjNVNPZDg1NDNlU181aXdBLQ?oc=5",
   "clave": "acesso idosos promove tecnologias voltadas",
   "capturado": "2026-12-28",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "40605efda891",
+  "fecha": "2026-12-15",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "AJN1",
+  "titulo": "Lei sancionada promove acesso de idosos a tecnologias voltadas à saúde mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVWdaWExDTXJxR3cta1pSYlptWDdDeGxtQzJtSndWcEt1a0VDemViVno5dFhVd0VpeGlnVFBYRU9HRDU3ekNneFdkYVNQT09CSUY4TmdpZV93Q3ZzN01EMkZJajk3bGp0SU9JMkluYXlfTEtnY2plNllIX1phWDdSYk9ienFOWFloQ0Q1SVNDeXo3TVNFVDlNRlFTdkJKT28?oc=5",
+  "clave": "acesso idosos promove sancionada tecnologias voltadas",
+  "capturado": "2027-01-01",
   "puntos": 4,
   "prioridad": "B",
   "categoria_auto": "regulacion",
@@ -35307,434 +35482,6 @@
   "puntos": -1,
   "prioridad": "C",
   "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": [
-   "jornada"
-  ]
- },
- {
-  "id": "5cc7e8d8436f",
-  "fecha": "2026-10-02",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "elblogoferoz.com",
-  "titulo": "SANIDAD | Los pacientes del Área Externa de Salud Mental del Complejo Hospitalario Universitario de Canarias exponen su obra en el Parlamento",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPaEdIVUZfTHFqQkx6a1ZCWWZ1Zk91czluTWRaaWVLM1M1WGx2NmN5WmF3VWpqQjVpRW5lVVBhcTZYSDdRNUQyaXJKNWFEWGtla1Z2N0J0NXhudWUxU0ltTkJYVnIzemFmQ3JYVUNROExFOG1pTURxbDN0cGhucURmWEFmMnBwcDNuUk13N1lBelFvMmdOOTFZcllzN1g1VW1YUzFnV2R4U1ZRMmJDNmRRZ3NrNTI1Nm9PSFR0Vk5sVkJUV0swLXFRelZWeXhncDNzZTFsRy0zcVJXVHRmTDllNzFWX0pSOGp1dlR5bE1Bc0lVWEppR29lNlYyU1NPRVJ0OVVwb3lIaHNkWTVJ?oc=5",
-  "clave": "area canarias complejo exponen externa hospitalario obra pacientes",
-  "capturado": "2026-10-02",
-  "puntos": 6,
-  "prioridad": "A",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "0c9fc185dda5",
-  "fecha": "2026-10-02",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Migalhas",
-  "titulo": "NR-1: STF discute critérios para sanções por riscos psicossociais",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY3lNdTNzUFVZT2pvc3oySGhZVldqRk00bzdoeUluUUVqaW5XMXJYaTFDNFRBbmpORlFaVWl1S1o1Uzg4ZUR1N1pRQU91S0hocnZxX003cHZqbkl1YVNzdE43Y3hBVVZYRXNweVNJdFFTN010T3lGZ0d1Mi10TVdncG1Fd3pkekRJbG52VWZwVFdrVTBQTEJmNTR4eWs0VF9EcVFsd29GX0dGMm8?oc=5",
-  "clave": "criterios discute psicossociais riscos sancoes",
-  "capturado": "2026-10-24",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "empleador_aseguradora",
-  "topic": [
-   "nr-1",
-   "riscos psicossociais"
-  ],
-  "ruido": []
- },
- {
-  "id": "3fb7a56c0994",
-  "fecha": "2026-10-02",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "PMVC",
-  "titulo": "Pesquisa da Prefeitura avalia fatores relacionados à saúde mental no trabalho - Prefeitura Municipal de Vitória da Conquista",
-  "resumen": "pesquisa da prefeitura avalia fatores relacionados a saude mental no trabalho prefeitura municipal de vitoria da conquista - pmvc",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc042eGJlbGhEUXRXSS1tazRvQ01uMHdUcnRlTFdpNUMzc0NGcm1LUW5rQkdBWlNJd3l2NGJlRE9adHBUR2lnZ21GRmhMQVZDeTJUOE1JV25kMDdzSllOaVZWTUpNMWozT1hZTGNvclF4TDBhaGNqcXdjZmpxOWxsTUNFVEM2SFZqYzlVMkM5T2s5RnVfbDl3cEhFcE02eC1jV09KQ2VCUTY?oc=5",
-  "clave": "avalia conquista fatores municipal pesquisa prefeitura relacionados trabalho",
-  "capturado": "2026-12-18",
-  "puntos": 3,
-  "prioridad": "B",
-  "categoria_auto": "research",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "59cc8ad443f0",
-  "fecha": "2026-10-02",
-  "carpeta": "04 GLOBAL (solo con ángulo local)",
-  "feed": "Fierce Healthcare",
-  "medio": "Fierce Healthcare",
-  "titulo": "<a href=\"https://www.fiercehealthcare.com/regulatory/hhs-awards-nearly-250m-addiction-treatment-overdose-prevention-grants\" hreflang=\"en\">HHS awards nearly $250M in addiction treatment, overdose prevention grants</a>",
-  "resumen": "projects supported include those to strengthen mental health support in schools, expand trauma treatment for families and children and more.",
-  "url": "https://www.fiercehealthcare.com/regulatory/hhs-awards-nearly-250m-addiction-treatment-overdose-prevention-grants",
-  "clave": "250m addiction awards grants nearly overdose prevention treatment",
-  "capturado": "2026-10-02",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "mental health",
-   "addiction"
-  ],
-  "ruido": []
- },
- {
-  "id": "d395954bdbb6",
-  "fecha": "2026-10-02",
-  "carpeta": "02 LATAM",
-  "feed": "LatamList",
-  "medio": "LatamList",
-  "titulo": "Wellhub adds $18.8M to credit fund for Brazilian gyms",
-  "resumen": "wellhub added $18.8m to its credit fund for partner gyms and studios. galapagos capital manages the fund, and… the post wellhub adds $18.8m to credit fund for brazilian gyms appeared first on latamlist .",
-  "url": "https://latamlist.com/wellhub-adds-18-8m-to-credit-fund-for-brazilian-gyms/",
-  "clave": "adds brazilian credit fund gyms wellhub",
-  "capturado": "2026-10-06",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "wellhub"
-  ],
-  "ruido": []
- },
- {
-  "id": "1173123c6862",
-  "fecha": "2026-10-02",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · MX / LATAM",
-  "medio": "Cadena SER",
-  "titulo": "Fundación Hospitalarias Palencia llevará por primera vez la salud mental a las aulas",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZFlSdGo4SWFJS1ROaF9zeHFjM015ckxaS0NtNkFQbENPWUIxRVZDMWxOZUNnNDd6eXVFYVMwZGJDV3FnT1FCbnZ2RnVmeHdxNjA3RHc2Z21WNG4yV19NVlFMY3ZDakxVb0JTUFBwLWJFemVzTV9LN1hsLXVFOU8zRXpUZ0dTMmZUbjhMWWhqcFY5bjNld0FQTF9JbjFJVUVLeWxZNnFZYWxydmVOZ2hsdHBXaWJacHhEWVFNVS10QWc2N0NUTXpJbExYUk82TnNxUmZ6X1E5WGE4WHMzaGozR9IB9AFBVV95cUxOUzV5UFBua1oyYVNJdm5XTDQxVFNoVURDb0UxSVA3a2o5bUNNNGZLOXlCSlR3YVpVTUVkbXNyZUs5TTAyVHkyOVJQT0NyckszMm5lNjEzMmhYck41RTU1cmhoQ3pHVzhNMzRIWnpzcXNFYkplWDJybUIyUk52c3lvTzh6Z3RUMXJ3T2g4N0tnWS1ZZjNuQ2hWUDNsd0Nsd1NPRlB2WXdGMDlDdjRsaXN0d0MxTXdDWW56bjU1eUh5dkcxeW1GNG5NTlpXX1pCY3lPNzFVVHFVaHdxZF9nWjA1ajdUUHNldGpCYkR5bXUtY1M1aEpN?oc=5",
-  "clave": "aulas fundacion hospitalarias llevara palencia primera",
-  "capturado": "2026-10-22",
-  "puntos": 2,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "933d1c59fcc2",
-  "fecha": "2026-10-02",
-  "carpeta": "01 ESPAÑA",
-  "feed": "Redacción médica - Home",
-  "medio": "Redacción médica - Home",
-  "titulo": "La falta de acceso a una vivienda, un problema de salud pública que agudiza patologías físicas y mentales: \"Es devastador\"",
-  "resumen": "redaccion medica habla con una psicologa, una medica y una persona que ha sufrido un desahucio para conocer el impacto en la salud de este problema",
-  "url": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261002/la-falta-de-acceso-una-vivienda-un-problema-salud-publica-que-agudiza-patologias-fisicas-mentales-es-devastador/354404_0.html",
-  "clave": "acceso agudiza devastador falta fisicas mentales patologias problema",
-  "capturado": "2026-10-02",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": []
- },
- {
-  "id": "66c112aaedca",
-  "fecha": "2026-10-02",
-  "carpeta": "03 BRASIL",
-  "feed": "Medicina S/A",
-  "medio": "Medicina S/A",
-  "titulo": "O impacto do sofrimento ético na saúde mental do médico moderno",
-  "resumen": "por kleber fervenca o cenario da medicina contemporanea tem sido marcado por uma transicao complexa: da autonomia clinica absoluta para uma gestao baseada em metricas de eficiencia e produtividade. embora a busca por valor em saude seja necessaria, ela trouxe consigo um fenomeno subestimado, mas devastador para a saude mental do profissional: o sofrimento etico, […] the post o impacto do sofriment",
-  "url": "https://medicinasa.com.br/sofrimento-etico-saude-mental/",
-  "clave": "etico impacto medico moderno sofrimento",
-  "capturado": "2026-10-02",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "016b3dc7282b",
-  "fecha": "2026-10-02",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "professorrafaelporcari.com",
-  "titulo": "– Uma regra de Saúde Mental:",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Wjc1aHlsNl85MjJIOWJlRFFhV2JWRklVeDBPUDctYjNhejFfWU9HaEs4cFlCNVJQUng1MjJzSFc4WkZ5WEFnandMNWwzcEFVVlVDTmJidWJRSEdqLVdnaXJZMy1FNUJvLWlYLWNnbmo4cXYwemxzOTY5MlkzY2M?oc=5",
-  "clave": "regra",
-  "capturado": "2026-10-02",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "e24245a5e43d",
-  "fecha": "2026-10-02",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · EN sobre nuestros mercados",
-  "medio": "Reuters",
-  "titulo": "Cubarsi urges young players to seek mental health support without fear of judgement",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMEVFcEtNN0ktdlZRbEVSZVFZcDZNeksxZElGREhGSDg1VWdxY2Q5N1JDTXphRUJPQWVSRWtpbVdjNUJXNU11SHhJNXQ0ZWJxZnVIMkdvcmhaUTI3RmN3M2w4UlQtTk5UVXhPQ0hlSDZOdHNVSjVqX19GOWFDYTJ1WXhnS2c2aExOV2JSdXo0VE5yQVpXRUpSczA0aHI5YjRwalNSQ0xmRkp5MEZDNi0zRDdZNm93MnBXa05yRE1KRTQ4TElXZnc?oc=5",
-  "clave": "cubarsi fear judgement players seek support urges without",
-  "capturado": "2026-10-02",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "mental health"
-  ],
-  "ruido": []
- },
- {
-  "id": "63f49b54e64e",
-  "fecha": "2026-10-02",
-  "carpeta": "03 BRASIL",
-  "feed": "Conselho Federal de Psicologia",
-  "medio": "Conselho Federal de Psicologia",
-  "titulo": "Rede PePsic promove debate sobre uso de inteligência artificial no contexto científico",
-  "resumen": "entre 3 e 4 de setembro de 2026, a rede latinoamericana de periodicos de psicologia (pepsic) reuniu pesquisadoras/es para o seminario “uso e impacto da inteligencia artificial no contexto editorial cientifico”, que aconteceu na sede do conselho federal de psicologia … o post rede pepsic promove debate sobre uso de inteligencia artificial no contexto cientifico apareceu primeiro em conselho federal",
-  "url": "https://site.cfp.org.br/pepsic2026/",
-  "clave": "artificial cientifico contexto debate inteligencia pepsic promove rede",
-  "capturado": "2026-10-03",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "producto",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": [
-   "editorial",
-   "seminario"
-  ]
- },
- {
-  "id": "60a762f5908d",
-  "fecha": "2026-10-02",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · MX / LATAM",
-  "medio": "La Gaceta",
-  "titulo": "Pantallas, autoexigencia y dificultades económicas: qué hay detrás de la crisis de salud mental en Argentina",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVTZnZ2ZVNHBUSlVuT2N1ajNCajdKODNPa3YzMjU3cHhZUjIwTlFXQnVOMC1CR1Bnc01wc2U3aFpYZDhhOWNSX2R4WWJKaTd5OXNWQ0hSa3JTbEpUNlJQZ3RfeG9pT0VIN0oyUkdrbE1ybFNwVjI5d056anFkUnc2LXJISWU2dXVMZ2ViVktZMUhtZHQzemQwSnZWNFZFWWdpUjkzeFJEYmtSYU5SZ1k4VG1BU2RhNklMd1N5eFNNbExLSlk5ZkxnUElpMTFodFE0aE1fUlUwSW9RTmvSAeABQVVfeXFMT1NjUXZIdzdYekFjOTh5SFE5NVdFb2x5aXU1R1VIOEh0Qks5Sk5tMnM4N0JUQUhtVk5YUXhVZmJ5cFB0a3QyRUpyWjF1QmJHR1RoTUJWWk0xUzRKbXlHNnRqZEVYOERKOFl0TXFleVF6Y2lqbUNNSlk1YjFFMGhiWjNXODVROGNMYzVmNE5pd2xYRTV2c2pmajhEdEY1eEVnb2l4WWtfNW5Jc3NiaUJicnYzcENFdHNzSjVJV0xDdjROY1J0LU54YnN0dk01RFRBUzNsdERHS19CUjBERHVhWHM?oc=5",
-  "clave": "argentina autoexigencia crisis detras dificultades economicas pantallas",
-  "capturado": "2026-10-03",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "c9fec549081c",
-  "fecha": "2026-10-02",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · EN sobre nuestros mercados",
-  "medio": "The Straits Times",
-  "titulo": "Cubarsi urges young players to seek mental health support without fear of judgement",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUGVGeWVBU1JwZWJabjdUOElaSTlRMGcxMks0RU9IeW1MRjNtbklMUXFsZ2JHc3VMNmZqM0hZTUFpQkhGSUIzakRkMWJLNzRjbG5VSXRwQ1lWa215ZS1XQUpLa196M1ZYVjhVMnpvXzkycFVhQ2NSN3lDWHZPNlpGbmZoY0FkZ0VKNmxRYUxBc0hYRVJJYzJPRlFFc3JpdDN3ejBpQ3F1X1BKOFBHQjVXeG9XamFRNWpPV2FzWXMycWxXbl9mYzlPWnQ4RzBFSld5YmUybnVqZTU2bkhDZ1hSbFp3?oc=5",
-  "clave": "cubarsi fear judgement players seek support urges without",
-  "capturado": "2026-10-05",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "mental health"
-  ],
-  "ruido": []
- },
- {
-  "id": "cefe01e04c7d",
-  "fecha": "2026-10-02",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · EN sobre nuestros mercados",
-  "medio": "CNA",
-  "titulo": "Cubarsi urges young players to seek mental health support without fear of judgement",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWdPUzRNQVdPRWtMNU5va1ZjODJqaUtOckJmb2dDeTdwNVlrNWdlSW11TEtoTWtlUDRpM2JZbkxqR2F2TERfMVFfNGdEQ1gzSUljWHRiQTgtQ203ZTFwV3FiajhwSHViWDVqdjlUT3NnYWlXMk5kZUVCcTk4NFJFWG8zaFpjWmNCbzVzRGY4VHdDTVhoblJsUVVxZVl2cm9fNmZEcnMxQVc0QWhZdjd3V3AzMGNVV3NpV0g3ZGNHUmU?oc=5",
-  "clave": "cubarsi fear judgement players seek support urges without",
-  "capturado": "2026-10-12",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "mental health"
-  ],
-  "ruido": []
- },
- {
-  "id": "722030285c37",
-  "fecha": "2026-10-02",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · EN sobre nuestros mercados",
-  "medio": "Expatica",
-  "titulo": "Accessing mental health services in Spain",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTzhva1RIZ1lGcG5tWENxUG1zd1dnT2dsNGhKTTN4NDdtRUgzWFIwN040WjFWZnloMEVfTTRaLVJ2YlJaUzZpWmJZUGtDenh2Qi1JS1lwbFkyNWx6ME90WVFWM0FJQjR4bHp4aXlvYmUtUV92QzU4NmItUlkwNWNBMjdLaVpHNUZzZGlGd1U4c2lnb1U?oc=5",
-  "clave": "accessing services spain",
-  "capturado": "2026-10-27",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "mental health"
-  ],
-  "ruido": []
- },
- {
-  "id": "a3f92f378e18",
-  "fecha": "2026-10-02",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura de Gravatá",
-  "titulo": "CAPS II promove ação sobre saúde mental com alunos da Escola Elma Camilo",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTHloYTJ3RjZZNVFQSGtwS2VvX2xmTUd1WEJFcDRxMTUtNWRUUnBuWHM5dWl0enNSY3doUERSVkMyYTQ3Nlg1dVN3T3g3YUMwb3V3eVBDRXV6TVNpelZEcnJ6bjFqbnc2RHdES3lEcXhmdEFYVEhmOEpaNkZIeFdBV095bnN2SXN5OUxTdnAzYS1WU0JiVnRyZDFwV0tKY25kMVQtVmJtY1ZlVEE?oc=5",
-  "clave": "acao alunos camilo caps elma escola promove",
-  "capturado": "2026-10-28",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental",
-   "caps "
-  ],
-  "ruido": []
- },
- {
-  "id": "7eaa409e2e70",
-  "fecha": "2026-10-02",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · EN sobre nuestros mercados",
-  "medio": "The Straits Times",
-  "titulo": "Cubarsi urges young players to seek mental health support without fear of judgement",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcmNXUS1Yc1hKbmRjdjNDR1E0R2dfMjlaZlB3Nk1kbGR1WldPRS1sRzdrN3dHcDJFaXhGWjY0NGlmR0xfQWM5eDFud2NyVHc3R3NGZURhbTJMdGZ5TDVSWk9INFc4UG81TThJMHBfdFZhODFNRjIwaW1GUVlmbjdmQUFQbEhrSjRTOTRsY01CUTZYUW1xeU9rc3A3bEM1Mm1QcHBlMlp2NG85QmtUTUt0bGpWSVdXcHo0ZGtiM1pGQkdSOTdyZEE?oc=5",
-  "clave": "cubarsi fear judgement players seek support urges without",
-  "capturado": "2026-11-03",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "mental health"
-  ],
-  "ruido": []
- },
- {
-  "id": "88187a2d6e78",
-  "fecha": "2026-10-02",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura de Palmas",
-  "titulo": "Guarda Metropolitana de Palmas promove ação de conscientização sobre saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSjg1ZVY1cWxxQndXZ3VTMDd6aGNVQkdlMm5OazJQdUtWR09vVnhxMkp6bnpoNy1Ucm8zMS1pMlhTdFpsUGRvN3NUNVc4TlFCeTc0cFBZMk5ITWM5dEZuZTRiN0w5dU8tQUgwM1JsTmFCN0VPUFhCTVFBa1lQMXJTUGwwTVBrMFQ3WnVTSjJDWUU2SUk3cWlBUXhKUTVmMTlOX01HM1kxOGxvd0gwRFNNWTIza3Z5dnpSN3VIcWJ1WXZWSk1DRU9pdTh2TmVNZFJmLTQtcEFfT21rSVpSblFSLWVMeUxzZEtBRVhfM1cxLWpwOUxkRHc?oc=5",
-  "clave": "acao conscientizacao guarda metropolitana palmas promove",
-  "capturado": "2026-11-20",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "16d3ce6ecc64",
-  "fecha": "2026-10-02",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · EN sobre nuestros mercados",
-  "medio": "BBC",
-  "titulo": "'Here for Chris' mental health initiative launched",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fRW5sN2xINUhlUTdERVZPRktqaGNRcXhncDctMFh3Z3dkLUpRcl9oQXFBRzc0M1c4Vmo5Mk9EcGtlMXFUb0xfLWQ5VEFmQUhNQXpmZkRsRk1JUnc?oc=5",
-  "clave": "chris here initiative launched",
-  "capturado": "2026-12-03",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "mental health"
-  ],
-  "ruido": []
- },
- {
-  "id": "b54123be435f",
-  "fecha": "2026-10-02",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "Prefeitura Municipal do Natal",
-  "titulo": "Consultório na Rua realiza ações de saúde mental com população em situação de rua",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51cVBoZGFma2VxbUZHQ2UzckVzWFg0UEZ0Q0lqTEFUeWk0SmlpRDRaSWV4bERuejFYcmVILTI4d2NTa3dDcEVEaXR1M2hNSkkzeXc?oc=5",
-  "clave": "acoes consultorio populacao realiza situacao",
-  "capturado": "2026-12-05",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "3dbcfcdf693c",
-  "fecha": "2026-10-02",
-  "carpeta": "03 BRASIL",
-  "feed": "Conselho Federal de Psicologia",
-  "medio": "Conselho Federal de Psicologia",
-  "titulo": "Psicologia e Direitos Humanos: Nova edição do Boletim da CDH propõe uma atuação anticolonial, interseccional e pautada no Bem Viver",
-  "resumen": "o conselho federal de psicologia (cfp), por meio da comissao de direitos humanos (cdh), lancou a primeira edicao do volume ii do boletim universais e interdependentes. a publicacao, apresentada oficialmente durante o evento que celebrou os 30 anos do conselho … o post psicologia e direitos humanos: nova edicao do boletim da cdh propoe uma atuacao anticolonial, interseccional e pautada no bem viver",
-  "url": "https://site.cfp.org.br/psicologia-e-direitos-humanos-nova-edicao-do-boletim-da-cdh-propoe-uma-atuacao-anticolonial-interseccional-e-pautada-no-bem-viver/",
-  "clave": "anticolonial atuacao boletim direitos edicao humanos interseccional nova",
-  "capturado": "2026-10-03",
-  "puntos": -3,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "psicolog"
-  ],
-  "ruido": [
-   "evento"
-  ]
- },
- {
-  "id": "af76f25d3f09",
-  "fecha": "2026-10-02",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Surco CLM",
-  "titulo": "El Colegio de Enfermería de Ciudad Real convoca la V Jornada Bioética para abordar los retos en salud mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNR3ZPeGo5WHBIM09WampESXR1S2E1TE1TQ3p1RktkOVJ2NWlRdy02eTBTN0UyQXZOekt3b1VXZDVWR2k3TzdmYUJKbWQ2SWk2X2x4aW1lMmRwcDBoaVBpSnlEd3o0MU4wV3RyUkVCTjVmR0FWVDFwcF85bjR4bmxJZ3M2LTB2RmJYRFFsMnYwRFM4MENETUpwdHlFM3FsRnhKVWFBNFpIY3RMMGdHUTlYd2w2cHozaWNHTFRIS0RUVTAzajdENEpDV0Zmd1BNdXRVZGFJLTRpdzRrZmZ3NW9DQ3M4NXhndzNWN2lqVGd1ZnhyeFU?oc=5",
-  "clave": "abordar bioetica ciudad colegio convoca enfermeria jornada real",
-  "capturado": "2026-10-03",
-  "puntos": -3,
-  "prioridad": "C",
-  "categoria_auto": "otro",
   "topic": [
    "salud mental"
   ],
