@@ -1,5 +1,45 @@
 [
  {
+  "id": "3d2b8e5ffb85",
+  "fecha": "2027-01-02",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "Governo Municipal de Fortim",
+  "titulo": "JANEIRO BRANCO REFORÇA A IMPORTÂNCIA DE CUIDAR DA SAÚDE MENTAL",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYTdscDNXZ2Y3Q2oyTmxiWlFuYmRUVDFoMm1XTW1HWExWWGY4Y2E5TnZUdmN5eGZnVWQwSW1iUURITW5JaEwyWm9HTWhPOHR6SExDbWxOZGlGN21YaFMzd0tFbE1RRklCSGRmZk5FdkhfeE5LLXA3Y0ljclpUU24xYkhBN241U0VtWGFqU1JmWDlLZk5IY3B3?oc=5",
+  "clave": "branco cuidar importancia janeiro reforca",
+  "capturado": "2027-01-02",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "9fbf2ded4acf",
+  "fecha": "2027-01-02",
+  "carpeta": "01 ESPAÑA",
+  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
+  "titulo": "¡No te rindas!, la ciencia explica cómo cumplir los propósitos de Año Nuevo",
+  "resumen": "psiquiatria raquelserrano metas realistas a largo plazo suenan las doce campanadas, nos tomamos las uvas, brindamos, damos y recibimos besos y abrazos y, al momento... expresamos nuestros propositos de ano nuevo : dejar de fumar, empezar a hacer ejercicio regularmente, ahorrar algo de dinero, enfadarnos con menos frecuencia, pasar menos rato frente a pantallas y moviles o quitarnos esos kilitos de",
+  "url": "https://www.diariomedico.com/medicina/psiquiatria/rindas-ciencia-explica-cumplir-propositos-ano-nuevo.html",
+  "clave": "ciencia cumplir explica nuevo propositos rindas",
+  "capturado": "2027-01-02",
+  "puntos": -3,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "psiquiatr"
+  ],
+  "ruido": [
+   "ejercicio"
+  ]
+ },
+ {
   "id": "e7c0fc82842a",
   "fecha": "2027-01-01",
   "carpeta": "01 ESPAÑA",
@@ -67,6 +107,25 @@
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ1EyY1pFempEX3JTZEF1ODQ0OUZ0b29YOVhQVmtRX1prdnhYNi1CMXpMSGZzcDUxRWFTWmphdTl1SXJDMXRySERMZDJMbEpYaTk4U0RNblRlZUN6ZkNCN01yUlg3LTVrdEVkNWpRcE5BVDJXTzZMUVNsMWsyYnBFNzBGSnd1RldqLWNSbVBiSFJWSGJWbGFjNw?oc=5",
   "clave": "cria educacao ostras politica servidores",
   "capturado": "2027-01-01",
+  "puntos": 0,
+  "prioridad": "C",
+  "categoria_auto": "otro",
+  "topic": [
+   "saude mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "bf4cb6b86792",
+  "fecha": "2027-01-01",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "A Crítica de Campo Grande",
+  "titulo": "Janeiro Branco chama atenção para o cuidado com a saúde mental em MS",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWVUlUaGFmNUdsR3M0a0gwQ25PMGNjTUc1TFgydWdQLVpvVkJhUGlobzRxTVp2MUxfZm55VXhMR0RNbzR1N1RZZE1Jck5Gczd2NEtMN3V1Q09tTGMzZ21SSXFzQ0p4SHFvMDlmSkJ5LVh4dnNSQjk4dTcyU0U?oc=5",
+  "clave": "atencao branco chama cuidado janeiro",
+  "capturado": "2027-01-02",
   "puntos": 0,
   "prioridad": "C",
   "categoria_auto": "otro",
@@ -3327,6 +3386,25 @@
   "categoria_auto": "regulacion",
   "topic": [
    "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "fbc8527707cf",
+  "fecha": "2026-12-16",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · BR regulación",
+  "medio": "ADUFG",
+  "titulo": "Lei promove acesso de idosos a tecnologias voltadas à saúde mental",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU1lkcUNhdHdJbEdiNkdMelBqMlBucWVoNjltR3lTYVNIX1JSWE84ZVI3NnFHS3dPOEJqa1M1RGtIRHdsQ2FLLTdsRlpXcmpUbnBfX0dQQW52UVZSNW9TRktKcU1DaHhsWkZQZVpyeEU2LXpUMU1JV2NISEtXX0lEQ3NCeUUtMDAwOTdMTXlROFVFLTlMU05kWFdENnJnRHFfekpLbQ?oc=5",
+  "clave": "acesso idosos promove tecnologias voltadas",
+  "capturado": "2027-01-02",
+  "puntos": 4,
+  "prioridad": "B",
+  "categoria_auto": "regulacion",
+  "topic": [
+   "saude mental"
   ],
   "ruido": []
  },
@@ -9269,6 +9347,25 @@
   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTmhIekVQTUJBRjl6Z3c5M3RhTGNKYlNCM0psZVFVRXRlNU5YY2k4M0VEckNYNDRScWx2SWFzUUVIU3pxSWowbDM4ZW1udEtGT1lPb0RsRmlxdVA2ZzJGdDBmNHl2aVcwOUtxNTBWMWFNWlFQTkZuaTZoYVp5akJFbEk2Q1ROaDctSVlLVWhhZEltOC1LUGpRdE5vcVl6MlRFWmFGMGU4QzhPRFdfMk03VXVNSE5PMHB0emo5VDBkUXVRSWhKZTNFRUlBRQ?oc=5",
   "clave": "comunitaria concesion formaliza galdar local nueva sanidad unidad",
   "capturado": "2026-11-29",
+  "puntos": 2,
+  "prioridad": "C",
+  "categoria_auto": "sistema_publico",
+  "topic": [
+   "salud mental"
+  ],
+  "ruido": []
+ },
+ {
+  "id": "dbc00a6cde93",
+  "fecha": "2026-11-26",
+  "carpeta": "05 GOOGLE NEWS",
+  "feed": "Google News · ES regulación",
+  "medio": "Ayuntamiento de Gáldar",
+  "titulo": "Sanidad formaliza la concesión del local para la nueva Unidad de Salud Mental Comunitaria de Gáldar",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGI5dUluR2cxeTNRZGhuZ19wd0MxV1N0VTNiTnZpS0tHMHQtcWdOS085REtabUlodFBfbmltSmVZZWpfdkZ3bW5hTnBCY2hJVzVkT21KblhVVUFPcC0wbkllTkJqbHJrR3g1RDNjS3ZfWTZKZVNfQVRZUXhoMU1tNFl3Y2w4N29WQlo3V1hUa2QtMU1SckdDZzhCSDladmlXd2thcTdBcmNGZW9NMEhUVHlncmh4MXdwVVU4Y0ZIZw?oc=5",
+  "clave": "comunitaria concesion formaliza galdar local nueva sanidad unidad",
+  "capturado": "2027-01-02",
   "puntos": 2,
   "prioridad": "C",
   "categoria_auto": "sistema_publico",
@@ -35348,145 +35445,5 @@
    "insomni"
   ],
   "ruido": []
- },
- {
-  "id": "b935013a4633",
-  "fecha": "2026-10-03",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · BR regulación",
-  "medio": "correiodamanha.com.br",
-  "titulo": "Câmara de Barueri reúne 150 pessoas para discutir saúde mental",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTE1HNERmZ0ZrZXFrRm5vdUtkZXAtbFlYSGtnRkNlOHRQem1wM2VvMHVuRDUxV2hjRVNQLUFVbWxlVlNIbi1ZREx4Ny1YcDBmSk0wTkdiSlJZVkZ3Q2ZrMFZNU0VncDRKMzN1TjdZaHlhdmVMSFl2ZGE1VUhFdW1SYjFrN2pTMmNQOW93QTlVd0JtODdFT2swazVvOFQ2bWY1aWRERHAxWVJnYVJjMklnV0lfTHRBVmhPTTFCUTVWaHJ1QnRuWll4bmZsQmFnWWtSVmtncE8zS2o2Z3FfZ2p2S1dYMmI1WlU?oc=5",
-  "clave": "barueri camara discutir pessoas reune",
-  "capturado": "2026-10-04",
-  "puntos": 6,
-  "prioridad": "A",
-  "categoria_auto": "regulacion",
-  "topic": [
-   "saude mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "65dba7955036",
-  "fecha": "2026-10-03",
-  "carpeta": "01 ESPAÑA",
-  "feed": "infosalus.com",
-  "medio": "infosalus.com",
-  "titulo": "La música puede cambiar el cerebro de las personas con adicción",
-  "resumen": "un estudio realizado investigadores del instituto de investigacion en musicoterapia de cambridge de la universidad anglia ruskin, en reino unido, ha encontrado evidencia de que la musica puede alterar la forma en que el cerebro procesa las emociones en personas que reciben tratamiento por adiccion a las drogas y al alcohol, ademas de reducir sus antojos.",
-  "url": "https://www.infosalus.com/salud-investigacion/noticia-musica-puede-cambiar-cerebro-personas-adiccion-20261003082952.html",
-  "clave": "adiccion cambiar cerebro musica personas puede",
-  "capturado": "2026-10-03",
-  "puntos": 5,
-  "prioridad": "B",
-  "categoria_auto": "research",
-  "topic": [
-   "adicci"
-  ],
-  "ruido": []
- },
- {
-  "id": "81320924da49",
-  "fecha": "2026-10-03",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "Análisis Digital",
-  "titulo": "Salud mental: el Estado se demuestra con decisiones y presencia",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcGx2ZDJoSGgyQU5fMXlMcDBNZFYtYzJfZEdvV3UxWGFRLURFU3UySy1uZ3ZqQ0lWZnh2STBMM0djNFlTZGdaVHVvNUttdGJFalZWOFJkNWpjTUU5Q2hLT1ZZR0FIR1VzX1ZXX0xfeDNYcWxSRDk1cU1fSV9WaE04MHo2SnQ5dGhRdGVnYjE3c0E5MnBSZzZQQzJDcGxFbXh3eGlMc1g4SVQyVDZpSjRkY1lKTDd6WXM?oc=5",
-  "clave": "decisiones demuestra estado presencia",
-  "capturado": "2026-10-04",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": []
- },
- {
-  "id": "ad343b4efb10",
-  "fecha": "2026-10-03",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · ES regulación",
-  "medio": "La Razón",
-  "titulo": "En marcha un servicio para prevenir adicciones y promover la salud mental en Madrid",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTzMtbnUwNVdWVnN4UUt3MW9sTC1GWmlVT24wVFZTV0pKRXU2ZGl4YkhtMDJxTS13UHhWT1NEeTkxaWNkaG5VbTBYNTdmNnBTZUFqMV9wTFBuYmkwNGhhbV9FaFBoazRkS0YwMUlWYS0wYU5CU1pvZFdhSm1odjU2MFN4T2hnSUpOdC1xSUt1clFveHZhNVRmOG9DemZMbzEyUXVKcWZlUkRzZlJxcThPZnF5bENWZ1pXbzlDcWJwM3FEZVNWMFctSFBoMmHSAeABQVVfeXFMTWMyUGhRYlNHek54RmdXTy1EUFRjdDZiZXJWcDIzOVA4V2xjT3NuWDA5ZmxBcEl3MC1wQl9qcU1pSjFVQTc0aG14Rmpkd3dIXzc1cTh5TjdWVlZiNmFhUnd6VFloRGJQM21sS2Q0b0NxMlVBRmRaZjNhNlBoVEM3MEZfVG91OEY1b1hkNmVSeTJPMWZ2ejVsZWZJcC1ZbUNoWXNCVFl6eDE3NEVPdTRTdW5keTB0MFNhNXdCbHphZlhLdkRscEwyUk14RWozSUNzUE5OTjZWaGpCYlJ1Rzh6cXQ?oc=5",
-  "clave": "adicciones madrid marcha prevenir promover servicio",
-  "capturado": "2026-10-06",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "salud mental",
-   "adicci"
-  ],
-  "ruido": []
- },
- {
-  "id": "3cf139ed1d3e",
-  "fecha": "2026-10-03",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · EN sobre nuestros mercados",
-  "medio": "Legal 500",
-  "titulo": "Making Mental Health A Priority In The Workplace",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVDFJVDVTY01DRWExdmI0WjJCakNBTTVRemtWbTdiRGxxRzhsR3NueG9YOUpPNFRpUG9iOFhSc0VoZExnNU1Mb1dRU0VJTlU3TGxlemlzajdHWEZvT3pHUTZfMURzYks2c1puQ2o5UEJfUTRISWhybkl0UFFPU1FxOGZOLXloeklkT19ScmhfTkNTemFWS1Vrd3pOakFURkFxeHIxYV84UzBnTlRCQmJF?oc=5",
-  "clave": "making priority workplace",
-  "capturado": "2026-12-21",
-  "puntos": 0,
-  "prioridad": "C",
-  "categoria_auto": "otro",
-  "topic": [
-   "mental health"
-  ],
-  "ruido": []
- },
- {
-  "id": "0d09338e7ef2",
-  "fecha": "2026-10-03",
-  "carpeta": "01 ESPAÑA",
-  "feed": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "medio": "DiarioMedico - Plataforma de profesionales sanitarios",
-  "titulo": "La justicia absuelve a una psiquiatra de Córdoba de homicidio, pero advierte del retraso de Andalucía en Salud Mental",
-  "resumen": "politica y normativa soledadvalle sentencia la pena de banquillo no se la quita nadie a la jefa de servicio de psiquiatria del hospital reina sofia de cordoba, pero, sin duda, debio de sentir un gran alivio al ser absuelta de los delitos de homicidio imprudente y denegacion continuada de asistencia sanitaria . los padres de un paciente psiquiatrico, que se suicido, emprendieron una batalla legal c",
-  "url": "https://www.diariomedico.com/medicina/politica/justicia-absuelve-psiquiatra-cordoba-homicidio-advierte-retraso-andalucia-salud-mental.html",
-  "clave": "absuelve advierte andalucia cordoba homicidio justicia pero psiquiatra",
-  "capturado": "2026-10-03",
-  "puntos": -1,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental",
-   "psiquiatr",
-   "suicid"
-  ],
-  "ruido": [
-   "homicid"
-  ]
- },
- {
-  "id": "6c5ad702f62d",
-  "fecha": "2026-10-03",
-  "carpeta": "05 GOOGLE NEWS",
-  "feed": "Google News · MX / LATAM",
-  "medio": "Diario de Salud",
-  "titulo": "CMD y SNS realizan jornada científica sobre los desafíos de la salud mental en República Dominicana",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT19rdkZKU2ljQm82UGs2bHdwdWdzYmFFVmV5ZEE3MTR3ejZ2Uy0zcU5pY2gwOGFnV25BYU10QTI2X3VPMFdpVURCbElCVHFQbVJqVkl2T0MtckhpRTdnRFJWQ2FsMjluUlFxNVZVX183WFRRVldybzFKWXVqbUNQeW1EX2hjeXBaVkVydFRtX3BKU21nekhydkp0ZWUzcGRUUXRWckpXNWQtS0dpSFRVLXBzeUZWOTdtRE5uX0ZadmN5VkJtUGpOR01GU3doS1hJcG9aTzB2dEFjT1hQenRz?oc=5",
-  "clave": "cientifica desafios dominicana jornada realizan republica",
-  "capturado": "2026-10-03",
-  "puntos": -1,
-  "prioridad": "C",
-  "categoria_auto": "sistema_publico",
-  "topic": [
-   "salud mental"
-  ],
-  "ruido": [
-   "jornada"
-  ]
  }
 ]
